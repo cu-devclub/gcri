@@ -1,8 +1,36 @@
+# === Python build artifacts ===
+__pycache__/
+*.py[cod]
+*.so
+
+# === Virtual environments ===
+.venv/
+venv/
+env/
+
+# === Logs & temp files ===
+*.log
+*.out
+*.err
+
+# === Data & model artifacts (important for your ML work) ===
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.h5
+*.csv
+
+# === Jupyter notebooks checkpoints ===
+.ipynb_checkpoints/
+
+# === Node/JS ===
 node_modules/
-*.pyc
 build/
 dist/
+
+# === OS / Editor files ===
 .DS_Store
 .idea/
 .vscode/
-__pycache__/
