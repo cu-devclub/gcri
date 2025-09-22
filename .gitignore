@@ -1,19 +1,26 @@
-# === Python build artifacts ===
+# --- keep code small ---
+# Projects: ignore data/artifacts/outputs
+PAGTN/data/
+PAGTN/venv/
+PAGTN/log/
+PAGTN/temp/
+PAGTN/view/
+PAGTN/wandb/
+PAGTN/outputs/
+PAGTN/analyze_pagtn.zip
+
+Simple-GCN/data/
+Simple-GCN/venv/
+Simple-GCN/log/
+Simple-GCN/temp/
+Simple-GCN/wandb/
+Simple-GCN/outputs/
+
+# Python/cache
 __pycache__/
 *.py[cod]
-*.so
 
-# === Virtual environments ===
-.venv/
-venv/
-env/
-
-# === Logs & temp files ===
-*.log
-*.out
-*.err
-
-# === Data & model artifacts (important for your ML work) ===
+# Large ML artifacts (shipped separately or via LFS if needed)
 *.pt
 *.pth
 *.ckpt
@@ -22,17 +29,7 @@ env/
 *.h5
 *.csv
 
-# === Jupyter notebooks checkpoints ===
-.ipynb_checkpoints/
-
-# === Node/JS ===
-node_modules/
-build/
-dist/
-
-# === OS / Editor files ===
+# Misc / OS / editor
 .DS_Store
 .idea/
 .vscode/
-Simple-GCN/
-PAGTN/
