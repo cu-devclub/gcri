@@ -1,0 +1,41 @@
+method: bayes
+program: src/multi_RI/train_gcn_singlefold_sweep.py
+
+
+
+metric:
+  name: val_mae_unweight_avg
+  goal: minimize
+
+parameters:
+
+  learning_rate:
+    values: [5e-4, 8e-4, 1e-3, 2e-3]
+
+  # Multi-layer GCN architectures
+  hidden_channels:
+    values:
+      - [512, 512, 512, 1024, 1024, 1024]
+      - [768, 768, 768, 1536, 1536, 1536]
+      - [1024, 1024, 1024, 2048, 2048, 2048]
+      - [1024, 1024, 2048, 2048]
+
+  dropout:
+    values: [0.0, 0.1, 0.2]
+
+  task_weights:
+    values:
+      - [3.25, 10.5, 1, 10.5]
+      - [3, 9, 1, 9]
+      - [4, 12, 1, 12]
+
+  weight_decay:
+    values: [0.0005, 0.001, 0.002]
+
+  batch_size:
+    values: [32, 48, 64]
+
+  fold_idx:
+    values: [0]
+
+run_cap: 40
