@@ -1,35 +1,48 @@
-# --- keep code small ---
-# Projects: ignore data/artifacts/outputs
+# ==================================================
+# Monorepo: keep code only (PAGTN + Simple-GCN)
+# ==================================================
+
+# ---------------- PAGTN ----------------
 PAGTN/data/
 PAGTN/venv/
 PAGTN/log/
-PAGTN/temp/
-PAGTN/view/
-PAGTN/wandb/
+PAGTN/lightning_logs/
 PAGTN/outputs/
-PAGTN/analyze_pagtn.zip
+PAGTN/wandb/
+PAGTN/wandb_log/
+PAGTN/view/
+PAGTN/deprecated/
+PAGTN/analyze_pagtn/
+PAGTN/*.zip
 
+# ---------------- Simple-GCN ----------------
 Simple-GCN/data/
 Simple-GCN/venv/
-Simple-GCN/log/
-Simple-GCN/temp/
-Simple-GCN/wandb/
 Simple-GCN/outputs/
+Simple-GCN/wandb/
+Simple-GCN/wandb_log/
 
-# Python/cache
+# Logs produced by jobs / training
+Simple-GCN/*.log
+
+# ---------------- Python / cache ----------------
 __pycache__/
 *.py[cod]
+.ipynb_checkpoints/
 
-# Large ML artifacts (shipped separately or via LFS if needed)
+# ---------------- Large ML artifacts ----------------
 *.pt
 *.pth
 *.ckpt
 *.npz
 *.npy
 *.h5
-*.csv
 
-# Misc / OS / editor
+# ---------------- CSVs (ignore only raw/output data) ----------------
+**/data/*.csv
+**/outputs/*.csv
+
+# ---------------- OS / editor ----------------
 .DS_Store
 .idea/
 .vscode/
