@@ -1,0 +1,43 @@
+# =====================
+# Python
+# =====================
+__pycache__/
+*.pyc
+*.pyo
+
+# =====================
+# Virtual environment
+# =====================
+venv/
+.env
+
+# =====================
+# Model / data artifacts
+# =====================
+*.pt
+*.pth
+*.ckpt
+*.npz
+
+# =====================
+# Logs & outputs
+# =====================
+lightning_logs/
+wandb/
+wandb_log/
+log/
+outputs/
+view/
+
+# =====================
+# Data (raw / large)
+# =====================
+data/*.csv
+data/*.parquet
+data/*.pt
+
+# =====================
+# OS / editor
+# =====================
+.DS_Store
+.vscode/
