@@ -13,7 +13,7 @@ The codebase is organized into two main components:
 - `datamodule.py`: Handles multi-task data loading and preprocessing
 - `main.py`: Contains utility functions for multi-task model operations
 
-## Data Structure
+## Data Structuree
 
 The data is organized into several categories based on polarity and retention index type:
 

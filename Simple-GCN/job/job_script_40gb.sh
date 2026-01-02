@@ -1,7 +1,7 @@
 #!/bin/bash
 #SBATCH --job-name=gnn_gcri         
-#SBATCH --output=gnn_single_output.log   
-#SBATCH --error=gnn_single_error.log      
+#SBATCH --output=gnn_gcri_40gb.log   
+#SBATCH --error=gnngcri_40gb_error.log      
 #SBATCH --partition=gpu             
 #SBATCH --qos=gpu40g24m             
 #SBATCH --gres=gpu:7g.40gb:1       
@@ -17,7 +17,7 @@ source venv/bin/activate
 
 # Run your script
 nvidia-smi
-srun python src/multi_RI/main_kfold.py
+srun python src/multi_RI/optuna_sweep_train.py
 nvidia-smi
 
 # Print completion message

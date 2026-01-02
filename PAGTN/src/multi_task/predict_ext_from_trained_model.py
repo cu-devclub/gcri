@@ -36,7 +36,7 @@ class InferencePTDataset(Dataset):
             data = torch.load(path, map_location="cpu")
 
             if not isinstance(data, dict) or "graph" not in data:
-                print(f"⚠️ Skipping {fname}: no graph")
+                print(f" Skipping {fname}: no graph")
                 continue
 
             self.records.append({
@@ -118,7 +118,7 @@ def main():
     # --------------------------------------------------------
     # 2) Load model
     # --------------------------------------------------------
-    print(f"\n📂 Loading checkpoint: {ckpt_path}")
+    print(f"\n Loading checkpoint: {ckpt_path}")
     model = PAGTNLightning.load_from_checkpoint(
         ckpt_path, map_location="cpu"
     )
@@ -170,7 +170,7 @@ def main():
         mask_col = f"mask_{t}"
 
         if val_col not in df_merged.columns:
-            print(f"⚠️ Warning: {val_col} missing → mask=0")
+            print(f" Warning: {val_col} missing → mask=0")
             df_merged[true_col] = np.nan
             df_merged[mask_col] = 0
             continue
@@ -203,7 +203,7 @@ def main():
     # 7) Save predictions
     # --------------------------------------------------------
     df_merged.to_csv(out_csv, index=False)
-    print(f"\n📁 Saved predictions to:\n   {out_csv}")
+    print(f"\n Saved predictions to:\n   {out_csv}")
 
     # --------------------------------------------------------
     # 8) Compute GLOBAL MAE summary (external data)
@@ -214,16 +214,16 @@ def main():
 
     print("\n====== EXTERNAL GLOBAL MAE (MASKED) ======")
     print(df_mae)
-    print(f"\n📁 Saved external MAE summary to:\n   {mae_out}")
+    print(f"\n Saved external MAE summary to:\n   {mae_out}")
 
     # --------------------------------------------------------
     # 9) Final message
     # --------------------------------------------------------
-    print("\n🎉 External inference complete.")
+    print("\n External inference complete.")
     print("Generated files:")
     print(f"  - {out_csv}")
     print(f"  - {mae_out}")
-    print("\n⚠️ Note:")
+    print("\n Note:")
     print("  External MAE is computed globally over valid samples.")
     print("  It is NOT Lightning-style batch-averaged MAE.")
 
