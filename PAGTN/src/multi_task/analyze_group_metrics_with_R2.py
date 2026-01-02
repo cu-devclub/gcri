@@ -4,7 +4,7 @@ import pandas as pd
 import numpy as np
 
 # Path to your per-compound validation predictions
-CSV_PATH = "outputs/Validation_ValSet_Predictions_withSmiles.csv"
+CSV_PATH = "outputs/ExternalData_Predictions_UniqueCompounds.csv"
 
 # Must match column/task ordering in your model
 TASKS = ["NP-KV", "P-KV", "NP-VAN", "P-VAN"]
@@ -12,12 +12,12 @@ TASKS = ["NP-KV", "P-KV", "NP-VAN", "P-VAN"]
 def main():
     df = pd.read_csv(CSV_PATH)
 
-    if "stratify_group_x" not in df.columns:
+    if "stratify_group" not in df.columns:
         raise ValueError("CSV must contain 'stratify_group' column.")
 
     rows = []
 
-    for grp, gdf in df.groupby("stratify_group_x"):
+    for grp, gdf in df.groupby("stratify_group"):
         for t in TASKS:
             mask_col = f"mask_{t}"
             true_col = f"true_{t}"

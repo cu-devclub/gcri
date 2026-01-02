@@ -233,7 +233,7 @@ def main():
     )
     df_merged.to_csv(merged_out, index=False)
 
-    print(f"\n📁 Saved merged prediction table (with SMILES & groups) to:\n   {merged_out}")
+    print(f"\n Saved merged prediction table (with SMILES & groups) to:\n   {merged_out}")
 
     # 11) Recompute Lightning-style MAE from the CSV using batch_idx
     df_for_mae = df_merged.copy()
@@ -244,9 +244,9 @@ def main():
 
     print("\n====== MAE RECONSTRUCTED FROM CSV (Lightning-style) ======")
     print(df_mae_csv)
-    print(f"\n📁 Saved Lightning-style MAE-from-CSV to: {mae_out}")
+    print(f"\n Saved Lightning-style MAE-from-CSV to: {mae_out}")
 
-    print("\n🎉 Done! You now have:")
+    print("\n Done! You now have:")
     print("  - outputs/Validation_Metrics_from_Trainer.csv")
     print("  - outputs/Validation_ValSet_Predictions_withSmiles.csv")
     print("  - outputs/Validation_LightningStyle_MAE_from_CSV.csv")
