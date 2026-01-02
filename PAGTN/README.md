@@ -6,13 +6,14 @@ The codebase is organized into two main components:
 - `model.py`: Implements the single-task PAGTN model using PyTorch Lightning
 - `datamodule.py`: Handles data loading and preprocessing
 - `main.py`: Contains utility functions for model loading and prediction
+- `analyze_group_metrics_with_R2.py`: Outputs the evaluation metrics for chemical groups
 
 ### 2. Multi-Task Model (`src/multi/`)
 - `model.py`: Implements the multi-task PAGTN model for predicting multiple retention indices
 - `datamodule.py`: Handles multi-task data loading and preprocessing
 - `main.py`: Contains utility functions for multi-task model operations
 
-## Data Structure
+## Data Structuree
 
 The data is organized into several categories based on polarity and retention index type:
 
