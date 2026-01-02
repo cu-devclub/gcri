@@ -1,24 +1,20 @@
-# Simple-GCN
+## Code Structure
 
-**Simple-GCN** is a graph convolutional network (GCN) baseline for predicting
-gas chromatography (GC) retention indices (RI).
-It is included in this repository as a comparison model alongside **PAGTN**.
+The codebase is organized into two main components:
 
-The purpose of Simple-GCN is to provide a transparent and well-controlled
-baseline for evaluating the benefits of attention-based architectures used in PAGTN.
+### 1. Single-Task Model (`src/single_RI/`)
+- `model.py`: Implements the single-task Simple-GCN model for predicting single retention index
+- `datamodule.py,data_module_kfold_single`: Handles data loading and preprocessing
+- `main_kfold_single.py`: Contains utility functions for model loading and prediction
+- `kfold_utils.py`: Implements the utilities needed for K-folds
 
----
 
-## Overview
 
-- Task: Retention Index (RI) prediction
-- Input: Molecular graphs
-- Output: Single-task or multi-task RI predictions
-- Model type: Graph Convolutional Network (GCN)
-- Framework: PyTorch + PyTorch Lightning
+### 2. Multi-Task Model (`src/multi_RI/`)
+- `model.py`: Implements the multi-task Simple-GCN model for predicting multiple retention indices
+- `datamodule.py,datamodule_kfold.py`: Handles multi-task data loading and preprocessing
+- `main_kfold.py`: Contains utility functions for multi-task model operations
+- `kfold_utils.py`: Implements the utilities needed for K-folds
 
-Simple-GCN follows the same data assumptions and evaluation protocol as PAGTN,
-ensuring fair and direct comparison.
-
-To run the main scripts, please use main_kfold.py and main_kfold_single.py as they were extended for running cross-folds validations.
----
+## Requirements
+See `requirements.txt` for the required Python packages and their versions. 

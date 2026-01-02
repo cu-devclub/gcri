@@ -2,18 +2,24 @@
 
 The codebase is organized into two main components:
 
-### 1. Single-Task Model (`src/single/`)
+### 1. Single-Task Model (`src/single_task/`)
 - `model.py`: Implements the single-task PAGTN model using PyTorch Lightning
 - `datamodule.py`: Handles data loading and preprocessing
 - `main.py`: Contains utility functions for model loading and prediction
-- `analyze_group_metrics_with_R2.py`: Outputs the evaluation metrics for chemical groups
+- `splits_single_task.py`: Generates the json file for K-folds for single-tasks
 
-### 2. Multi-Task Model (`src/multi/`)
+
+### 2. Multi-Task Model (`src/multi_task/`)
 - `model.py`: Implements the multi-task PAGTN model for predicting multiple retention indices
 - `datamodule.py`: Handles multi-task data loading and preprocessing
 - `main.py`: Contains utility functions for multi-task model operations
+- `final_train_90_10.py`: Retrain the model using 90/10 splits for the purpose of evaluation on new datasets
+- `predict_val_from_trained_model.py`: Outputs the prediction results of vals sets as csv file
+- `predict_ext_from_trained_model.py`: Outputs the prediction results of external data as csv file
+- `analyze_group_metrics_with_R2.py`: Outputs the evaluation metrics for chemical groups
+- `splits.py`: Generates the json file for K-folds for multi-tasks
 
-## Data Structuree
+## Data Structure
 
 The data is organized into several categories based on polarity and retention index type:
 
@@ -85,6 +91,7 @@ group = data["stratify_group"]
 - `P-KV-ISO-G-C-P-TRAIN.csv`: Polar compounds with Kovats retention indices
 - `P-VAN-RAMP-G-C-P-TRAIN.csv`: Polar compounds with Van den Dool retention indices
 - `ALL-KVVAN-ISORAMP-G-C-P-TRAIN.csv`: Combined dataset for multi-task learning
+- `ExternalDataGroupIncluded.csv, ExternalDataUniqueSmiles.csv, SimilarCompoundsListUnique.csv`: External datasets
 
 ## Implementation Details
 
