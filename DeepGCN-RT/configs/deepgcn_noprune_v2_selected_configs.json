@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "protocol": "pagtn-matched-noprune",
+  "pruner": "NopPruner",
+  "upstream_commit": "1baadfafc0b76db42a66842d87e6704ae226b751",
+  "sampler": {
+    "name": "TPESampler",
+    "seed": 72,
+    "n_startup_trials": 20,
+    "multivariate": true,
+    "n_ei_candidates": 48
+  },
+  "mtl": {
+    "model": "DeepGCN-RT-MTL",
+    "study_name": "DeepGCN_MTL_MATCHED_NOPRUNE_V2",
+    "target_complete_trials": 30,
+    "trial_counts": {
+      "RUNNING": 0,
+      "COMPLETE": 30,
+      "PRUNED": 0,
+      "FAIL": 2,
+      "WAITING": 0
+    },
+    "selection_metric": "validation_macro_mae",
+    "best_trial": 15,
+    "best_validation_macro_mae": 23.361434936523438,
+    "best_params": {
+      "num_layers": 8,
+      "hidden_dim": 128,
+      "dropout": 0.1,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 32,
+      "task_weight_scheme": "equal"
+    },
+    "search_space": {
+      "num_layers": [
+        3,
+        5,
+        8,
+        16
+      ],
+      "hidden_dim": [
+        64,
+        128,
+        200,
+        256
+      ],
+      "dropout": [
+        0.1,
+        0.2,
+        0.3
+      ],
+      "learning_rate": [
+        0.0001,
+        0.0003,
+        0.0005,
+        0.001
+      ],
+      "weight_decay": [
+        0.0
+      ],
+      "batch_size": [
+        32
+      ],
+      "task_weight_scheme": [
+        "equal",
+        "balanced"
+      ]
+    }
+  },
+  "stl": {
+    "model": "DeepGCN-STL matched",
+    "target_complete_trials_per_endpoint": 30,
+    "selection_metric": "validation_mae",
+    "search_space": {
+      "num_layers": [
+        3,
+        5,
+        8,
+        16
+      ],
+      "hidden_dim": [
+        64,
+        128,
+        200,
+        256
+      ],
+      "dropout": [
+        0.1,
+        0.2,
+        0.3
+      ],
+      "learning_rate": [
+        0.0001,
+        0.0003,
+        0.0005,
+        0.001
+      ],
+      "weight_decay": [
+        0.0
+      ],
+      "batch_size": [
+        32
+      ]
+    },
+    "tasks": {
+      "NP-KV": {
+        "study_name": "DeepGCN_STL_MATCHED_NP-KV_NOPRUNE_V2",
+        "trial_counts": {
+          "RUNNING": 0,
+          "COMPLETE": 30,
+          "PRUNED": 0,
+          "FAIL": 4,
+          "WAITING": 0
+        },
+        "best_trial": 32,
+        "best_validation_mae": 21.46477511636527,
+        "best_params": {
+          "num_layers": 5,
+          "hidden_dim": 256,
+          "dropout": 0.1,
+          "learning_rate": 0.001,
+          "weight_decay": 0.0,
+          "batch_size": 32
+        }
+      },
+      "SP-KV": {
+        "study_name": "DeepGCN_STL_MATCHED_SP-KV_NOPRUNE_V2",
+        "trial_counts": {
+          "RUNNING": 0,
+          "COMPLETE": 30,
+          "PRUNED": 0,
+          "FAIL": 0,
+          "WAITING": 0
+        },
+        "best_trial": 1,
+        "best_validation_mae": 74.67038908458892,
+        "best_params": {
+          "num_layers": 3,
+          "hidden_dim": 256,
+          "dropout": 0.1,
+          "learning_rate": 0.0005,
+          "weight_decay": 0.0,
+          "batch_size": 32
+        }
+      },
+      "MP-KV": {
+        "study_name": "DeepGCN_STL_MATCHED_MP-KV_NOPRUNE_V2",
+        "trial_counts": {
+          "RUNNING": 0,
+          "COMPLETE": 30,
+          "PRUNED": 0,
+          "FAIL": 0,
+          "WAITING": 0
+        },
+        "best_trial": 29,
+        "best_validation_mae": 25.050521850585938,
+        "best_params": {
+          "num_layers": 3,
+          "hidden_dim": 64,
+          "dropout": 0.1,
+          "learning_rate": 0.001,
+          "weight_decay": 0.0,
+          "batch_size": 32
+        }
+      },
+      "P-KV": {
+        "study_name": "DeepGCN_STL_MATCHED_P-KV_NOPRUNE_V2",
+        "trial_counts": {
+          "RUNNING": 0,
+          "COMPLETE": 30,
+          "PRUNED": 0,
+          "FAIL": 1,
+          "WAITING": 0
+        },
+        "best_trial": 28,
+        "best_validation_mae": 30.66170856344289,
+        "best_params": {
+          "num_layers": 16,
+          "hidden_dim": 256,
+          "dropout": 0.1,
+          "learning_rate": 0.001,
+          "weight_decay": 0.0,
+          "batch_size": 32
+        }
+      },
+      "NP-VAN": {
+        "study_name": "DeepGCN_STL_MATCHED_NP-VAN_NOPRUNE_V2",
+        "trial_counts": {
+          "RUNNING": 0,
+          "COMPLETE": 30,
+          "PRUNED": 0,
+          "FAIL": 0,
+          "WAITING": 0
+        },
+        "best_trial": 26,
+        "best_validation_mae": 27.361356404301496,
+        "best_params": {
+          "num_layers": 16,
+          "hidden_dim": 200,
+          "dropout": 0.2,
+          "learning_rate": 0.001,
+          "weight_decay": 0.0,
+          "batch_size": 32
+        }
+      },
+      "SP-VAN": {
+        "study_name": "DeepGCN_STL_MATCHED_SP-VAN_NOPRUNE_V2",
+        "trial_counts": {
+          "RUNNING": 0,
+          "COMPLETE": 30,
+          "PRUNED": 0,
+          "FAIL": 0,
+          "WAITING": 0
+        },
+        "best_trial": 0,
+        "best_validation_mae": 27.411976213014675,
+        "best_params": {
+          "num_layers": 16,
+          "hidden_dim": 200,
+          "dropout": 0.1,
+          "learning_rate": 0.001,
+          "weight_decay": 0.0,
+          "batch_size": 32
+        }
+      },
+      "MP-VAN": {
+        "study_name": "DeepGCN_STL_MATCHED_MP-VAN_NOPRUNE_V2",
+        "trial_counts": {
+          "RUNNING": 0,
+          "COMPLETE": 30,
+          "PRUNED": 0,
+          "FAIL": 0,
+          "WAITING": 0
+        },
+        "best_trial": 25,
+        "best_validation_mae": 43.66598233309659,
+        "best_params": {
+          "num_layers": 8,
+          "hidden_dim": 256,
+          "dropout": 0.1,
+          "learning_rate": 0.001,
+          "weight_decay": 0.0,
+          "batch_size": 32
+        }
+      },
+      "P-VAN": {
+        "study_name": "DeepGCN_STL_MATCHED_P-VAN_NOPRUNE_V2",
+        "trial_counts": {
+          "RUNNING": 0,
+          "COMPLETE": 30,
+          "PRUNED": 0,
+          "FAIL": 0,
+          "WAITING": 0
+        },
+        "best_trial": 27,
+        "best_validation_mae": 46.36773221848458,
+        "best_params": {
+          "num_layers": 3,
+          "hidden_dim": 200,
+          "dropout": 0.1,
+          "learning_rate": 0.001,
+          "weight_decay": 0.0,
+          "batch_size": 32
+        }
+      }
+    }
+  }
+}

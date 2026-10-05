@@ -1,0 +1,37 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Notebook and editor state
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
+
+# Data, graph caches, and model artifacts
+**/data/
+**/dataset/
+**/cache/
+**/checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.h5
+
+# Experiment state and generated outputs
+**/outputs/
+**/output/
+**/logs/
+**/wandb/
+**/lightning_logs/
+*.db
+*.db-*
+
+# Server-only historical material
+**/archive/
+**/deprecated/
