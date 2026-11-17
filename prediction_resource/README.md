@@ -37,3 +37,20 @@ and cited literature remain subject to their respective source terms.
 The workbook-generation and diagnostic code is provided under
 `PAGTN/src/multi_task/`, and the prediction-resource notebook is under
 `PAGTN/src/notebooks/05_prediction_resource/`.
+
+## Structural-partition records
+
+Two CSV files report the molecule and observed endpoint-label counts used to
+assess structure-based data separation in the revised study:
+
+- `morgan_cluster_partition_endpoint_counts.csv` contains counts for every
+  inner-training, inner-validation, and outer-test Morgan-fingerprint
+  chemical-cluster partition.
+- `bemis_murcko_partition_endpoint_counts.csv` contains the corresponding
+  counts from the strict Bemis--Murcko scaffold feasibility assessment.
+
+The strict scaffold partitions were not used for an eight-endpoint model
+comparison because MP-K had no inner-validation labels in any fold and no
+outer-test labels in three folds. They are provided to document why the
+Morgan-fingerprint chemical-cluster partitions were used for the structural
+sensitivity analysis.
