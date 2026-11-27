@@ -1,0 +1,232 @@
+{
+  "status": "PASS",
+  "cpu_only": true,
+  "network_used": false,
+  "notebook_executed": false,
+  "input_files_unchanged_during_audit": true,
+  "checkpoint_matches_historical_input_hash": true,
+  "trained_reference_matches_historical_reference_hash": true,
+  "raw_records": 367066,
+  "numeric_records": 367066,
+  "in_range_records": 366414,
+  "range_filter_removed": 652,
+  "six_endpoint_selected_records": 146654,
+  "identified_records_before_chemistry": 146650,
+  "molecule_endpoint_targets_before_chemistry": 56915,
+  "molecules_before_chemistry": 45782,
+  "invalid_molecules_removed": 7,
+  "rare_heavy_atom_molecules_removed": 69,
+  "final_molecules": 45706,
+  "final_targets": 56820,
+  "final_measurements": 146503,
+  "repeat_targets": 14552,
+  "counts_internal": {
+    "NP-KV": 11049,
+    "NP-VAN": 6294,
+    "P-KV": 3569,
+    "P-VAN": 3434,
+    "SP-KV": 406,
+    "SP-VAN": 32068
+  },
+  "repeat_target_sample_sd_medians_display_order": {
+    "NP-KV": 7.621372618382815,
+    "SNP-KV": 7.16676356523639,
+    "P-KV": 13.027023195393976,
+    "NP-VAN": 7.371114795831994,
+    "SNP-VAN": 7.0710678118654755,
+    "P-VAN": 12.016944910024998
+  },
+  "identical_canonical_smiles_inchi_duplicates": 1,
+  "reference_comparisons": {
+    "final_dataset": {
+      "path": "C:\\Users\\nang\\PredictRI\\6tasks_DataPreprocessing\\multi_task_6RI_dataset_final_with_smiles_groups.csv",
+      "sha256": "1b234f562ae96d7e60e7d6f34ac8b1aefbbeb955cd3212f63d4e08769ca9fe10",
+      "molecule_membership_identical": true,
+      "label_masks_and_counts_identical": true,
+      "all_target_means_reconstructed": true,
+      "canonical_smiles_exact_text_match_molecules": 45706,
+      "target_comparisons": [
+        {
+          "endpoint": "NP-KV",
+          "endpoint_display": "NP-KV",
+          "labels": 11049,
+          "max_absolute_mean_difference": 6.821210263296962e-13,
+          "means_match_absolute_tolerance_1e_minus_9": true
+        },
+        {
+          "endpoint": "SP-KV",
+          "endpoint_display": "SNP-KV",
+          "labels": 406,
+          "max_absolute_mean_difference": 9.094947017729282e-13,
+          "means_match_absolute_tolerance_1e_minus_9": true
+        },
+        {
+          "endpoint": "P-KV",
+          "endpoint_display": "P-KV",
+          "labels": 3569,
+          "max_absolute_mean_difference": 4.547473508864641e-13,
+          "means_match_absolute_tolerance_1e_minus_9": true
+        },
+        {
+          "endpoint": "NP-VAN",
+          "endpoint_display": "NP-VAN",
+          "labels": 6294,
+          "max_absolute_mean_difference": 6.821210263296962e-13,
+          "means_match_absolute_tolerance_1e_minus_9": true
+        },
+        {
+          "endpoint": "SP-VAN",
+          "endpoint_display": "SNP-VAN",
+          "labels": 32068,
+          "max_absolute_mean_difference": 4.547473508864641e-13,
+          "means_match_absolute_tolerance_1e_minus_9": true
+        },
+        {
+          "endpoint": "P-VAN",
+          "endpoint_display": "P-VAN",
+          "labels": 3434,
+          "max_absolute_mean_difference": 4.547473508864641e-13,
+          "means_match_absolute_tolerance_1e_minus_9": true
+        }
+      ]
+    },
+    "trained_reference": {
+      "path": "C:\\Users\\nang\\PredictRI\\6tasks_Dataset_Characterization\\Multi-Task-TRAIN.csv",
+      "sha256": "1b234f562ae96d7e60e7d6f34ac8b1aefbbeb955cd3212f63d4e08769ca9fe10",
+      "molecule_membership_identical": true,
+      "label_masks_and_counts_identical": true,
+      "all_target_means_reconstructed": true,
+      "canonical_smiles_exact_text_match_molecules": 45706,
+      "target_comparisons": [
+        {
+          "endpoint": "NP-KV",
+          "endpoint_display": "NP-KV",
+          "labels": 11049,
+          "max_absolute_mean_difference": 6.821210263296962e-13,
+          "means_match_absolute_tolerance_1e_minus_9": true
+        },
+        {
+          "endpoint": "SP-KV",
+          "endpoint_display": "SNP-KV",
+          "labels": 406,
+          "max_absolute_mean_difference": 9.094947017729282e-13,
+          "means_match_absolute_tolerance_1e_minus_9": true
+        },
+        {
+          "endpoint": "P-KV",
+          "endpoint_display": "P-KV",
+          "labels": 3569,
+          "max_absolute_mean_difference": 4.547473508864641e-13,
+          "means_match_absolute_tolerance_1e_minus_9": true
+        },
+        {
+          "endpoint": "NP-VAN",
+          "endpoint_display": "NP-VAN",
+          "labels": 6294,
+          "max_absolute_mean_difference": 6.821210263296962e-13,
+          "means_match_absolute_tolerance_1e_minus_9": true
+        },
+        {
+          "endpoint": "SP-VAN",
+          "endpoint_display": "SNP-VAN",
+          "labels": 32068,
+          "max_absolute_mean_difference": 4.547473508864641e-13,
+          "means_match_absolute_tolerance_1e_minus_9": true
+        },
+        {
+          "endpoint": "P-VAN",
+          "endpoint_display": "P-VAN",
+          "labels": 3434,
+          "max_absolute_mean_difference": 4.547473508864641e-13,
+          "means_match_absolute_tolerance_1e_minus_9": true
+        }
+      ]
+    }
+  },
+  "strict_components": [
+    {
+      "scheme": "strict_publication",
+      "key_fields": [
+        "publication_key"
+      ],
+      "tied_inchi_molecule_all_endpoints": true,
+      "tied_identical_canonical_smiles": true,
+      "components": 665,
+      "largest_component_molecules": 38834,
+      "largest_component_fraction": 0.8496477486544436,
+      "molecules_outside_largest_component": 6872,
+      "non_singleton_components": 115,
+      "singleton_components": 550,
+      "known_groups": 1645,
+      "all_known_group_members_in_one_component_verified": true,
+      "interpretation": "Any split made from complete components preserves all recorded source/phase memberships and molecule identities. Large components constrain balanced broad splits; they do not establish that every targeted holdout is impossible.",
+      "missing_metadata_note": "Unknown source/phase metadata is not a shared group; disjointness cannot be certified for unobserved or aliased labels."
+    },
+    {
+      "scheme": "strict_active_phase",
+      "key_fields": [
+        "active_phase_key"
+      ],
+      "tied_inchi_molecule_all_endpoints": true,
+      "tied_identical_canonical_smiles": true,
+      "components": 4,
+      "largest_component_molecules": 45675,
+      "largest_component_fraction": 0.9993217520675622,
+      "molecules_outside_largest_component": 31,
+      "non_singleton_components": 4,
+      "singleton_components": 0,
+      "known_groups": 140,
+      "all_known_group_members_in_one_component_verified": true,
+      "interpretation": "Any split made from complete components preserves all recorded source/phase memberships and molecule identities. Large components constrain balanced broad splits; they do not establish that every targeted holdout is impossible.",
+      "missing_metadata_note": "Unknown source/phase metadata is not a shared group; disjointness cannot be certified for unobserved or aliased labels."
+    },
+    {
+      "scheme": "strict_publication_and_phase",
+      "key_fields": [
+        "publication_key",
+        "active_phase_key"
+      ],
+      "tied_inchi_molecule_all_endpoints": true,
+      "tied_identical_canonical_smiles": true,
+      "components": 4,
+      "largest_component_molecules": 45675,
+      "largest_component_fraction": 0.9993217520675622,
+      "molecules_outside_largest_component": 31,
+      "non_singleton_components": 4,
+      "singleton_components": 0,
+      "known_groups": 1785,
+      "all_known_group_members_in_one_component_verified": true,
+      "interpretation": "Any split made from complete components preserves all recorded source/phase memberships and molecule identities. Large components constrain balanced broad splits; they do not establish that every targeted holdout is impossible.",
+      "missing_metadata_note": "Unknown source/phase metadata is not a shared group; disjointness cannot be certified for unobserved or aliased labels."
+    },
+    {
+      "scheme": "compound_page_not_publication",
+      "key_fields": [
+        "compound_page_key"
+      ],
+      "tied_inchi_molecule_all_endpoints": true,
+      "tied_identical_canonical_smiles": true,
+      "components": 45705,
+      "largest_component_molecules": 2,
+      "largest_component_fraction": 4.3757931125016406e-05,
+      "molecules_outside_largest_component": 45704,
+      "non_singleton_components": 1,
+      "singleton_components": 45704,
+      "known_groups": 46469,
+      "all_known_group_members_in_one_component_verified": true,
+      "interpretation": "Any split made from complete components preserves all recorded source/phase memberships and molecule identities. Large components constrain balanced broad splits; they do not establish that every targeted holdout is impossible.",
+      "missing_metadata_note": "Unknown source/phase metadata is not a shared group; disjointness cannot be certified for unobserved or aliased labels."
+    }
+  ],
+  "limitations": [
+    "Starts from existing extracted CSV; original HTML extraction was not rerun or independently validated.",
+    "Recorded Reference is a citation label, not a globally unique resolved publication identifier. Aliases, incomplete references, or label collisions may affect grouping.",
+    "Active phase labels are operational vendor strings; normalization does not establish chemical equivalence or matched column dimensions, flow, carrier gas, film thickness, setpoint, or ramp conditions.",
+    "SD combines publication, stationary phase, temperature, experimental-condition and possible extraction variation. It does not isolate any causal contribution and is undefined for singleton targets.",
+    "Repeated records were preserved exactly as historical averaging; possible duplicate reporting or nonindependent observations are not deduplicated.",
+    "Chemical identity uses historical cleaned full InChI plus exact canonical-SMILES ties for the split diagnostic; no salt/tautomer/constitution-only identity collapse was invented.",
+    "Missing metadata prevents certifying true publication/phase disjointness beyond recorded normalized labels.",
+    "Largest-component constraints do not prove every targeted source/phase holdout impossible; exported group closures allow individual design assessment.",
+    "This audit does not estimate source-specific performance or validate generalization to matched temperature programs/physical stationary-phase compositions."
+  ]
+}

@@ -1,0 +1,452 @@
+Active phase,phase_from_heading,phase_corrected,endpoint_display,in_range_records
+5 % Phenyl methyl siloxane,non_polar,semi_nonpolar,SNP-KV,58
+5 % Phenyl methyl siloxane,non_polar,semi_nonpolar,SNP-VAN,24550
+5 % Phenyl methyl siloxane,non_polar,semi_nonpolar,,11808
+5 % Phenyl methylsiloxane,non_polar,semi_nonpolar,,48
+5 % Phenyl polydimethyl siloxane,non_polar,semi_nonpolar,,153
+5 % Phenyl silicone,non_polar,semi_nonpolar,,13
+AT-1,non_polar,non_polar,,28
+AT-5,non_polar,semi_nonpolar,,200
+AT-Wax,polar,polar,P-VAN,590
+AT-Wax,polar,polar,,183
+Adamantyl siloxane,non_polar,non_polar,,14
+Apieson L,non_polar,non_polar,,164
+Apieson L / KOH,non_polar,non_polar,,154
+Apieson M,non_polar,non_polar,,89
+Apiezon,non_polar,non_polar,NP-KV,79
+Apiezon,non_polar,non_polar,,34
+Apiezon L,non_polar,non_polar,NP-KV,3297
+Apiezon L,non_polar,non_polar,NP-VAN,42
+Apiezon L,non_polar,non_polar,,947
+Apiezon L + KF,non_polar,non_polar,NP-KV,93
+Apiezon L + KOH,non_polar,non_polar,NP-KV,21
+Apiezon LH + KF,non_polar,non_polar,NP-KV,42
+Apiezon M,non_polar,non_polar,NP-KV,667
+Apiezon M,non_polar,non_polar,NP-VAN,71
+Apiezon M,non_polar,non_polar,,209
+Apiezon N,non_polar,non_polar,NP-KV,14
+Apolane,non_polar,non_polar,NP-KV,396
+Apolane,non_polar,non_polar,,125
+AquaWax,polar,polar,,27
+BP-1,non_polar,non_polar,NP-KV,237
+BP-1,non_polar,non_polar,NP-VAN,1750
+BP-1,non_polar,non_polar,,3669
+BP-20,polar,polar,P-VAN,1462
+BP-20,polar,polar,,1774
+BP-21,polar,polar,,26
+BP-5,non_polar,semi_nonpolar,SNP-VAN,136
+BP-5,non_polar,semi_nonpolar,,623
+BPA-1,non_polar,non_polar,,7
+BPX-5,non_polar,semi_nonpolar,SNP-KV,28
+BPX-5,non_polar,semi_nonpolar,SNP-VAN,925
+BPX-5,non_polar,semi_nonpolar,,2337
+BPX5,non_polar,semi_nonpolar,,101
+C103H208,non_polar,non_polar,,20
+C30W,polar,polar,,2
+"C78, Branched paraffin",non_polar,non_polar,NP-KV,244
+CAM,polar,polar,P-VAN,42
+CB-1,non_polar,non_polar,,122
+CBP-1,non_polar,non_polar,NP-VAN,110
+CBP-1,non_polar,non_polar,,282
+CBP-20,polar,polar,,65
+CBP-5,non_polar,semi_nonpolar,SNP-KV,29
+CBP-5,non_polar,semi_nonpolar,,206
+CP Sil 2,non_polar,non_polar,NP-KV,63
+CP Sil 2,non_polar,non_polar,,56
+CP Sil 5 CB,non_polar,semi_nonpolar,SNP-KV,122
+CP Sil 5 CB,non_polar,semi_nonpolar,SNP-VAN,1879
+CP Sil 5 CB,non_polar,semi_nonpolar,,4264
+CP Sil 8 CB,non_polar,non_polar,NP-KV,9
+CP Sil 8 CB,non_polar,non_polar,NP-VAN,530
+CP Sil 8 CB,non_polar,non_polar,,2505
+CP Sil-5 CB,non_polar,semi_nonpolar,,23
+CP Wax 52 CB,polar,polar,,135
+CP-SIL8,non_polar,non_polar,,14
+CP-Sil,non_polar,non_polar,,188
+CP-Sil 5,non_polar,semi_nonpolar,,119
+CP-Sil 5 CB,non_polar,semi_nonpolar,,533
+CP-Sil 5 Cb,non_polar,semi_nonpolar,,52
+CP-Sil 8 CB,non_polar,non_polar,,74
+CP-Sil 8CB-MS,non_polar,non_polar,NP-VAN,274
+CP-Sil 8CB-MS,non_polar,non_polar,,290
+CP-Sil PONA GB,non_polar,non_polar,NP-VAN,75
+CP-Sil5 CB MS,non_polar,semi_nonpolar,,132
+CP-Sil8,non_polar,non_polar,,18
+CP-WAX 57CB,polar,polar,P-VAN,328
+CP-WAX 57CB,polar,polar,,29
+CP-Wax,polar,polar,P-KV,44
+CP-Wax,polar,polar,P-VAN,6
+CP-Wax,polar,polar,,155
+CP-Wax 52 CB,polar,polar,,205
+CP-Wax 52CB,polar,polar,P-VAN,1228
+CP-Wax 52CB,polar,polar,,1324
+CP-Wax 57 CB,polar,polar,,23
+CP-Wax 58CB,polar,polar,P-VAN,48
+CP-Wax 58CB,polar,polar,,43
+CP-Wax CB,polar,polar,,33
+CW 20M,polar,polar,,64
+Carbowax,polar,polar,P-KV,9
+Carbowax,polar,polar,P-VAN,68
+Carbowax,polar,polar,,960
+Carbowax 20M,polar,polar,P-KV,3208
+Carbowax 20M,polar,polar,P-VAN,1263
+Carbowax 20M,polar,polar,,7738
+Carbowax 20M + Igepal (20:1),polar,polar,P-KV,23
+Carbowax 20M / KOH,polar,polar,,109
+Carbowax 20M-TPA,polar,polar,,25
+"Carbowax 400, Carbowax 20M, Carbowax 1540, Carbowax 4000, Superox 06, PEG 20M, etc.",polar,polar,,305
+Carbowax 4000,polar,polar,P-KV,21
+Carbowax 40M,polar,polar,P-KV,78
+Carbowax 40M,polar,polar,P-VAN,18
+Carbowax 6000,polar,polar,P-KV,10
+Carbowax 6M,polar,polar,,11
+Carbowax PEG CB,polar,polar,,23
+Carbowax-PEG,polar,polar,,65
+Chromosorb 101,non_polar,non_polar,NP-VAN,5
+Col-Elite 5MS,non_polar,semi_nonpolar,,91
+Cross-Linked Methylsilicone,non_polar,non_polar,NP-KV,15
+Cross-Linked Methylsilicone,non_polar,non_polar,NP-VAN,226
+Cross-Linked Methylsilicone,non_polar,non_polar,,345
+Cross-linked FFAP,polar,polar,,24
+DB-1,non_polar,non_polar,NP-KV,1062
+DB-1,non_polar,non_polar,NP-VAN,4195
+DB-1,non_polar,non_polar,,15848
+DB-1 HT,non_polar,non_polar,,6
+DB-1 MS,non_polar,non_polar,,79
+DB-1-MS,non_polar,non_polar,,157
+DB-1MS,non_polar,non_polar,NP-KV,5
+DB-1MS,non_polar,non_polar,,190
+DB-5,non_polar,semi_nonpolar,SNP-KV,442
+DB-5,non_polar,semi_nonpolar,SNP-VAN,8159
+DB-5,non_polar,semi_nonpolar,,22743
+DB-5 MS,non_polar,semi_nonpolar,,1482
+DB-5; CP-Sil 8 CB,non_polar,semi_nonpolar,,10
+DB-5HT,non_polar,semi_nonpolar,,14
+DB-5MS,non_polar,semi_nonpolar,SNP-KV,5
+DB-5MS,non_polar,semi_nonpolar,SNP-VAN,1032
+DB-5MS,non_polar,semi_nonpolar,,3068
+DB-FFAP,polar,polar,P-VAN,345
+DB-FFAP,polar,polar,,846
+DB-Innowax,polar,polar,,23
+DB-Petro,non_polar,non_polar,NP-VAN,114
+DB-Petro,non_polar,non_polar,,13
+DB-Wax,polar,polar,P-KV,201
+DB-Wax,polar,polar,P-VAN,7494
+DB-Wax,polar,polar,,14947
+DB-Wax Etr,polar,polar,P-VAN,121
+DB-Wax Etr,polar,polar,,210
+DB5-30W,non_polar,semi_nonpolar,,16
+DBP-5,non_polar,semi_nonpolar,,99
+DC-200,non_polar,non_polar,NP-KV,162
+DC-200,non_polar,non_polar,,63
+DC-400,non_polar,non_polar,,59
+DP-5,non_polar,semi_nonpolar,,47
+Dexsil 300,non_polar,non_polar,NP-KV,64
+Dexsil 300,non_polar,non_polar,,264
+Dexsil 400,non_polar,non_polar,NP-KV,6
+Durabond-5,non_polar,semi_nonpolar,,19
+E-301,non_polar,non_polar,NP-KV,122
+E-301,non_polar,non_polar,,33
+EC-1,non_polar,non_polar,NP-KV,33
+EC-1,non_polar,non_polar,,19
+EC-1000,polar,polar,,111
+EC-5,non_polar,semi_nonpolar,,39
+EC-WAX,polar,polar,P-VAN,22
+EC-WAX,polar,polar,,21
+Elite-1,non_polar,non_polar,,94
+Elite-5 MS,non_polar,semi_nonpolar,,110
+Elite-5MS,non_polar,semi_nonpolar,,103
+Equity-5,non_polar,semi_nonpolar,SNP-VAN,46
+Equity-5 MS,non_polar,semi_nonpolar,,24
+Equity-5MS,non_polar,semi_nonpolar,SNP-VAN,42
+FFAP,polar,polar,P-KV,136
+FFAP,polar,polar,P-VAN,368
+FFAP,polar,polar,,2483
+FFAP-CB,polar,polar,,35
+FSOT-RSL-200,non_polar,non_polar,,57
+GP SP 2100 DB,non_polar,non_polar,,1
+HG-5,non_polar,semi_nonpolar,,35
+HP Innowax,polar,polar,,271
+HP Innowax FSP,polar,polar,,501
+HP Ultra 1,non_polar,non_polar,,14
+HP Ultra 2,non_polar,non_polar,,16
+HP Ultra-1,non_polar,non_polar,,7
+HP-1,non_polar,non_polar,NP-KV,908
+HP-1,non_polar,non_polar,NP-VAN,818
+HP-1,non_polar,non_polar,,3351
+HP-101,non_polar,non_polar,NP-KV,35
+HP-101,non_polar,non_polar,NP-VAN,190
+HP-101,non_polar,non_polar,,186
+HP-1MS,non_polar,non_polar,,4
+HP-20M,polar,polar,P-VAN,383
+HP-20M,polar,polar,,476
+HP-5,non_polar,semi_nonpolar,SNP-KV,203
+HP-5,non_polar,semi_nonpolar,SNP-VAN,4926
+HP-5,non_polar,semi_nonpolar,,12875
+HP-5 MS,non_polar,semi_nonpolar,,5659
+"HP-5 MS, DB-5 MS",non_polar,semi_nonpolar,,16
+HP-5MS,non_polar,semi_nonpolar,SNP-KV,2
+HP-5MS,non_polar,semi_nonpolar,SNP-VAN,3353
+HP-5MS,non_polar,semi_nonpolar,,8798
+HP-FFAP,polar,polar,P-VAN,62
+HP-FFAP,polar,polar,,497
+HP-Innowax,polar,polar,P-KV,186
+HP-Innowax,polar,polar,P-VAN,417
+HP-Innowax,polar,polar,,3272
+HP-Innowax FSC,polar,polar,,2730
+HP-PONA,non_polar,non_polar,NP-KV,86
+HP-PONA,non_polar,non_polar,,34
+HP-Wax,polar,polar,P-VAN,511
+HP-Wax,polar,polar,,512
+HP20Wax,polar,polar,P-VAN,26
+HP5-MS,non_polar,semi_nonpolar,,16
+HT-5,non_polar,semi_nonpolar,SNP-VAN,99
+HT-5,non_polar,semi_nonpolar,,33
+Innowax,polar,polar,P-VAN,255
+Innowax,polar,polar,,1799
+Innowax FSC,polar,polar,,1956
+JXR,non_polar,non_polar,,79
+LM-1,non_polar,non_polar,NP-KV,52
+LM-1,non_polar,non_polar,,11
+LM-120,polar,polar,P-VAN,35
+LM-5,non_polar,semi_nonpolar,,243
+MDN-5,non_polar,semi_nonpolar,SNP-VAN,119
+MDN-5,non_polar,semi_nonpolar,,300
+MFE-73,non_polar,non_polar,,118
+MPS-5,non_polar,semi_nonpolar,,8
+MS5,non_polar,semi_nonpolar,SNP-VAN,35
+Mega 5 MS,non_polar,semi_nonpolar,,32
+Mega 5MS,non_polar,semi_nonpolar,SNP-VAN,354
+Mega-5,non_polar,semi_nonpolar,,54
+Megawax,polar,polar,P-VAN,138
+Methyl Silicone,non_polar,non_polar,NP-KV,466
+Methyl Silicone,non_polar,non_polar,NP-VAN,765
+Methyl Silicone,non_polar,non_polar,,5452
+Methyl phenyl siloxane (not specified),non_polar,non_polar,,56
+Methyl silicone,non_polar,non_polar,,15
+Methylsiloxane + 5 % Ph-groups,non_polar,semi_nonpolar,,26
+"Methylsiloxane, 5 % Ph groups",non_polar,semi_nonpolar,,45
+NB-20M,polar,polar,,113
+NB-30,non_polar,non_polar,,328
+NB-351,polar,polar,,149
+Nonpolar,non_polar,non_polar,NP-KV,60
+Nonpolar,non_polar,non_polar,,76
+Nukol,polar,polar,,63
+OV-1,non_polar,non_polar,NP-KV,2946
+OV-1,non_polar,non_polar,NP-VAN,2166
+OV-1,non_polar,non_polar,,3551
+"OV-1, SE-30, Methyl silicone, SP-2100, OV-101, DB-1, etc.",non_polar,non_polar,,1149
+OV-101,non_polar,non_polar,NP-KV,5854
+OV-101,non_polar,non_polar,NP-VAN,1459
+OV-101,non_polar,non_polar,,9164
+OV-22,non_polar,non_polar,,3
+OV-3,non_polar,non_polar,NP-KV,228
+OV-3,non_polar,non_polar,,38
+OV-351,polar,polar,P-KV,3034
+OV-351,polar,polar,P-VAN,925
+OV-351,polar,polar,,13
+OV-5,non_polar,semi_nonpolar,SNP-VAN,15
+OV-5,non_polar,semi_nonpolar,,104
+OV-73,non_polar,non_polar,,36
+Octacosane,non_polar,non_polar,NP-KV,12
+Optima 1,non_polar,non_polar,,36
+Optima 5,non_polar,semi_nonpolar,SNP-VAN,82
+Optima-1,non_polar,non_polar,,128
+Optima-5,non_polar,semi_nonpolar,,146
+Optima-5 MS,non_polar,semi_nonpolar,,53
+Optima-5MS,non_polar,semi_nonpolar,,69
+PB-1,non_polar,non_polar,NP-KV,33
+PB-1,non_polar,non_polar,,37
+PE-1HT,non_polar,non_polar,,5
+PE-5,non_polar,semi_nonpolar,SNP-VAN,74
+PE-5,non_polar,semi_nonpolar,,122
+PE-5ht,non_polar,semi_nonpolar,SNP-VAN,74
+PE-5ms,non_polar,semi_nonpolar,SNP-VAN,35
+PE-Wax,polar,polar,,56
+PEG,polar,polar,P-VAN,23
+PEG,polar,polar,,86
+PEG 20M,polar,polar,P-KV,4
+PEG 20M,polar,polar,,36
+PEG 4000,polar,polar,P-KV,1299
+PEG-1000,polar,polar,,34
+PEG-2000,polar,polar,P-KV,635
+PEG-20M,polar,polar,P-KV,2207
+PEG-20M,polar,polar,P-VAN,226
+PEG-20M,polar,polar,,951
+PEG-20M Innowax,polar,polar,,35
+PEG-40M,polar,polar,P-KV,244
+PEG-40M,polar,polar,P-VAN,36
+PEG-40M,polar,polar,,506
+PEG-40M+KF,polar,polar,P-KV,10
+PEG-40M/KF,polar,polar,P-KV,22
+PMS-100,non_polar,non_polar,NP-KV,140
+PMS-1000,non_polar,non_polar,NP-KV,32
+PMS-1000,non_polar,non_polar,,3
+PONA,non_polar,non_polar,NP-KV,82
+PONA,non_polar,non_polar,NP-VAN,158
+PONA,non_polar,non_polar,,327
+PS-255,non_polar,non_polar,NP-KV,23
+PS-255,non_polar,non_polar,,16
+PTE-5,non_polar,semi_nonpolar,,259
+Permaphase DMS,non_polar,non_polar,NP-KV,24
+Petrocol DH,non_polar,non_polar,NP-KV,99
+Petrocol DH,non_polar,non_polar,NP-VAN,931
+Petrocol DH,non_polar,non_polar,,574
+Petrocol DH-100,non_polar,non_polar,,279
+Polidimethyl siloxane,non_polar,non_polar,,27
+Polydimethyl siloxane,non_polar,non_polar,,1387
+Polydimethyl siloxane with 5 % Ph,non_polar,semi_nonpolar,,31
+Polydimethyl siloxane with 5 % Ph groups,non_polar,semi_nonpolar,,819
+Polydimethyl siloxane with 5 % phenyl groups,non_polar,semi_nonpolar,,50
+"Polydimethyl siloxane, 5 % phenyl",non_polar,semi_nonpolar,,163
+"Polydimethyl siloxane, 5 % phenyl groups",non_polar,semi_nonpolar,,1
+"Polydimethyl siloxane, unknown content of Ph-groups",non_polar,non_polar,,92
+Polydimethyl siloxane: CP-Sil 5 CB,non_polar,semi_nonpolar,,275
+Polydimethyl siloxanes,non_polar,non_polar,,901
+Polyethylene Glycol,polar,polar,P-KV,82
+Polyethylene Glycol,polar,polar,P-VAN,34
+Polyethylene Glycol,polar,polar,,130
+Polyethylene Glycol 4000,polar,polar,P-KV,401
+Polyethylene glycol (Free Fatty Acid Phase),polar,polar,,49
+"Polymethylsiloxane, (PMS-20000)",non_polar,non_polar,NP-KV,44
+"Polymethylsiloxane, (PMS-20000)",non_polar,non_polar,,124
+PoraPLOT Q,non_polar,non_polar,NP-KV,48
+Porapack Q,non_polar,non_polar,NP-KV,38
+Porapack Q,non_polar,non_polar,,15
+RH-5MS,non_polar,semi_nonpolar,SNP-VAN,6
+RSL-150,non_polar,non_polar,NP-VAN,9
+RSL-150,non_polar,non_polar,,75
+RSL-200,non_polar,non_polar,NP-VAN,74
+RSL-200,non_polar,non_polar,,631
+RTV-502,non_polar,non_polar,,2
+RTX-1,non_polar,non_polar,NP-KV,8
+RTX-1,non_polar,non_polar,NP-VAN,752
+RTX-1,non_polar,non_polar,,1222
+RTX-5,non_polar,semi_nonpolar,SNP-KV,15
+RTX-5,non_polar,semi_nonpolar,SNP-VAN,899
+RTX-5,non_polar,semi_nonpolar,,730
+RTX-5 MS,non_polar,semi_nonpolar,SNP-VAN,152
+RTX-5 MS,non_polar,semi_nonpolar,,377
+RTX-5 Sil MS,non_polar,semi_nonpolar,,22
+RTX-5Sil,non_polar,semi_nonpolar,SNP-VAN,12
+RTX-5Sil,non_polar,semi_nonpolar,,68
+RTX-5Sil MS,non_polar,semi_nonpolar,SNP-VAN,10
+RTX-5Sil MS,non_polar,semi_nonpolar,,13
+RTX-Wax,polar,polar,P-VAN,908
+RTX-Wax,polar,polar,,544
+RTx-1,non_polar,non_polar,,87
+RTx-5 Sil MS,non_polar,semi_nonpolar,,68
+Rxi-5 MS,non_polar,semi_nonpolar,,57
+SBP-5,non_polar,semi_nonpolar,SNP-VAN,18
+SE-30,non_polar,non_polar,NP-KV,10849
+SE-30,non_polar,non_polar,NP-VAN,2779
+SE-30,non_polar,non_polar,,6204
+SE-30 (10 %) + CW-20M (1 %),non_polar,non_polar,,18
+SE-30 MS,non_polar,non_polar,,39
+SE-30+Igepal,non_polar,non_polar,,92
+SE-33,non_polar,non_polar,NP-KV,6
+SE-52,non_polar,non_polar,NP-KV,94
+SE-52,non_polar,non_polar,NP-VAN,558
+SE-52,non_polar,non_polar,,2401
+SE-52/54,non_polar,non_polar,,6
+SE-54,non_polar,non_polar,NP-KV,311
+SE-54,non_polar,non_polar,NP-VAN,774
+SE-54,non_polar,non_polar,,3315
+SF-96,non_polar,non_polar,NP-KV,323
+SF-96,non_polar,non_polar,,193
+SF96+Igepal,non_polar,non_polar,,60
+SLB-5 MS,non_polar,semi_nonpolar,,1033
+SLB-5MS,non_polar,semi_nonpolar,SNP-VAN,207
+SLB-5MS,non_polar,semi_nonpolar,,176
+SLB-5ms,non_polar,semi_nonpolar,SNP-VAN,14
+SOLGel-Wax,polar,polar,,459
+SP 2100,non_polar,non_polar,,37
+SP-1000,polar,polar,P-KV,282
+SP-1000,polar,polar,P-VAN,110
+SP-1000,polar,polar,,99
+SP-2100,non_polar,non_polar,NP-KV,28
+SP-2100,non_polar,non_polar,NP-VAN,83
+SP-2100,non_polar,non_polar,,60
+SPB-1,non_polar,non_polar,NP-KV,204
+SPB-1,non_polar,non_polar,NP-VAN,1415
+SPB-1,non_polar,non_polar,,2195
+SPB-1000,polar,polar,,1
+SPB-5,non_polar,semi_nonpolar,SNP-KV,2
+SPB-5,non_polar,semi_nonpolar,SNP-VAN,786
+SPB-5,non_polar,semi_nonpolar,,1809
+SPB-Sulfur,non_polar,non_polar,NP-VAN,35
+SPB-Sulfur,non_polar,non_polar,,97
+SPD-1,non_polar,non_polar,NP-VAN,20
+SSP-1,non_polar,non_polar,,21
+SW-10,polar,polar,,83
+Se-30,non_polar,non_polar,,33
+Silicon High Vacuum Grease (obsolete),non_polar,non_polar,NP-KV,69
+"Siloxane, 5 % Ph",non_polar,semi_nonpolar,,168
+Solgel-1 (SGE),non_polar,non_polar,,22
+Squalane,non_polar,non_polar,NP-KV,9309
+Squalane,non_polar,non_polar,,1720
+Stabilwax,polar,polar,P-KV,2
+Stabilwax,polar,polar,P-VAN,188
+Stabilwax,polar,polar,,709
+Stabilwax DA,polar,polar,,42
+Supelco CO Wax-10,polar,polar,,131
+Supelcowax,polar,polar,P-VAN,104
+Supelcowax,polar,polar,,315
+Supelcowax 10,polar,polar,,409
+Supelcowax-10,polar,polar,P-KV,36
+Supelcowax-10,polar,polar,P-VAN,1743
+Supelcowax-10,polar,polar,,4173
+Supelcowax-20M,polar,polar,,19
+Supelko CO Wax,polar,polar,,129
+Superox 0.6; Carbowax 20M,polar,polar,,142
+Synachrom,non_polar,non_polar,,53
+TC-1,non_polar,non_polar,,10
+TC-FFAP,polar,polar,,218
+TC-WAX,polar,polar,,26
+TC-WAX FFS,polar,polar,,34
+TC-Wax,polar,polar,,832
+TR-1,non_polar,non_polar,,99
+TR-5 MS,non_polar,semi_nonpolar,,231
+TR-WAX,polar,polar,,38
+TRWAX,polar,polar,,33
+Triacontane,non_polar,non_polar,NP-KV,44
+UCW-98,non_polar,non_polar,NP-KV,26
+Ultra 1,non_polar,non_polar,,49
+Ultra 2,non_polar,non_polar,,55
+Ultra-1,non_polar,non_polar,NP-KV,96
+Ultra-1,non_polar,non_polar,NP-VAN,719
+Ultra-1,non_polar,non_polar,,1417
+Ultra-1 PONA,non_polar,non_polar,,1
+Ultra-2,non_polar,non_polar,NP-KV,4
+Ultra-2,non_polar,non_polar,NP-VAN,622
+Ultra-2,non_polar,non_polar,,388
+Ultra-ALLOY-5,non_polar,semi_nonpolar,,105
+VB-5,non_polar,semi_nonpolar,,38
+VF-1 MS,non_polar,non_polar,,21
+VF-5,non_polar,semi_nonpolar,,196
+VF-5 MS,non_polar,semi_nonpolar,,559
+VF-5MS,non_polar,semi_nonpolar,SNP-VAN,3018
+VF-5MS,non_polar,semi_nonpolar,,3889
+VF-Wax MS,polar,polar,,80
+Vacuum Grease Oil (VM-4),non_polar,non_polar,NP-KV,835
+WAX 51,polar,polar,,8
+WG-11,polar,polar,,20
+XTI-5,non_polar,semi_nonpolar,,43
+ZB-1,non_polar,non_polar,NP-KV,389
+ZB-1,non_polar,non_polar,NP-VAN,22
+ZB-1,non_polar,non_polar,,286
+ZB-1 MS,non_polar,non_polar,,73
+ZB-5,non_polar,semi_nonpolar,SNP-KV,7
+ZB-5,non_polar,semi_nonpolar,SNP-VAN,199
+ZB-5,non_polar,semi_nonpolar,,884
+ZB-5 MS,non_polar,semi_nonpolar,,48
+ZB-FFAP,polar,polar,P-VAN,16
+ZB-Wax,polar,polar,P-KV,52
+ZB-Wax,polar,polar,P-VAN,532
+ZB-Wax,polar,polar,,522
+ZEBRON-5,non_polar,semi_nonpolar,,13
+ZP-5,non_polar,semi_nonpolar,,39
+methyl silicone oil with 5% Igepal,non_polar,semi_nonpolar,,70
+n-Dotriacontane,non_polar,non_polar,NP-KV,7
+,non_polar,non_polar,,216
+,polar,polar,,16

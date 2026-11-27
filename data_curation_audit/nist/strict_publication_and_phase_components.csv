@@ -1,0 +1,5 @@
+component_id,molecules,molecule_fraction,targets,retained_records,NP-KV_targets,SNP-KV_targets,P-KV_targets,NP-VAN_targets,SNP-VAN_targets,P-VAN_targets
+strict_publication_and_phase_000001,45675,0.9993217520675622,56789,146442,11034,406,3569,6294,32068,3418
+strict_publication_and_phase_000002,16,0.00035006344900013125,16,16,0,0,0,0,0,16
+strict_publication_and_phase_000003,8,0.00017503172450006563,8,24,8,0,0,0,0,0
+strict_publication_and_phase_000004,7,0.00015315275893755743,7,21,7,0,0,0,0,0

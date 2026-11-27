@@ -1,0 +1,22 @@
+{
+  "source": {
+    "connected_components": 3,
+    "components_with_each_endpoint": {
+      "MP-K": 2,
+      "MP-VDK": 2
+    },
+    "strict_fivefold_all_midpolar_labels_feasible": false,
+    "strict_train_validation_test_all_midpolar_endpoints_feasible": false,
+    "interpretation": "Whole-source/column AND molecule-disjoint partitions with all labels retained; limited holdouts with exclusions are not ruled out"
+  },
+  "column": {
+    "connected_components": 2,
+    "components_with_each_endpoint": {
+      "MP-K": 2,
+      "MP-VDK": 1
+    },
+    "strict_fivefold_all_midpolar_labels_feasible": false,
+    "strict_train_validation_test_all_midpolar_endpoints_feasible": false,
+    "interpretation": "Whole-source/column AND molecule-disjoint partitions with all labels retained; limited holdouts with exclusions are not ruled out"
+  }
+}

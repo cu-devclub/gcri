@@ -1,0 +1,3 @@
+﻿endpoint,targets,curated_observations,targets_with_multiple_observations,median_observation_count,maximum_observation_count,median_sample_sd_among_repeated_targets,sd_q25,sd_q75,median_range_among_repeated_targets,max_range,targets_with_multiple_sources,targets_with_multiple_columns,independent_replicate_precision_estimated,source_quality_review_pending
+MP-K,78,281,35,1.0,7,47.662299167211415,44.36517646410529,49.24803128021431,127.0,164.30000000000007,34,0,False,True
+MP-VDK,54,56,2,1.0,2,2.8284271247461903,2.1920310216783134,3.4648232278140667,4.0,5.7999999999999545,0,0,False,True

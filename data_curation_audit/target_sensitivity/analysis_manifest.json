@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "targets": 56952,
+  "records": 146840,
+  "analysis_type": "Target-construction sensitivity; no models fitted or evaluated.",
+  "method": "Delete all records of each recorded publication/DOI or named phase within a target, then recompute its mean. Summarize maximum absolute shift per target; source summary uses only complete-source targets with two or more known keys.",
+  "quantile_method": "Linear interpolation at (n-1)*q.",
+  "qualifications": [
+    "Publication keys are recorded-reference strings for NIST and DOI strings for midpolar; citation/phase aliases can remain.",
+    "A source/phase removal that deletes all records removes the target; it is not assigned a zero change.",
+    "Singleton sample SD is undefined and left blank.",
+    "Dispersion reflects compiled observations, including repeated literature values and source-quality limitations; it is not independent laboratory repeatability.",
+    "No midpolar target spans more than one named phase, so within-target column deletion sensitivity is unavailable.",
+    "No original observations, model targets, cache, splits or model artifacts were modified."
+  ],
+  "input_sha256": {
+    "C:\\Users\\nang\\PredictRI\\tmp\\reviewer1_comment2_20261127\\full_audit\\nist\\retained_measurement_to_target_provenance.csv.gz": "96fa1a5d010187b0828772e67e1168cdd38958208dfb2e40c417e5a0d1dfc782",
+    "C:\\Users\\nang\\PredictRI\\tmp\\reviewer1_comment2_20261127\\full_audit\\midpolar\\retained_observation_target_provenance.csv": "bd32ac804ef488707451994f6b0703eabaac71e819cd093ee07b3bd0e90981fe"
+  }
+}

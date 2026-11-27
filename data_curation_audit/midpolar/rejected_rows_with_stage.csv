@@ -1,0 +1,976 @@
+﻿No.,paper_name,doi,year,sample_matrix,compound_name,column,ri_value,ri_system,ri_source,temperature_mode,temperature_program,column_dims,table_figure,Notes,audit_raw_csv_row,audit_ri_value,audit_ri_system,audit_temperature_mode,audit_column,audit_source_doi,audit_endpoint,audit_rejection_stage,audit_rejection_reason
+75,Gas chromatographic retention indices of chemical warfare agents and simulants.,10.1016/0021-9673(85)80005-4,1985.0,Reference compounds,"Ethyl N,N-dimethylphosphoroamidocyanidate",DB-1701,1339.8,Van den Dool and Kratz,Experimental,Temperature-programmed,"50 °C for 2 min; ramp at 10 °C/min 
+to 300 °C; hold for 5 min","15 m × 0.32 mm i.d., 0.25 µm film 
+",Table 1,,74,1339.8,van,ramp,DB-1701,10.1016/0021-9673(85)80005-4,MP-VAN,unresolved_structure,No historical PubChem InChI
+86,Gas chromatographic retention indices of chemical warfare agents and simulants.,10.1016/0021-9673(85)80005-4,1985.0,Reference compounds,Bis(2-chloroethyl)trisulfide,DB-1701,1805.4,Van den Dool and Kratz,Experimental,Temperature-programmed,"50 °C for 2 min; ramp at 10 °C/min 
+to 300 °C; hold for 5 min","15 m × 0.32 mm i.d., 0.25 µm film 
+",Table 1,,85,1805.4,van,ramp,DB-1701,10.1016/0021-9673(85)80005-4,MP-VAN,unresolved_structure,No historical PubChem InChI
+88,Gas chromatographic retention indices of chemical warfare agents and simulants.,10.1016/0021-9673(85)80005-4,1985.0,Reference compounds,"1,1′-Oxybis[2-((2-chloroethyl)thio)ethane]",DB-1701,2241.3,Van den Dool and Kratz,Experimental,Temperature-programmed,"50 °C for 2 min; ramp at 10 °C/min 
+to 300 °C; hold for 5 min","15 m × 0.32 mm i.d., 0.25 µm film 
+",Table 1,,87,2241.3,van,ramp,DB-1701,10.1016/0021-9673(85)80005-4,MP-VAN,unresolved_structure,No historical PubChem InChI
+96,"Plant Volatiles Help Mediate Host Plant Selection and Attraction of the Spotted Lanternfly (Hemiptera: Fulgoridae): a Generalist With a
+ Preferred Host",10.1093/ee/nvaa080,2020.0,Host plant headspace,(Z)-3-Hexenol,Rtx-1701,974.0,Kovats,Experimental,Temperature-programmed,"40 °C for 1 min; ramp 10 °C/min to 
+250 °C; hold 15 min","30 m, 0.25 mm ID, 0.25 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,95,974.0,kovats,ramp,Rtx-1701,10.1093/ee/nvaa080,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+97,"Plant Volatiles Help Mediate Host Plant Selection and Attraction of the Spotted Lanternfly (Hemiptera: Fulgoridae): a Generalist With a
+ Preferred Host",10.1093/ee/nvaa080,2020.0,Host plant headspace,α-Pinene,Rtx-1701,953.0,Kovats,Experimental,Temperature-programmed,"40 °C for 1 min; ramp 10 °C/min to 
+250 °C; hold 15 min","30 m, 0.25 mm ID, 0.25 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,96,953.0,kovats,ramp,Rtx-1701,10.1093/ee/nvaa080,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+98,"Plant Volatiles Help Mediate Host Plant Selection and Attraction of the Spotted Lanternfly (Hemiptera: Fulgoridae): a Generalist With a
+ Preferred Host",10.1093/ee/nvaa080,2020.0,Host plant headspace,1-Octen-3-ol,Rtx-1701,1086.0,Kovats,Experimental,Temperature-programmed,"40 °C for 1 min; ramp 10 °C/min to 
+250 °C; hold 15 min","30 m, 0.25 mm ID, 0.25 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,97,1086.0,kovats,ramp,Rtx-1701,10.1093/ee/nvaa080,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+99,"Plant Volatiles Help Mediate Host Plant Selection and Attraction of the Spotted Lanternfly (Hemiptera: Fulgoridae): a Generalist With a
+ Preferred Host",10.1093/ee/nvaa080,2020.0,Host plant headspace,β-Pinene,Rtx-1701,1022.0,Kovats,Experimental,Temperature-programmed,"40 °C for 1 min; ramp 10 °C/min to 
+250 °C; hold 15 min","30 m, 0.25 mm ID, 0.25 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,98,1022.0,kovats,ramp,Rtx-1701,10.1093/ee/nvaa080,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+100,"Plant Volatiles Help Mediate Host Plant Selection and Attraction of the Spotted Lanternfly (Hemiptera: Fulgoridae): a Generalist With a
+ Preferred Host",10.1093/ee/nvaa080,2020.0,Host plant headspace,(Z)-3-Hexenyl acetate,Rtx-1701,1085.0,Kovats,Experimental,Temperature-programmed,"40 °C for 1 min; ramp 10 °C/min to 
+250 °C; hold 15 min","30 m, 0.25 mm ID, 0.25 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,99,1085.0,kovats,ramp,Rtx-1701,10.1093/ee/nvaa080,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+101,"Plant Volatiles Help Mediate Host Plant Selection and Attraction of the Spotted Lanternfly (Hemiptera: Fulgoridae): a Generalist With a
+ Preferred Host",10.1093/ee/nvaa080,2020.0,Host plant headspace,β-Ocimene (mixed isomers),Rtx-1701,1085.0,Kovats,Experimental,Temperature-programmed,"40 °C for 1 min; ramp 10 °C/min to 
+250 °C; hold 15 min","30 m, 0.25 mm ID, 0.25 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,100,1085.0,kovats,ramp,Rtx-1701,10.1093/ee/nvaa080,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+102,"Plant Volatiles Help Mediate Host Plant Selection and Attraction of the Spotted Lanternfly (Hemiptera: Fulgoridae): a Generalist With a
+ Preferred Host",10.1093/ee/nvaa080,2020.0,Host plant headspace,(Z)-3-Hexenyl propionate,Rtx-1701,1176.0,Kovats,Experimental,Temperature-programmed,"40 °C for 1 min; ramp 10 °C/min to 
+250 °C; hold 15 min","30 m, 0.25 mm ID, 0.25 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,101,1176.0,kovats,ramp,Rtx-1701,10.1093/ee/nvaa080,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+103,"Plant Volatiles Help Mediate Host Plant Selection and Attraction of the Spotted Lanternfly (Hemiptera: Fulgoridae): a Generalist With a
+ Preferred Host",10.1093/ee/nvaa080,2020.0,Host plant headspace,Methyl benzoate,Rtx-1701,1208.0,Kovats,Experimental,Temperature-programmed,"40 °C for 1 min; ramp 10 °C/min to 
+250 °C; hold 15 min","30 m, 0.25 mm ID, 0.25 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,102,1208.0,kovats,ramp,Rtx-1701,10.1093/ee/nvaa080,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+104,"Plant Volatiles Help Mediate Host Plant Selection and Attraction of the Spotted Lanternfly (Hemiptera: Fulgoridae): a Generalist With a
+ Preferred Host",10.1093/ee/nvaa080,2020.0,Host plant headspace,Linalool (racemic),Rtx-1701,1202.0,Kovats,Experimental,Temperature-programmed,"40 °C for 1 min; ramp 10 °C/min to 
+250 °C; hold 15 min","30 m, 0.25 mm ID, 0.25 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,103,1202.0,kovats,ramp,Rtx-1701,10.1093/ee/nvaa080,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+105,"Plant Volatiles Help Mediate Host Plant Selection and Attraction of the Spotted Lanternfly (Hemiptera: Fulgoridae): a Generalist With a
+ Preferred Host",10.1093/ee/nvaa080,2020.0,Host plant headspace,"4,8-Dimethyl-(3E)-1,3,7-nonatriene",Rtx-1701,1154.0,Kovats,Experimental,Temperature-programmed,"40 °C for 1 min; ramp 10 °C/min to 
+250 °C; hold 15 min","30 m, 0.25 mm ID, 0.25 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,104,1154.0,kovats,ramp,Rtx-1701,10.1093/ee/nvaa080,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+106,"Plant Volatiles Help Mediate Host Plant Selection and Attraction of the Spotted Lanternfly (Hemiptera: Fulgoridae): a Generalist With a
+ Preferred Host",10.1093/ee/nvaa080,2020.0,Host plant headspace,(Z)-3-Hexenyl butyrate,Rtx-1701,1262.0,Kovats,Experimental,Temperature-programmed,"40 °C for 1 min; ramp 10 °C/min to 
+250 °C; hold 15 min","30 m, 0.25 mm ID, 0.25 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,105,1262.0,kovats,ramp,Rtx-1701,10.1093/ee/nvaa080,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+107,"Plant Volatiles Help Mediate Host Plant Selection and Attraction of the Spotted Lanternfly (Hemiptera: Fulgoridae): a Generalist With a
+ Preferred Host",10.1093/ee/nvaa080,2020.0,Host plant headspace,4-Terpineol,Rtx-1701,1272.0,Kovats,Experimental,Temperature-programmed,"40 °C for 1 min; ramp 10 °C/min to 
+250 °C; hold 15 min","30 m, 0.25 mm ID, 0.25 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,106,1272.0,kovats,ramp,Rtx-1701,10.1093/ee/nvaa080,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+108,"Plant Volatiles Help Mediate Host Plant Selection and Attraction of the Spotted Lanternfly (Hemiptera: Fulgoridae): a Generalist With a
+ Preferred Host",10.1093/ee/nvaa080,2020.0,Host plant headspace,Methyl salicylate,Rtx-1701,1315.0,Kovats,Experimental,Temperature-programmed,"40 °C for 1 min; ramp 10 °C/min to 
+250 °C; hold 15 min","30 m, 0.25 mm ID, 0.25 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,107,1315.0,kovats,ramp,Rtx-1701,10.1093/ee/nvaa080,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+109,"Plant Volatiles Help Mediate Host Plant Selection and Attraction of the Spotted Lanternfly (Hemiptera: Fulgoridae): a Generalist With a
+ Preferred Host",10.1093/ee/nvaa080,2020.0,Host plant headspace,β-ylangene,Rtx-1701,1465.0,Kovats,Experimental,Temperature-programmed,"40 °C for 1 min; ramp 10 °C/min to 
+250 °C; hold 15 min","30 m, 0.25 mm ID, 0.25 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,108,1465.0,kovats,ramp,Rtx-1701,10.1093/ee/nvaa080,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+110,"Plant Volatiles Help Mediate Host Plant Selection and Attraction of the Spotted Lanternfly (Hemiptera: Fulgoridae): a Generalist With a
+ Preferred Host",10.1093/ee/nvaa080,2020.0,Host plant headspace,β-Caryophyllene,Rtx-1701,1465.0,Kovats,Experimental,Temperature-programmed,"40 °C for 1 min; ramp 10 °C/min to 
+250 °C; hold 15 min","30 m, 0.25 mm ID, 0.25 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,109,1465.0,kovats,ramp,Rtx-1701,10.1093/ee/nvaa080,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+111,"Plant Volatiles Help Mediate Host Plant Selection and Attraction of the Spotted Lanternfly (Hemiptera: Fulgoridae): a Generalist With a
+ Preferred Host",10.1093/ee/nvaa080,2020.0,Host plant headspace,"(E,E)-α-Farnesene",Rtx-1701,1553.0,Kovats,Experimental,Temperature-programmed,"40 °C for 1 min; ramp 10 °C/min to 
+250 °C; hold 15 min","30 m, 0.25 mm ID, 0.25 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,110,1553.0,kovats,ramp,Rtx-1701,10.1093/ee/nvaa080,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+137,Identification of alkylpyrazines by gas chromatography mass spectrometry (GC-MS),https://doi.org/10.1016/j.chroma.2019.01.011,2019.0,Reference compounds,"2,5-dimethyl-3-(1’,1’-dimethylethyl)pyrazine",DB-624,1214.0,Kovats,Experimental,Isothermal,150 °C,"25 m × 0.20 mm i.d., 1.12 µm film",Table 1,,136,1214.0,kovats,isothermal,DB-624,10.1016/j.chroma.2019.01.011,MP-KV,unresolved_structure,No historical PubChem InChI
+138,Identification of alkylpyrazines by gas chromatography mass spectrometry (GC-MS),https://doi.org/10.1016/j.chroma.2019.01.011,2019.0,Reference compounds,"3,5-dimethyl-2-(1’,1’-dimethylethyl)pyrazine",DB-624,1233.0,Kovats,Experimental,Isothermal,150 °C,"25 m × 0.20 mm i.d., 1.12 µm film",Table 1,,137,1233.0,kovats,isothermal,DB-624,10.1016/j.chroma.2019.01.011,MP-KV,unresolved_structure,No historical PubChem InChI
+139,Identification of alkylpyrazines by gas chromatography mass spectrometry (GC-MS),https://doi.org/10.1016/j.chroma.2019.01.011,2019.0,Reference compounds,"2,3-dimethyl-5-(1’,1’-dimethylethyl)pyrazine",DB-624,1212.0,Kovats,Experimental,Isothermal,150 °C,"25 m × 0.20 mm i.d., 1.12 µm film",Table 1,,138,1212.0,kovats,isothermal,DB-624,10.1016/j.chroma.2019.01.011,MP-KV,unresolved_structure,No historical PubChem InChI
+140,Identification of alkylpyrazines by gas chromatography mass spectrometry (GC-MS),https://doi.org/10.1016/j.chroma.2019.01.011,2019.0,Reference compounds,"2,5-dimethyl-3-(1’-methylpropyl)pyrazine",DB-624,1215.0,Kovats,Experimental,Isothermal,150 °C,"25 m × 0.20 mm i.d., 1.12 µm film",Table 1,,139,1215.0,kovats,isothermal,DB-624,10.1016/j.chroma.2019.01.011,MP-KV,unresolved_structure,No historical PubChem InChI
+141,Identification of alkylpyrazines by gas chromatography mass spectrometry (GC-MS),https://doi.org/10.1016/j.chroma.2019.01.011,2019.0,Reference compounds,"3,5-dimethyl-2-(1’-methylpropyl)pyrazine",DB-624,1231.0,Kovats,Experimental,Isothermal,150 °C,"25 m × 0.20 mm i.d., 1.12 µm film",Table 1,,140,1231.0,kovats,isothermal,DB-624,10.1016/j.chroma.2019.01.011,MP-KV,unresolved_structure,No historical PubChem InChI
+142,Identification of alkylpyrazines by gas chromatography mass spectrometry (GC-MS),https://doi.org/10.1016/j.chroma.2019.01.011,2019.0,Reference compounds,"2,3-dimethyl-5-(1’-methylpropyl)pyrazine",DB-624,1251.0,Kovats,Experimental,Isothermal,150 °C,"25 m × 0.20 mm i.d., 1.12 µm film",Table 1,,141,1251.0,kovats,isothermal,DB-624,10.1016/j.chroma.2019.01.011,MP-KV,unresolved_structure,No historical PubChem InChI
+150,Identification of alkylpyrazines by gas chromatography mass spectrometry (GC-MS),https://doi.org/10.1016/j.chroma.2019.01.011,2019.0,Reference compounds,"3,5,6-trimethyl-2-(1’-methylpropyl)pyrazine",DB-624,1284.0,Kovats,Experimental,Isothermal,150 °C,"25 m × 0.20 mm i.d., 1.12 µm film",Table 1,,149,1284.0,kovats,isothermal,DB-624,10.1016/j.chroma.2019.01.011,MP-KV,unresolved_structure,No historical PubChem InChI
+151,Identification of alkylpyrazines by gas chromatography mass spectrometry (GC-MS),https://doi.org/10.1016/j.chroma.2019.01.011,2019.0,Reference compounds,"2,5-dimethyl-3-(1’-methylbutyl)pyrazine",DB-624,1296.0,Kovats,Experimental,Isothermal,150 °C,"25 m × 0.20 mm i.d., 1.12 µm film",Table 1,,150,1296.0,kovats,isothermal,DB-624,10.1016/j.chroma.2019.01.011,MP-KV,unresolved_structure,No historical PubChem InChI
+152,Identification of alkylpyrazines by gas chromatography mass spectrometry (GC-MS),https://doi.org/10.1016/j.chroma.2019.01.011,2019.0,Reference compounds,"2,5-dimethyl-3-(2’-methylbutyl)pyrazine",DB-624,1341.0,Kovats,Experimental,Isothermal,150 °C,"25 m × 0.20 mm i.d., 1.12 µm film",Table 1,,151,1341.0,kovats,isothermal,DB-624,10.1016/j.chroma.2019.01.011,MP-KV,unresolved_structure,No historical PubChem InChI
+153,Identification of alkylpyrazines by gas chromatography mass spectrometry (GC-MS),https://doi.org/10.1016/j.chroma.2019.01.011,2019.0,Reference compounds,"2,3-dimethyl-5-(2’-methylbutyl)pyrazine",DB-624,1355.0,Kovats,Experimental,Isothermal,150 °C,"25 m × 0.20 mm i.d., 1.12 µm film",Table 1,,152,1355.0,kovats,isothermal,DB-624,10.1016/j.chroma.2019.01.011,MP-KV,unresolved_structure,No historical PubChem InChI
+160,Identification of alkylpyrazines by gas chromatography mass spectrometry (GC-MS),https://doi.org/10.1016/j.chroma.2019.01.011,2019.0,Reference compounds,"3-isohexyl-2,5-dimethylpyrazine",DB-624,1443.0,Kovats,Experimental,Isothermal,150 °C,"25 m × 0.20 mm i.d., 1.12 µm film",Table 1,,159,1443.0,kovats,isothermal,DB-624,10.1016/j.chroma.2019.01.011,MP-KV,unresolved_structure,No historical PubChem InChI
+162,Identification of alkylpyrazines by gas chromatography mass spectrometry (GC-MS),https://doi.org/10.1016/j.chroma.2019.01.011,2019.0,Reference compounds,"3-hexyl-2,5-dimethylpyrazine",DB-624,1484.0,Kovats,Experimental,Isothermal,150 °C,"25 m × 0.20 mm i.d., 1.12 µm film",Table 1,,161,1484.0,kovats,isothermal,DB-624,10.1016/j.chroma.2019.01.011,MP-KV,unresolved_structure,No historical PubChem InChI
+164,Identification of alkylpyrazines by gas chromatography mass spectrometry (GC-MS),https://doi.org/10.1016/j.chroma.2019.01.011,2019.0,Reference compounds,"5-hexyl-2,3-dimethylpyrazine",DB-624,1506.0,Kovats,Experimental,Isothermal,150 °C,"25 m × 0.20 mm i.d., 1.12 µm film",Table 1,,163,1506.0,kovats,isothermal,DB-624,10.1016/j.chroma.2019.01.011,MP-KV,unresolved_structure,No historical PubChem InChI
+165,Identification of alkylpyrazines by gas chromatography mass spectrometry (GC-MS),https://doi.org/10.1016/j.chroma.2019.01.011,2019.0,Reference compounds,"3-heptyl-2,5-dimethylpyrazine",DB-624,1582.0,Kovats,Experimental,Isothermal,150 °C,"25 m × 0.20 mm i.d., 1.12 µm film",Table 1,,164,1582.0,kovats,isothermal,DB-624,10.1016/j.chroma.2019.01.011,MP-KV,unresolved_structure,No historical PubChem InChI
+168,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,acetone,DB-624,466.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",167,466.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+169,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,methanethiol,DB-624,473.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",168,473.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+170,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,butanal,DB-624,603.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",169,603.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+171,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,ethyl acetate,DB-624,635.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",170,635.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+172,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,acetic acid,DB-624,697.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",171,697.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+173,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,2-pentanone,DB-624,727.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",172,727.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+174,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,pentanal,DB-624,735.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",173,735.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+175,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,"2,3-pentanedione",DB-624,730.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",174,730.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+176,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,1-pentanol,DB-624,824.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",175,824.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+177,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,hexanal,DB-624,829.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",176,829.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+178,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,2-methyl-propanoic,DB-624,854.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",177,854.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+179,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,butanoic acid,DB-624,878.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",178,878.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+180,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,2-hexenal (E),DB-624,902.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",179,902.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+181,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,1-hexanol,DB-624,920.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",180,920.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+182,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,2-heptanona,DB-624,936.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",181,936.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+183,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,heptanal,DB-624,941.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",182,941.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+184,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,methional,DB-624,970.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",183,970.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+185,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,2-heptenal (E),DB-624,1016.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",184,1016.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+186,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,1-octen-3-ol,DB-624,1025.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",185,1025.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+187,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,octanal,DB-624,1035.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",186,1035.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+188,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,"2,4-heptadienal",DB-624,1057.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",187,1057.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+189,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,"2,4-heptadienal (E,E)",DB-624,1073.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",188,1073.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+190,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,phenylacetaldehyde,DB-624,1114.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",189,1114.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+191,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,2-octenal (E),DB-624,1116.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",190,1116.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+192,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,1-octanol,DB-624,1128.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",191,1128.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+193,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,2-nonanone,DB-624,1140.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",192,1140.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+194,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,nonanal,DB-624,1151.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",193,1151.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+195,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,phenylethyl alcohol,DB-624,1199.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",194,1199.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+196,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,2-nonenal (E),DB-624,1226.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",195,1226.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+197,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,octanoic acid,DB-624,1289.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C;
+ramp 4 °C/min to 150 °C; ramp 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d., 1.4 µm film",Table 1," Kovats index of the compounds injected in the
+GC-MS using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",196,1289.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+198,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",acetone,DB-624,466.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",197,466.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+199,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",methanethiol,DB-624,473.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",198,473.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+200,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",ethanol,DB-624,523.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",199,523.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+201,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",butanal,DB-624,603.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",200,603.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+202,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)","diacetyl (2,3-butanedione)",DB-624,633.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",201,633.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+203,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",ethyl acetate,DB-624,636.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",202,636.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+204,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",3-methylbutana,DB-624,694.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",203,694.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+205,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",acetic acid,DB-624,707.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",204,707.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+206,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",2-ethylfuran,DB-624,718.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",205,718.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+207,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",2-pentanone,DB-624,730.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",206,730.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+208,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",pentanal,DB-624,737.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",207,737.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+209,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)","2,3-pentanedione",DB-624,743.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",208,743.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+210,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",ethyl 2-methylpropanoate,DB-624,789.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",209,789.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+211,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",propanoic acid,DB-624,820.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",210,820.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+212,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",1-pentanol,DB-624,824.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",211,824.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+213,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",hexanal,DB-624,830.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",212,830.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+214,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",ethyl butanoate,DB-624,841.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",213,841.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+215,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",2-methylpropanoic acid,DB-624,854.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",214,854.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+216,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",ethyl 2-methylbutanoate,DB-624,875.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",215,875.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+217,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",butanoic acid,DB-624,879.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",216,879.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+218,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",2-hexenal (E),DB-624,902.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",217,902.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+219,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",1-hexanol,DB-624,920.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",218,920.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+220,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",ethyl pentanoate,DB-624,927.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",219,927.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+221,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",3-methylbutanoic acid,DB-624,929.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",220,929.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+222,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",2-heptanonel,DB-624,935.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",221,935.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+223,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",heptanal,DB-624,941.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",222,941.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+224,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",2-heptanol,DB-624,944.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",223,944.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+225,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",methional (3-methylthio-propanal),DB-624,970.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",224,970.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+226,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",2-pentylfuran,DB-624,1011.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",225,1011.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+227,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",2-heptenal (E),DB-624,1016.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",226,1016.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+228,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",1-octen-3-ol,DB-624,1025.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",227,1025.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+229,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",ethyl hexanoate,DB-624,1031.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",228,1031.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+230,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",octanal,DB-624,1036.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",229,1036.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+231,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",limonene,DB-624,1051.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",230,1051.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+232,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)","2,4-heptadienal",DB-624,1057.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",231,1057.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+233,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)","2,4-heptadienal (E,E) sum of 2,4-heptadienal isomers",DB-624,1081.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",232,1081.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+234,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",phenylacetaldehyde,DB-624,1114.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",233,1114.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+235,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",2-octenal (E),DB-624,1116.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",234,1116.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+236,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",1-octanol,DB-624,1128.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",235,1128.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+237,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",2-nonanone,DB-624,1140.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",236,1140.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+238,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",nonanal,DB-624,1151.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",237,1151.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+239,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",heptanoic acid,DB-624,1178.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",238,1178.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+240,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",phenylethyl alcohol,DB-624,1199.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",239,1199.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+241,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",2-nonenal (E),DB-624,1226.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",240,1226.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+242,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,"Food
+ (Dry-fermented sausage headspace)",octanoic acid,DB-624,1289.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the aroma-active zones eluted from the 
+GC-FID using a DB-624 capillary column (J&W Scientific).
+ Kovats index using a  temperature-programmed GC method.",241,1289.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+243,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,acetone,DB-624,470.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",242,470.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+244,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,methanethiol,DB-624,473.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",243,473.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+245,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,ethanol,DB-624,520.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",244,520.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+246,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,butanal,DB-624,602.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",245,602.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+247,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,"diacetyl (2,3-butanedione)",DB-624,633.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",246,633.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+248,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,ethyl acetate,DB-624,634.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",247,634.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+249,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,3-methylbutana,DB-624,691.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",248,691.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+250,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,acetic acid,DB-624,707.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",249,707.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+251,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,2-ethylfuran,DB-624,719.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",250,719.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+252,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,2-pentanone,DB-624,730.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",251,730.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+253,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,pentanal,DB-624,737.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",252,737.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+254,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,"2,3-pentanedione",DB-624,740.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",253,740.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+255,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,ethyl 2-methylpropanoate,DB-624,785.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",254,785.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+256,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,propanoic acid,DB-624,818.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",255,818.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+257,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,1-pentanol,DB-624,820.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",256,820.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+258,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,hexanal,DB-624,830.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",257,830.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+259,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,ethyl butanoate,DB-624,841.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",258,841.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+260,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,2-methylpropanoic acid,DB-624,853.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",259,853.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+261,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,ethyl 2-methylbutanoate,DB-624,876.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",260,876.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+262,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,butanoic acid,DB-624,881.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",261,881.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+263,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,2-hexenal (E),DB-624,903.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",262,903.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+264,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,1-hexanol,DB-624,918.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",263,918.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+265,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,ethyl pentanoate,DB-624,924.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",264,924.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+266,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,3-methylbutanoic acid,DB-624,928.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",265,928.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+267,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,2-heptanone,DB-624,931.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",266,931.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+268,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,heptanal,DB-624,940.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",267,940.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+269,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,2-heptanol,DB-624,944.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",268,944.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+270,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,methional (3-methylthio-propanal),DB-624,970.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",269,970.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+271,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,2-heptenal (E),DB-624,1014.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",270,1014.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+272,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,1-octen-3-ol,DB-624,1028.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",271,1028.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+273,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,ethyl hexanoate,DB-624,1029.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",272,1029.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+274,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,octanal,DB-624,1037.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",273,1037.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+275,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,limonene,DB-624,1048.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",274,1048.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+276,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,"2,4-heptadienal",DB-624,1060.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",275,1060.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+277,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,"2,4-heptadienal (E,E) sum of 2,4-heptadienal isomers",DB-624,1079.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",276,1079.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+278,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,phenylacetaldehyde,DB-624,1112.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",277,1112.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+279,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,2-octenal (E),DB-624,1116.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",278,1116.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+280,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,1-octanol,DB-624,1126.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",279,1126.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+281,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,2-nonanone,DB-624,1140.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",280,1140.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+282,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,nonanal,DB-624,1151.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",281,1151.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+283,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,heptanoic acid,DB-624,1177.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",282,1177.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+284,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,phenylethyl alcohol,DB-624,1197.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",283,1197.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+285,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,2-nonenal (E),DB-624,1224.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",284,1224.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+286,Quantitation of Selected Odor-Active Constituents in Dry Fermented Sausages Prepared with Different Curing Salts,https://doi.org/10.1021/jf0631880,2007.0,Reference compounds,octanoic acid,DB-624,1283.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 100 °C;
+ hold 10 min; ramp 3 °C/min to 150 °C; ramp 5 °C/min to 210 °C; hold 10 min","60 m x 0.32 mm i.d., 1.8 µm film",Table 2,"Kovats index of the authentic standards injected in the GC-FID.
+ Kovats index using a  temperature-programmed GC method.",285,1283.0,kovats,ramp,DB-624,10.1021/jf0631880,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+287,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",pentane,DB-624,500.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,286,500.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+288,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",ethanol,DB-624,506.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,287,506.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+289,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",acetone,DB-624,527.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,288,527.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+290,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",carbon disulphide,DB-624,536.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,289,536.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+291,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",methyl acetate,DB-624,553.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,290,553.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+292,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",2-methyl-propanal,DB-624,597.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,291,597.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+293,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",hexane,DB-624,600.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,292,600.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+294,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",1-propanol,DB-624,612.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,293,612.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+295,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",butanal,DB-624,629.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,294,629.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+296,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",2-butanone,DB-624,637.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,295,637.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+297,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",ethyl acetate,DB-624,640.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,296,640.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+298,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",benzene,DB-624,677.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,297,677.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+299,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",2-methyl-1-propanol,DB-624,688.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,298,688.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+300,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",3-methyl-butanal,DB-624,693.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,299,693.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+301,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",heptane,DB-624,700.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,300,700.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+302,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",2-methyl-butanal,DB-624,702.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,301,702.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+303,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",acetic acid,DB-624,720.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,302,720.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+304,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",2-ethyl furan,DB-624,719.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,303,719.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+305,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",1-butanol,DB-624,726.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,304,726.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+306,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",2-pentanone,DB-624,733.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,305,733.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+307,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",pentanal,DB-624,737.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,306,737.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+308,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",ethyl propanoate,DB-624,743.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,307,743.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+309,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",propyl acetate,DB-624,748.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,308,748.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+310,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",2-pentanol,DB-624,755.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,309,755.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+311,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",dimethyl-disulphide,DB-624,774.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,310,774.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+312,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",3-hydroxy-2-butanone,DB-624,781.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,311,781.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+313,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",ethyl 2-methyl-propanoate,DB-624,786.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,312,786.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+314,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",toluene,DB-624,790.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,313,790.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+315,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",3-methyl-1-butanol,DB-624,793.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,314,793.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+316,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",2-methyl-1-butanol,DB-624,795.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,315,795.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+317,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",octane,DB-624,800.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,316,800.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+318,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",propanoic acid,DB-624,806.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,317,806.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+319,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",1-pentanol,DB-624,823.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,318,823.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+320,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",ethyl butanoate,DB-624,829.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,319,829.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+321,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",hexanal,DB-624,840.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,320,840.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+322,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",2-methyl-propanoic acid,DB-624,860.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,321,860.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+323,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",ethyl 2-hydroxy-propanoate,DB-624,865.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,322,865.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+324,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",ethyl 2-methyl-butanoate,DB-624,876.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,323,876.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+325,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",ethyl 3-methyl-butanoate,DB-624,880.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,324,880.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+326,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",butanoic acid,DB-624,890.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,325,890.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+327,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",p-xylene,DB-624,891.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,326,891.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+328,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",nonane,DB-624,900.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,327,900.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+329,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",3-methyl-1-butanol acetate,DB-624,905.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,328,905.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+330,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",2-methyl-1-butanol acetate,DB-624,908.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,329,908.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+331,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",styrene,DB-624,920.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,330,920.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+332,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",1-hexanol,DB-624,921.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,331,921.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+333,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",ethyl pentanoate,DB-624,928.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,332,928.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+334,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",2-heptanone,DB-624,936.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,333,936.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+335,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",3-methyl-butanoic acid,DB-624,936.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,334,936.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+336,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",heptanal,DB-624,942.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,335,942.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+337,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",2-methyl-butanoic acid,DB-624,943.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,336,943.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+338,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",pentanoic acid,DB-624,975.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,337,975.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+339,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",2-methyl-propyl 2-methyl-propanoate,DB-624,983.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,338,983.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+340,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",decane,DB-624,999.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,339,999.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+341,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",2-pentyl-furan,DB-624,1009.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,340,1009.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+342,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",2-heptenal (Z),DB-624,1011.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,341,1011.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+343,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",benzaldehyde,DB-624,1020.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,342,1020.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+344,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",butyrolactone,DB-624,1025.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,343,1025.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+345,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",ethyl hexanoate,DB-624,1025.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,344,1025.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+346,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",1-octen-3-ol,DB-624,1027.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,345,1027.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+347,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",2-octanone,DB-624,1037.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,346,1037.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+348,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",octanal,DB-624,1044.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,347,1044.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+349,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)","2,4-heptadienal (E,E)",DB-624,1061.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,348,1061.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+350,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",hexanoic acid,DB-624,1068.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,349,1068.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+351,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",undecane,DB-624,1100.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,350,1100.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+352,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",phenol,DB-624,1104.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,351,1104.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+353,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",benzene acetaldehyde,DB-624,1110.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,352,1110.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+354,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",2-octenal (E),DB-624,1116.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,353,1116.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+355,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",ethyl heptanoate,DB-624,1125.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,354,1125.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+356,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",2-nonanone,DB-624,1142.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,355,1142.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+357,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",nonanal,DB-624,1152.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,356,1152.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+358,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)","2,4-octadienal",DB-624,1180.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,357,1180.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+359,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",phenylethyl alcohol,DB-624,1200.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,358,1200.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+360,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",dodecane,DB-624,1200.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,359,1200.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+361,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",2-nonenal,DB-624,1215.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,360,1215.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+362,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",ethyl octanoate,DB-624,1226.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,361,1226.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+363,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",decanal,DB-624,1255.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,362,1255.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+364,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",octanoic acid,DB-624,1257.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,363,1257.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+365,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)","2,4-nonadienal",DB-624,1287.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,364,1287.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+366,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",tridecane,DB-624,1300.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,365,1300.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+367,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",2-decenal (E),DB-624,1327.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,366,1327.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+368,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",2-undecanone,DB-624,1346.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,367,1346.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+369,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",nonanoic acid,DB-624,1351.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,368,1351.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+370,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)","2,4-decadienal (E,E)",DB-624,1392.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,369,1392.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+371,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",tetradecane,DB-624,1399.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,370,1399.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+372,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",ethyl decanoate,DB-624,1421.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,371,1421.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+373,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",2-undecenal,DB-624,1428.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,372,1428.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+374,Volatile compounds of dry-fermented sausages as affected by solid-phase microextraction (SPME),10.1016/S0308-8146(03)00288-7,2003.0,"Food
+ (Dry-fermented sausage headspace)",decanoic acid,DB-624,1442.0,Kovats,Experimental,Temperature-programmed,"38 °C for 13 min; ramp 3 °C/min to 110 °C; 
+4 °C/min to 150 °C; 10 °C/min to 210 °C; hold 5 min","30 m x 0.25 mm i.d.,1.4 µm film",Table 1, Kovats index using a  temperature-programmed GC method.,373,1442.0,kovats,ramp,DB-624,10.1016/s0308-8146(03)00288-7,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+375,Characterization of the Thermal Degradation of Vinegar and the Construction of an Identification Model for Chinese Geographical Indication Vinegars by the Py-GC-MS Technique,10.5740/jaoacint.16-0228,2017.0,Food (Vinegar),Propylene glycol,DB-624,823.0,Kovats,Experimental,Temperature-programmed,"60 °C for 2 min; ramp 10 °C/min to 80 °C; 
+hold 5 min; ramp 5 °C/min to 130 °C; hold 3 min; ramp 10 °C/min to 200 °C; hold 3 min; ramp 20 °C/min to 250 °C","60 m × 0.25 mm i.d., 1.40 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,374,823.0,kovats,ramp,DB-624,10.5740/jaoacint.16-0228,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+376,Characterization of the Thermal Degradation of Vinegar and the Construction of an Identification Model for Chinese Geographical Indication Vinegars by the Py-GC-MS Technique,10.5740/jaoacint.16-0228,2017.0,Food (Vinegar),"2,3-Butanediol",DB-624,861.0,Kovats,Experimental,Temperature-programmed,"60 °C for 2 min; ramp 10 °C/min to 80 °C; 
+hold 5 min; ramp 5 °C/min to 130 °C; hold 3 min; ramp 10 °C/min to 200 °C; hold 3 min; ramp 20 °C/min to 250 °C","60 m × 0.25 mm i.d., 1.40 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,375,861.0,kovats,ramp,DB-624,10.5740/jaoacint.16-0228,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+377,Characterization of the Thermal Degradation of Vinegar and the Construction of an Identification Model for Chinese Geographical Indication Vinegars by the Py-GC-MS Technique,10.5740/jaoacint.16-0228,2017.0,Food (Vinegar),"1,3-Butanediol",DB-624,871.0,Kovats,Experimental,Temperature-programmed,"60 °C for 2 min; ramp 10 °C/min to 80 °C; 
+hold 5 min; ramp 5 °C/min to 130 °C; hold 3 min; ramp 10 °C/min to 200 °C; hold 3 min; ramp 20 °C/min to 250 °C","60 m × 0.25 mm i.d., 1.40 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,376,871.0,kovats,ramp,DB-624,10.5740/jaoacint.16-0228,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+378,Characterization of the Thermal Degradation of Vinegar and the Construction of an Identification Model for Chinese Geographical Indication Vinegars by the Py-GC-MS Technique,10.5740/jaoacint.16-0228,2017.0,Food (Vinegar),Furfural,DB-624,896.0,Kovats,Experimental,Temperature-programmed,"60 °C for 2 min; ramp 10 °C/min to 80 °C; 
+hold 5 min; ramp 5 °C/min to 130 °C; hold 3 min; ramp 10 °C/min to 200 °C; hold 3 min; ramp 20 °C/min to 250 °C","60 m × 0.25 mm i.d., 1.40 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,377,896.0,kovats,ramp,DB-624,10.5740/jaoacint.16-0228,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+379,Characterization of the Thermal Degradation of Vinegar and the Construction of an Identification Model for Chinese Geographical Indication Vinegars by the Py-GC-MS Technique,10.5740/jaoacint.16-0228,2017.0,Food (Vinegar),"1,3-Propanediol",DB-624,925.0,Kovats,Experimental,Temperature-programmed,"60 °C for 2 min; ramp 10 °C/min to 80 °C; 
+hold 5 min; ramp 5 °C/min to 130 °C; hold 3 min; ramp 10 °C/min to 200 °C; hold 3 min; ramp 20 °C/min to 250 °C","60 m × 0.25 mm i.d., 1.40 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,378,925.0,kovats,ramp,DB-624,10.5740/jaoacint.16-0228,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+380,Characterization of the Thermal Degradation of Vinegar and the Construction of an Identification Model for Chinese Geographical Indication Vinegars by the Py-GC-MS Technique,10.5740/jaoacint.16-0228,2017.0,Food (Vinegar),"1,6-Dideoxy-L-mannitol",DB-624,1020.0,Kovats,Experimental,Temperature-programmed,"60 °C for 2 min; ramp 10 °C/min to 80 °C; 
+hold 5 min; ramp 5 °C/min to 130 °C; hold 3 min; ramp 10 °C/min to 200 °C; hold 3 min; ramp 20 °C/min to 250 °C","60 m × 0.25 mm i.d., 1.40 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,379,1020.0,kovats,ramp,DB-624,10.5740/jaoacint.16-0228,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+381,Characterization of the Thermal Degradation of Vinegar and the Construction of an Identification Model for Chinese Geographical Indication Vinegars by the Py-GC-MS Technique,10.5740/jaoacint.16-0228,2017.0,Food (Vinegar),"Acetic acid, anhydride with formic acid",DB-624,1037.0,Kovats,Experimental,Temperature-programmed,"60 °C for 2 min; ramp 10 °C/min to 80 °C; 
+hold 5 min; ramp 5 °C/min to 130 °C; hold 3 min; ramp 10 °C/min to 200 °C; hold 3 min; ramp 20 °C/min to 250 °C","60 m × 0.25 mm i.d., 1.40 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,380,1037.0,kovats,ramp,DB-624,10.5740/jaoacint.16-0228,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+382,Characterization of the Thermal Degradation of Vinegar and the Construction of an Identification Model for Chinese Geographical Indication Vinegars by the Py-GC-MS Technique,10.5740/jaoacint.16-0228,2017.0,Food (Vinegar),"1-Methyl-4-amino-4,5(1H)-dihydro-1,2,4-triazole-5-one",DB-624,1108.0,Kovats,Experimental,Temperature-programmed,"60 °C for 2 min; ramp 10 °C/min to 80 °C; 
+hold 5 min; ramp 5 °C/min to 130 °C; hold 3 min; ramp 10 °C/min to 200 °C; hold 3 min; ramp 20 °C/min to 250 °C","60 m × 0.25 mm i.d., 1.40 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,381,1108.0,kovats,ramp,DB-624,10.5740/jaoacint.16-0228,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+383,Characterization of the Thermal Degradation of Vinegar and the Construction of an Identification Model for Chinese Geographical Indication Vinegars by the Py-GC-MS Technique,10.5740/jaoacint.16-0228,2017.0,Food (Vinegar),2-Oxo-2H-pyrane-6-carboxamide,DB-624,1115.0,Kovats,Experimental,Temperature-programmed,"60 °C for 2 min; ramp 10 °C/min to 80 °C; 
+hold 5 min; ramp 5 °C/min to 130 °C; hold 3 min; ramp 10 °C/min to 200 °C; hold 3 min; ramp 20 °C/min to 250 °C","60 m × 0.25 mm i.d., 1.40 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,382,1115.0,kovats,ramp,DB-624,10.5740/jaoacint.16-0228,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+384,Characterization of the Thermal Degradation of Vinegar and the Construction of an Identification Model for Chinese Geographical Indication Vinegars by the Py-GC-MS Technique,10.5740/jaoacint.16-0228,2017.0,Food (Vinegar),2-Hydroxypropanamide,DB-624,1130.0,Kovats,Experimental,Temperature-programmed,"60 °C for 2 min; ramp 10 °C/min to 80 °C; 
+hold 5 min; ramp 5 °C/min to 130 °C; hold 3 min; ramp 10 °C/min to 200 °C; hold 3 min; ramp 20 °C/min to 250 °C","60 m × 0.25 mm i.d., 1.40 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,383,1130.0,kovats,ramp,DB-624,10.5740/jaoacint.16-0228,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+385,Characterization of the Thermal Degradation of Vinegar and the Construction of an Identification Model for Chinese Geographical Indication Vinegars by the Py-GC-MS Technique,10.5740/jaoacint.16-0228,2017.0,Food (Vinegar),2-Pyrrolidinone,DB-624,1169.0,Kovats,Experimental,Temperature-programmed,"60 °C for 2 min; ramp 10 °C/min to 80 °C; 
+hold 5 min; ramp 5 °C/min to 130 °C; hold 3 min; ramp 10 °C/min to 200 °C; hold 3 min; ramp 20 °C/min to 250 °C","60 m × 0.25 mm i.d., 1.40 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,384,1169.0,kovats,ramp,DB-624,10.5740/jaoacint.16-0228,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+386,Characterization of the Thermal Degradation of Vinegar and the Construction of an Identification Model for Chinese Geographical Indication Vinegars by the Py-GC-MS Technique,10.5740/jaoacint.16-0228,2017.0,Food (Vinegar),"1,2,3-Propanetriol, 1-acetate",DB-624,1194.0,Kovats,Experimental,Temperature-programmed,"60 °C for 2 min; ramp 10 °C/min to 80 °C; 
+hold 5 min; ramp 5 °C/min to 130 °C; hold 3 min; ramp 10 °C/min to 200 °C; hold 3 min; ramp 20 °C/min to 250 °C","60 m × 0.25 mm i.d., 1.40 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,385,1194.0,kovats,ramp,DB-624,10.5740/jaoacint.16-0228,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+387,Characterization of the Thermal Degradation of Vinegar and the Construction of an Identification Model for Chinese Geographical Indication Vinegars by the Py-GC-MS Technique,10.5740/jaoacint.16-0228,2017.0,Food (Vinegar),"2,3-Dihydro-3,5-dihydroxy-6-methyl-4H-pyran-4-one",DB-624,1212.0,Kovats,Experimental,Temperature-programmed,"60 °C for 2 min; ramp 10 °C/min to 80 °C; 
+hold 5 min; ramp 5 °C/min to 130 °C; hold 3 min; ramp 10 °C/min to 200 °C; hold 3 min; ramp 20 °C/min to 250 °C","60 m × 0.25 mm i.d., 1.40 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,386,1212.0,kovats,ramp,DB-624,10.5740/jaoacint.16-0228,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+388,Characterization of the Thermal Degradation of Vinegar and the Construction of an Identification Model for Chinese Geographical Indication Vinegars by the Py-GC-MS Technique,10.5740/jaoacint.16-0228,2017.0,Food (Vinegar),3-Pyridinol,DB-624,1237.0,Kovats,Experimental,Temperature-programmed,"60 °C for 2 min; ramp 10 °C/min to 80 °C; 
+hold 5 min; ramp 5 °C/min to 130 °C; hold 3 min; ramp 10 °C/min to 200 °C; hold 3 min; ramp 20 °C/min to 250 °C","60 m × 0.25 mm i.d., 1.40 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,387,1237.0,kovats,ramp,DB-624,10.5740/jaoacint.16-0228,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+389,Characterization of the Thermal Degradation of Vinegar and the Construction of an Identification Model for Chinese Geographical Indication Vinegars by the Py-GC-MS Technique,10.5740/jaoacint.16-0228,2017.0,Food (Vinegar),Benzoic acid,DB-624,1243.0,Kovats,Experimental,Temperature-programmed,"60 °C for 2 min; ramp 10 °C/min to 80 °C; 
+hold 5 min; ramp 5 °C/min to 130 °C; hold 3 min; ramp 10 °C/min to 200 °C; hold 3 min; ramp 20 °C/min to 250 °C","60 m × 0.25 mm i.d., 1.40 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,388,1243.0,kovats,ramp,DB-624,10.5740/jaoacint.16-0228,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+390,Characterization of the Thermal Degradation of Vinegar and the Construction of an Identification Model for Chinese Geographical Indication Vinegars by the Py-GC-MS Technique,10.5740/jaoacint.16-0228,2017.0,Food (Vinegar),2-Imidazolidinethione,DB-624,1261.0,Kovats,Experimental,Temperature-programmed,"60 °C for 2 min; ramp 10 °C/min to 80 °C; 
+hold 5 min; ramp 5 °C/min to 130 °C; hold 3 min; ramp 10 °C/min to 200 °C; hold 3 min; ramp 20 °C/min to 250 °C","60 m × 0.25 mm i.d., 1.40 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,389,1261.0,kovats,ramp,DB-624,10.5740/jaoacint.16-0228,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+391,Characterization of the Thermal Degradation of Vinegar and the Construction of an Identification Model for Chinese Geographical Indication Vinegars by the Py-GC-MS Technique,10.5740/jaoacint.16-0228,2017.0,Food (Vinegar),"5-Hydroxy-2,4-dimethylpentanoic acid, methyl ester",DB-624,1323.0,Kovats,Experimental,Temperature-programmed,"60 °C for 2 min; ramp 10 °C/min to 80 °C; 
+hold 5 min; ramp 5 °C/min to 130 °C; hold 3 min; ramp 10 °C/min to 200 °C; hold 3 min; ramp 20 °C/min to 250 °C","60 m × 0.25 mm i.d., 1.40 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,390,1323.0,kovats,ramp,DB-624,10.5740/jaoacint.16-0228,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+392,Characterization of the Thermal Degradation of Vinegar and the Construction of an Identification Model for Chinese Geographical Indication Vinegars by the Py-GC-MS Technique,10.5740/jaoacint.16-0228,2017.0,Food (Vinegar),Dihydro-4-hydroxy-2(3H)-furanone,DB-624,1328.0,Kovats,Experimental,Temperature-programmed,"60 °C for 2 min; ramp 10 °C/min to 80 °C; 
+hold 5 min; ramp 5 °C/min to 130 °C; hold 3 min; ramp 10 °C/min to 200 °C; hold 3 min; ramp 20 °C/min to 250 °C","60 m × 0.25 mm i.d., 1.40 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,391,1328.0,kovats,ramp,DB-624,10.5740/jaoacint.16-0228,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+393,Characterization of the Thermal Degradation of Vinegar and the Construction of an Identification Model for Chinese Geographical Indication Vinegars by the Py-GC-MS Technique,10.5740/jaoacint.16-0228,2017.0,Food (Vinegar),"3,4-Dihydro-2H-1,4-benzothiazine",DB-624,1359.0,Kovats,Experimental,Temperature-programmed,"60 °C for 2 min; ramp 10 °C/min to 80 °C; 
+hold 5 min; ramp 5 °C/min to 130 °C; hold 3 min; ramp 10 °C/min to 200 °C; hold 3 min; ramp 20 °C/min to 250 °C","60 m × 0.25 mm i.d., 1.40 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,392,1359.0,kovats,ramp,DB-624,10.5740/jaoacint.16-0228,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+394,Characterization of the Thermal Degradation of Vinegar and the Construction of an Identification Model for Chinese Geographical Indication Vinegars by the Py-GC-MS Technique,10.5740/jaoacint.16-0228,2017.0,Food (Vinegar),"4-Cyanobenzoic acid, 2-octyl ester",DB-624,1431.0,Kovats,Experimental,Temperature-programmed,"60 °C for 2 min; ramp 10 °C/min to 80 °C; 
+hold 5 min; ramp 5 °C/min to 130 °C; hold 3 min; ramp 10 °C/min to 200 °C; hold 3 min; ramp 20 °C/min to 250 °C","60 m × 0.25 mm i.d., 1.40 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,393,1431.0,kovats,ramp,DB-624,10.5740/jaoacint.16-0228,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+395,Characterization of the Thermal Degradation of Vinegar and the Construction of an Identification Model for Chinese Geographical Indication Vinegars by the Py-GC-MS Technique,10.5740/jaoacint.16-0228,2017.0,Food (Vinegar),Ethyl α-D-glucopyranoside,DB-624,1580.0,Kovats,Experimental,Temperature-programmed,"60 °C for 2 min; ramp 10 °C/min to 80 °C; 
+hold 5 min; ramp 5 °C/min to 130 °C; hold 3 min; ramp 10 °C/min to 200 °C; hold 3 min; ramp 20 °C/min to 250 °C","60 m × 0.25 mm i.d., 1.40 µm film ",Table 1, Kovats index using a  temperature-programmed GC method.,394,1580.0,kovats,ramp,DB-624,10.5740/jaoacint.16-0228,,ri_temperature_pair,Historical RI-definition/temperature-mode criterion
+600,,,,,,,,,,,,,,,599,,,,,,,blank_core,All four core fields are empty
+601,,,,,,,,,,,,,,,600,,,,,,,blank_core,All four core fields are empty
+602,,,,,,,,,,,,,,,601,,,,,,,blank_core,All four core fields are empty
+603,,,,,,,,,,,,,,,602,,,,,,,blank_core,All four core fields are empty
+604,,,,,,,,,,,,,,,603,,,,,,,blank_core,All four core fields are empty
+605,,,,,,,,,,,,,,,604,,,,,,,blank_core,All four core fields are empty
+606,,,,,,,,,,,,,,,605,,,,,,,blank_core,All four core fields are empty
+607,,,,,,,,,,,,,,,606,,,,,,,blank_core,All four core fields are empty
+608,,,,,,,,,,,,,,,607,,,,,,,blank_core,All four core fields are empty
+609,,,,,,,,,,,,,,,608,,,,,,,blank_core,All four core fields are empty
+610,,,,,,,,,,,,,,,609,,,,,,,blank_core,All four core fields are empty
+611,,,,,,,,,,,,,,,610,,,,,,,blank_core,All four core fields are empty
+612,,,,,,,,,,,,,,,611,,,,,,,blank_core,All four core fields are empty
+613,,,,,,,,,,,,,,,612,,,,,,,blank_core,All four core fields are empty
+614,,,,,,,,,,,,,,,613,,,,,,,blank_core,All four core fields are empty
+615,,,,,,,,,,,,,,,614,,,,,,,blank_core,All four core fields are empty
+616,,,,,,,,,,,,,,,615,,,,,,,blank_core,All four core fields are empty
+617,,,,,,,,,,,,,,,616,,,,,,,blank_core,All four core fields are empty
+618,,,,,,,,,,,,,,,617,,,,,,,blank_core,All four core fields are empty
+619,,,,,,,,,,,,,,,618,,,,,,,blank_core,All four core fields are empty
+620,,,,,,,,,,,,,,,619,,,,,,,blank_core,All four core fields are empty
+621,,,,,,,,,,,,,,,620,,,,,,,blank_core,All four core fields are empty
+622,,,,,,,,,,,,,,,621,,,,,,,blank_core,All four core fields are empty
+623,,,,,,,,,,,,,,,622,,,,,,,blank_core,All four core fields are empty
+624,,,,,,,,,,,,,,,623,,,,,,,blank_core,All four core fields are empty
+625,,,,,,,,,,,,,,,624,,,,,,,blank_core,All four core fields are empty
+626,,,,,,,,,,,,,,,625,,,,,,,blank_core,All four core fields are empty
+627,,,,,,,,,,,,,,,626,,,,,,,blank_core,All four core fields are empty
+628,,,,,,,,,,,,,,,627,,,,,,,blank_core,All four core fields are empty
+629,,,,,,,,,,,,,,,628,,,,,,,blank_core,All four core fields are empty
+630,,,,,,,,,,,,,,,629,,,,,,,blank_core,All four core fields are empty
+631,,,,,,,,,,,,,,,630,,,,,,,blank_core,All four core fields are empty
+632,,,,,,,,,,,,,,,631,,,,,,,blank_core,All four core fields are empty
+633,,,,,,,,,,,,,,,632,,,,,,,blank_core,All four core fields are empty
+634,,,,,,,,,,,,,,,633,,,,,,,blank_core,All four core fields are empty
+635,,,,,,,,,,,,,,,634,,,,,,,blank_core,All four core fields are empty
+636,,,,,,,,,,,,,,,635,,,,,,,blank_core,All four core fields are empty
+637,,,,,,,,,,,,,,,636,,,,,,,blank_core,All four core fields are empty
+638,,,,,,,,,,,,,,,637,,,,,,,blank_core,All four core fields are empty
+639,,,,,,,,,,,,,,,638,,,,,,,blank_core,All four core fields are empty
+640,,,,,,,,,,,,,,,639,,,,,,,blank_core,All four core fields are empty
+641,,,,,,,,,,,,,,,640,,,,,,,blank_core,All four core fields are empty
+642,,,,,,,,,,,,,,,641,,,,,,,blank_core,All four core fields are empty
+643,,,,,,,,,,,,,,,642,,,,,,,blank_core,All four core fields are empty
+644,,,,,,,,,,,,,,,643,,,,,,,blank_core,All four core fields are empty
+645,,,,,,,,,,,,,,,644,,,,,,,blank_core,All four core fields are empty
+646,,,,,,,,,,,,,,,645,,,,,,,blank_core,All four core fields are empty
+647,,,,,,,,,,,,,,,646,,,,,,,blank_core,All four core fields are empty
+648,,,,,,,,,,,,,,,647,,,,,,,blank_core,All four core fields are empty
+649,,,,,,,,,,,,,,,648,,,,,,,blank_core,All four core fields are empty
+650,,,,,,,,,,,,,,,649,,,,,,,blank_core,All four core fields are empty
+651,,,,,,,,,,,,,,,650,,,,,,,blank_core,All four core fields are empty
+652,,,,,,,,,,,,,,,651,,,,,,,blank_core,All four core fields are empty
+653,,,,,,,,,,,,,,,652,,,,,,,blank_core,All four core fields are empty
+654,,,,,,,,,,,,,,,653,,,,,,,blank_core,All four core fields are empty
+655,,,,,,,,,,,,,,,654,,,,,,,blank_core,All four core fields are empty
+656,,,,,,,,,,,,,,,655,,,,,,,blank_core,All four core fields are empty
+657,,,,,,,,,,,,,,,656,,,,,,,blank_core,All four core fields are empty
+658,,,,,,,,,,,,,,,657,,,,,,,blank_core,All four core fields are empty
+659,,,,,,,,,,,,,,,658,,,,,,,blank_core,All four core fields are empty
+660,,,,,,,,,,,,,,,659,,,,,,,blank_core,All four core fields are empty
+661,,,,,,,,,,,,,,,660,,,,,,,blank_core,All four core fields are empty
+662,,,,,,,,,,,,,,,661,,,,,,,blank_core,All four core fields are empty
+663,,,,,,,,,,,,,,,662,,,,,,,blank_core,All four core fields are empty
+664,,,,,,,,,,,,,,,663,,,,,,,blank_core,All four core fields are empty
+665,,,,,,,,,,,,,,,664,,,,,,,blank_core,All four core fields are empty
+666,,,,,,,,,,,,,,,665,,,,,,,blank_core,All four core fields are empty
+667,,,,,,,,,,,,,,,666,,,,,,,blank_core,All four core fields are empty
+668,,,,,,,,,,,,,,,667,,,,,,,blank_core,All four core fields are empty
+669,,,,,,,,,,,,,,,668,,,,,,,blank_core,All four core fields are empty
+670,,,,,,,,,,,,,,,669,,,,,,,blank_core,All four core fields are empty
+671,,,,,,,,,,,,,,,670,,,,,,,blank_core,All four core fields are empty
+672,,,,,,,,,,,,,,,671,,,,,,,blank_core,All four core fields are empty
+673,,,,,,,,,,,,,,,672,,,,,,,blank_core,All four core fields are empty
+674,,,,,,,,,,,,,,,673,,,,,,,blank_core,All four core fields are empty
+675,,,,,,,,,,,,,,,674,,,,,,,blank_core,All four core fields are empty
+676,,,,,,,,,,,,,,,675,,,,,,,blank_core,All four core fields are empty
+677,,,,,,,,,,,,,,,676,,,,,,,blank_core,All four core fields are empty
+678,,,,,,,,,,,,,,,677,,,,,,,blank_core,All four core fields are empty
+679,,,,,,,,,,,,,,,678,,,,,,,blank_core,All four core fields are empty
+680,,,,,,,,,,,,,,,679,,,,,,,blank_core,All four core fields are empty
+681,,,,,,,,,,,,,,,680,,,,,,,blank_core,All four core fields are empty
+682,,,,,,,,,,,,,,,681,,,,,,,blank_core,All four core fields are empty
+683,,,,,,,,,,,,,,,682,,,,,,,blank_core,All four core fields are empty
+684,,,,,,,,,,,,,,,683,,,,,,,blank_core,All four core fields are empty
+685,,,,,,,,,,,,,,,684,,,,,,,blank_core,All four core fields are empty
+686,,,,,,,,,,,,,,,685,,,,,,,blank_core,All four core fields are empty
+687,,,,,,,,,,,,,,,686,,,,,,,blank_core,All four core fields are empty
+688,,,,,,,,,,,,,,,687,,,,,,,blank_core,All four core fields are empty
+689,,,,,,,,,,,,,,,688,,,,,,,blank_core,All four core fields are empty
+690,,,,,,,,,,,,,,,689,,,,,,,blank_core,All four core fields are empty
+691,,,,,,,,,,,,,,,690,,,,,,,blank_core,All four core fields are empty
+692,,,,,,,,,,,,,,,691,,,,,,,blank_core,All four core fields are empty
+693,,,,,,,,,,,,,,,692,,,,,,,blank_core,All four core fields are empty
+694,,,,,,,,,,,,,,,693,,,,,,,blank_core,All four core fields are empty
+695,,,,,,,,,,,,,,,694,,,,,,,blank_core,All four core fields are empty
+696,,,,,,,,,,,,,,,695,,,,,,,blank_core,All four core fields are empty
+697,,,,,,,,,,,,,,,696,,,,,,,blank_core,All four core fields are empty
+698,,,,,,,,,,,,,,,697,,,,,,,blank_core,All four core fields are empty
+699,,,,,,,,,,,,,,,698,,,,,,,blank_core,All four core fields are empty
+700,,,,,,,,,,,,,,,699,,,,,,,blank_core,All four core fields are empty
+701,,,,,,,,,,,,,,,700,,,,,,,blank_core,All four core fields are empty
+702,,,,,,,,,,,,,,,701,,,,,,,blank_core,All four core fields are empty
+703,,,,,,,,,,,,,,,702,,,,,,,blank_core,All four core fields are empty
+704,,,,,,,,,,,,,,,703,,,,,,,blank_core,All four core fields are empty
+705,,,,,,,,,,,,,,,704,,,,,,,blank_core,All four core fields are empty
+706,,,,,,,,,,,,,,,705,,,,,,,blank_core,All four core fields are empty
+707,,,,,,,,,,,,,,,706,,,,,,,blank_core,All four core fields are empty
+708,,,,,,,,,,,,,,,707,,,,,,,blank_core,All four core fields are empty
+709,,,,,,,,,,,,,,,708,,,,,,,blank_core,All four core fields are empty
+710,,,,,,,,,,,,,,,709,,,,,,,blank_core,All four core fields are empty
+711,,,,,,,,,,,,,,,710,,,,,,,blank_core,All four core fields are empty
+712,,,,,,,,,,,,,,,711,,,,,,,blank_core,All four core fields are empty
+713,,,,,,,,,,,,,,,712,,,,,,,blank_core,All four core fields are empty
+714,,,,,,,,,,,,,,,713,,,,,,,blank_core,All four core fields are empty
+715,,,,,,,,,,,,,,,714,,,,,,,blank_core,All four core fields are empty
+716,,,,,,,,,,,,,,,715,,,,,,,blank_core,All four core fields are empty
+717,,,,,,,,,,,,,,,716,,,,,,,blank_core,All four core fields are empty
+718,,,,,,,,,,,,,,,717,,,,,,,blank_core,All four core fields are empty
+719,,,,,,,,,,,,,,,718,,,,,,,blank_core,All four core fields are empty
+720,,,,,,,,,,,,,,,719,,,,,,,blank_core,All four core fields are empty
