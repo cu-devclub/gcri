@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "workers": 5,
+  "elapsed_seconds": 71.6841457,
+  "verified_output_sha256": {
+    "labeled_neighbor_predictions.csv.gz": "9e472da8d24453b2154763d41b1205b518ddf1d5c37ce09c34412f087be38a58",
+    "endpoint_labeled_proximity_summary.csv": "e95c54bac2630b0c272f0b2a0078c8ec1d6856280ade981b1989f886b018aad2",
+    "endpoint_residual_summary.csv": "ea927f75601e7be7f6b8a74ad6d519b269fba3d30e1e4042e4c4f7f59395ea8c",
+    "labeled_similarity_bin_residual_summary.csv": "2da1301771f48a122ff672bfea905f8fc970309648d75c3532995e41c4cb8318"
+  },
+  "check": "Portable run with only gzip-compressed matching predictions and splits plus original PASS receipt reproduced all output bytes."
+}

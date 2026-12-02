@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "method": "Exact maximum over same-endpoint labels in the outer fold's inner-training split",
+  "fingerprint": {
+    "radius": 2,
+    "bits": 2048,
+    "include_chirality": false,
+    "count_simulation": false
+  },
+  "rdkit_version": "2025.03.5",
+  "shared_maximum_shortcut": "An audited shared neighbor already labeled for the endpoint certifies the same maximum in the restricted pool",
+  "shared_validation": "All 45,718 reported neighbor scores recalculated, plus exact full-pool maximum checks for 16 evenly spaced queries in each fold",
+  "signed_residual": "prediction minus observed RI, measured targets only",
+  "observed_pairs": 56952,
+  "unmeasured_pairs": 308792,
+  "molecule_endpoint_pairs": 365744,
+  "sparse_endpoint_definition": "fewer than 100 observed labels across all outer folds",
+  "sparse_bin_definition": "fewer than 10 observed labels; descriptive only",
+  "input_sha256": {
+    "REPORT_COMPLETE.json": "85bcc41a6d5d6bd31ec58cccbdaa5204806e898da11311ea06fc735e8c9bb728",
+    "multi_task_8RI_NIST_midpolar_full.csv": "b5f49e832272322f70d3a3cd660a0d6b20482bca92193b5b023ca4af34ee697b",
+    "mtl8_outer_test_k5_seed72.json": "03683a03af54a787a98e71b378acc3f713a0543218f24b961a30570e12bbe8b0",
+    "primary_pagtn_all_endpoint_predictions.csv": "d9cc2bf7d552ca3ab6ef56e479f7d54dea003a3846232a1a8e4442b9a0ded97b",
+    "seed_averaged_oof_predictions.csv": "147dc546e57513e09a2cb365c26fefa9754c708541407029f090b672c4ffd300",
+    "nearest_inner_training_similarity.csv": "28d7de836cd5cf93ee02b801da6ad79084b4ea02c02071fabd4c7ae5b91c6852",
+    "audit.json": "6ef78133fdc4d5d082742d2fbea7a00608430b2e16a19bd65ef238ea2e362bc6"
+  },
+  "output_sha256": {
+    "labeled_neighbor_predictions.csv.gz": "9e472da8d24453b2154763d41b1205b518ddf1d5c37ce09c34412f087be38a58",
+    "endpoint_labeled_proximity_summary.csv": "e95c54bac2630b0c272f0b2a0078c8ec1d6856280ade981b1989f886b018aad2",
+    "endpoint_residual_summary.csv": "ea927f75601e7be7f6b8a74ad6d519b269fba3d30e1e4042e4c4f7f59395ea8c",
+    "labeled_similarity_bin_residual_summary.csv": "2da1301771f48a122ff672bfea905f8fc970309648d75c3532995e41c4cb8318"
+  }
+}

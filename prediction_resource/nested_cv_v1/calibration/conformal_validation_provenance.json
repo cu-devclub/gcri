@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "model": "Nested fold-specific PAGTN-MTL, prediction means across seeds 72, 172 and 272",
+  "input_sha256": {
+    "primary_pagtn_all_endpoint_predictions.csv": "d9cc2bf7d552ca3ab6ef56e479f7d54dea003a3846232a1a8e4442b9a0ded97b",
+    "mtl8_outer_test_k5_seed72.json": "03683a03af54a787a98e71b378acc3f713a0543218f24b961a30570e12bbe8b0",
+    "REPORT_COMPLETE.json": "85bcc41a6d5d6bd31ec58cccbdaa5204806e898da11311ea06fc735e8c9bb728"
+  },
+  "script_sha256": "5637220fa04ddcd4615c5d91c26d0a3a5fc20d8f8cc3cc5a536bbf33688474ca",
+  "output_sha256": {
+    "outer_test_calibration_assignment.csv": "8e837b02422a9e4df24e38119a7241f4cca8290d40b8411f2a0e1962cf6fd352",
+    "fold_endpoint_conformal_thresholds.csv": "54c934ba865bda78a8b7261aab9287d9542fd9cdb45e844d236e2d08e4203f02",
+    "endpoint_conformal_evaluation.csv": "672899d49ff4b68114557a33af565a4074804294ff39de2e153e6714186053bd",
+    "held_out_observed_conformal_intervals.csv": "e0d95f1e40ac9a5250ff7540b119ba6c40c058568e0b5f09c8c1374c178ffa1f"
+  },
+  "ordering": "Sort each outer-test fold by SHA-256 of UTF-8 seed, NUL, fold, NUL, standardized InChI. Break ties by row ID. The first floor(n/2) molecules form calibration, the rest form evaluation. Share assignments across endpoints.",
+  "assignment_seed": 72,
+  "nominal_coverage": 0.9,
+  "minimum_observed_labels_per_fold_per_partition": 30,
+  "eligibility_rule": "Require the minimum for both partitions in every fold of an endpoint.",
+  "conformal_rank": "ceil(0.90 * (n_calibration + 1)), a one-based rank among calibration absolute residuals within the same fold and endpoint",
+  "interval": "Three-seed mean prediction plus or minus the selected absolute residual quantile",
+  "summary": "Coverage pools covered counts and observations across disjoint evaluation subsets. Median and mean full widths are evaluation-observation weighted. Minimum and maximum are across the five fold widths.",
+  "scope": "Evaluation uses observed labels that were held out of fitting, candidate selection and interval calibration for their fold-specific predictor. The nominal marginal target assumes exchangeability with its calibration scores. Coverage for unmeasured combinations, new chemical domains or particular laboratory methods is unverified.",
+  "eligible_endpoints": [
+    "NP-K",
+    "SNP-K",
+    "P-K",
+    "NP-VDK",
+    "SNP-VDK",
+    "P-VDK"
+  ],
+  "withheld_endpoints": [
+    "MP-K",
+    "MP-VDK"
+  ],
+  "evaluated_intervals": 28318,
+  "unmeasured_predictions_with_thresholds": 217488
+}
