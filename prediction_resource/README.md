@@ -1,6 +1,6 @@
 # GCRI-MTL prediction resource
 
-The [nested PAGTN resource v1](nested_cv_v1/) contains predictions and endpoint-specific diagnostics for the revised evaluation. The workbook below archives the earlier protocol.
+The [nested PAGTN resource v1.1](nested_cv_v1/) contains predictions and endpoint-specific diagnostics for the revised evaluation. The workbook below archives the earlier protocol.
 
 The workbook
 `GCRI_MTL_8Task_RI_Predictions_v1.xlsx` is Version 1 of the public prediction
