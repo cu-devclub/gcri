@@ -5,9 +5,32 @@ records for the revised fivefold evaluation. It covers 365,744 PAGTN-MTL
 predictions across 45,718 molecules and eight endpoints, including 308,792
 compound-endpoint pairs with unmeasured RIs.
 
+## View in the browser
+
+- [Same-endpoint labeled-neighbor summaries](diagnostics/endpoint_labeled_proximity_summary.csv)
+- [Signed and absolute residual summaries](diagnostics/endpoint_residual_summary.csv)
+- [Held-out interval coverage](calibration/endpoint_conformal_evaluation.csv)
+- [Exact split settings and downloadable assignments](../nested_cv_reproducibility/)
+
+These example rows come from molecule row 1. RI values and interval endpoints
+are rounded to two decimals. Interval availability is explained below.
+
+| Endpoint | Predicted RI | Measured value available | Labeled-neighbor similarity | Nominal 90% interval (RI) |
+|---|---:|---|---:|---|
+| NP-K | 2431.90 | Yes | 0.150 | - |
+| SNP-K | 2467.44 | No | 0.083 | 2388.49 to 2546.38 |
+| MP-K | 2621.84 | No | 0.000 | - |
+| P-K | 3474.27 | No | 0.150 | 3405.90 to 3542.63 |
+| NP-VDK | 2406.97 | No | 0.143 | 2342.72 to 2471.21 |
+| SNP-VDK | 2436.25 | No | 0.143 | 2374.63 to 2497.87 |
+| MP-VDK | 2732.83 | No | 0.059 | - |
+| P-VDK | 3438.09 | No | 0.120 | 3305.07 to 3571.12 |
+
 ## Predictions and diagnostics
 
-- Join `molecules.csv.gz` and `prediction_diagnostics.csv.gz` by `row_id`.
+- Download [molecules.csv.gz](molecules.csv.gz) and
+  [prediction_diagnostics.csv.gz](prediction_diagnostics.csv.gz). Open the
+  decompressed CSVs and join them by `row_id`.
   The latter contains the predicted RI, the observed-label flag, the nearest
   training neighbor labeled at the same endpoint, its Tanimoto similarity,
   the number of labeled training candidates, and interval status and bounds.
@@ -29,25 +52,7 @@ NP, SNP, MP, and P denote nonpolar, semi-nonpolar, midpolar, and polar
 stationary-phase categories. K and VDK denote Kovats and Van den Dool and
 Kratz indices.
 
-## Exact splits and settings
-
-`exact_splits.zip` contains the original fivefold molecular assignment, the
-nested inner-training/validation and outer-test memberships, the eight STL
-endpoint projections, and the foldwise calibration/evaluation assignment.
-The split files preserve the original zero-based row indices. The nested
-split identifies the source dataset by SHA-256. The released molecule IDs
-follow that dataset order.
-
-| Setting | Value |
-|---|---|
-| Outer partition | Base seed 72, selected random state 1231 |
-| Inner partition | Random states 72 through 76 in outer-fold order |
-| Graph candidate training | Seed 72 |
-| Final refits | Seeds 72, 172, and 272. The three outer-test predictions were averaged per molecule and endpoint. |
-| Paired STL-MTL bootstrap | 10,000 molecule-level draws with NumPy `default_rng(72)` |
-| Calibration assignment | Seed 72. Within each outer-test fold, sort by SHA-256 of seed, NUL, fold, NUL, standardized InChI, with row ID breaking ties. The first half, rounded down, calibrates the intervals. The remainder evaluates coverage. |
-| Morgan fingerprints | RDKit 2025.03.5, binary, radius 2, 2,048 bits, chirality off, count simulation off, other generator settings at defaults. Similarity is Tanimoto. |
-| DeepGCN-RT SmoothL1 transition | Beta = 1.0 RI unit in both STL and MTL, using unstandardized RIs and the PyTorch 2.4.0+cu121 default. |
+## Interval calculation
 
 Each interval uses the matching fold and endpoint. Its half-width is the
 absolute calibration residual at rank ceil(0.90 * (m + 1)), where m is the

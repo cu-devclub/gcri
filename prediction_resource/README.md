@@ -1,10 +1,16 @@
 # GCRI-MTL prediction resource
 
-The [nested PAGTN resource v1.1](nested_cv_v1/) contains predictions and endpoint-specific diagnostics for the revised evaluation. The workbook below archives the earlier protocol.
+## Current nested-CV resource
 
-The workbook
-`GCRI_MTL_8Task_RI_Predictions_v1.xlsx` is Version 1 of the public prediction
-resource. It contains eight PAGTN/GCRI-MTL retention-index predictions for
+- [Browse prediction examples and endpoint diagnostics](nested_cv_v1/).
+- [View the exact split settings and download the assignments](nested_cv_reproducibility/).
+- Download the full [prediction and diagnostic CSV](nested_cv_v1/prediction_diagnostics.csv.gz)
+  and [molecule identifiers CSV](nested_cv_v1/molecules.csv.gz). Both files are gzip-compressed.
+
+## Earlier prediction workbook
+
+[Download the archived prediction workbook](GCRI_MTL_8Task_RI_Predictions_v1.xlsx)
+to inspect the earlier resource. It contains eight PAGTN/GCRI-MTL retention-index predictions for
 each of 45,718 molecular
 identities (365,744 model-generated values). Of these, 308,792 correspond to
 compound--endpoint combinations without a curated experimental measurement in
