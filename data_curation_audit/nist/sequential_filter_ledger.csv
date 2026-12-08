@@ -1,8 +1,0 @@
-stage,operation,unit,before,after,removed,records,molecules_with_nonmissing_cleaned_inchi,targets
-raw_extracted,Read complete repaired checkpoint; no row deduplication,measurement_records,367066,367066,0,367066,77286,56947
-inclusive_ri_range,"Numeric RI, inclusive 200 <= RI <= 4000",measurement_records,367066,366414,652,366414,77120,56915
-six_endpoint_temperature_selection,"Kovats + isothermal OR Van den Dool and Kratz + ramp, with assigned NP/SNP/P class",measurement_records,366414,146654,219760,146654,45782,56915
-clean_nonmissing_inchi,Strip trailing Copy; retain InChI substring; exclude missing/empty InChI,measurement_records,146654,146650,4,146650,45782,56915
-aggregation,Unweighted arithmetic mean of every retained record by cleaned InChI and endpoint; no study weighting or deduplication,molecule_endpoint_targets,56915,56915,0,146650,45782,56915
-valid_canonical_smiles,RDKit sanitized InChI-to-canonical-SMILES conversion,molecules,45782,45775,7,146617,45775,56903
-frequent_heavy_atom_types,Retain only molecules whose heavy elements each occur in >=50 valid molecules,molecules,45775,45706,69,146503,45706,56820
