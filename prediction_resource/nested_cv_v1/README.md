@@ -8,7 +8,6 @@ compound-endpoint pairs with unmeasured RIs.
 ## View in the browser
 
 - [Same-endpoint labeled-neighbor summaries](diagnostics/endpoint_labeled_proximity_summary.csv)
-- [Signed and absolute residual summaries](diagnostics/endpoint_residual_summary.csv)
 - [Held-out interval coverage](calibration/endpoint_conformal_evaluation.csv)
 - [Exact split settings and downloadable assignments](../nested_cv_reproducibility/)
 
@@ -35,11 +34,9 @@ are rounded to two decimals. Interval availability is explained below.
   training neighbor labeled at the same endpoint, its Tanimoto similarity,
   the number of labeled training candidates, and interval status and bounds.
   Similarities use the query molecule's fold-specific inner-training pool.
-- `diagnostics/` contains the observed and unmeasured neighbor summaries,
-  signed and absolute residual summaries, signed residual histograms, and
-  residual summaries by similarity bin. Signed residuals are predicted minus
-  observed RI, in RI units. Histogram intervals are left-closed and right-open.
-  Observed similarity bins with fewer than 10 labels are flagged.
+- `diagnostics/` contains the observed and unmeasured labeled-neighbor
+  summaries. Table 6 of the manuscript reports the median and 5th and 95th
+  percentiles of signed residuals (predicted minus observed RI) by endpoint.
 - `calibration/` reports held-out observed-label coverage and the per-fold,
   per-endpoint interval thresholds. Observed coverage of nominal 90% intervals
   was 89.7-94.2% across the six supported endpoints. Both midpolar endpoints
