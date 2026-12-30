@@ -14,8 +14,7 @@ python -m zipfile -e training_inputs/gcri_training_inputs_v1.zip ../gcri-run
 ```
 
 The [training input bundle](training_inputs/gcri_training_inputs_v1.zip)
-contains the labeled development CSVs and split JSONs for nested CV, the
-fixed comparison, and the random-forest baselines. The
+contains the labeled development CSVs and split JSONs. The
 [split workbook and settings](prediction_resource/nested_cv_reproducibility/README.md)
 document the assignments.
 
@@ -24,18 +23,15 @@ In the new workspace, build graph caches using `featurize_data_8task.py` and
 `prepare_gcri_graphs.py` for DeepGCN-RT. Use the matching training environment
 and sign in with `wandb login` for workflows that require online tracking.
 
-For nested CV, initialize studies with `study_inventory.py`, run
-`tune_pagtn_nested.py` and `tune_deepgcn_nested.py` for the selected model
-and fold, then finalize the studies. Use `prepare_manifest.py` to create the
-final-fit manifest and `run_one.py` to train each entry. The launcher uses
-Linux, a PAGTN environment at `PAGTN/venv`, and the DeepGCN-RT interpreter
-selected by `GCRI_PYTHON`. Each script accepts `--help` for its options.
+Initialize studies with `study_inventory.py`, run `tune_pagtn_nested.py` and
+`tune_deepgcn_nested.py` for each model and fold, then finalize the studies.
+Use `prepare_manifest.py` to generate a fresh final-fit manifest. Run
+`train_pagtn_final.py` or `train_deepgcn_final.py` with the configuration, split,
+fold, and seed from a manifest entry. For STL, also pass the task. Use
+`--help` for cache and output paths. Run DeepGCN-RT commands through
+`bash DeepGCN-RT/python.sh` in the prepared workspace.
 
-The [PAGTN evaluation source](PAGTN/src/evaluation/) also contains the
-fixed-configuration, forest, matched LOTO, and source-holdout trainers. Source
-holdouts require the retained measurements and publication crosswalk. The
-[external-panel trainers](PAGTN/src/external_validation/) require the screened
-development data, panel-specific splits, and frozen configurations.
+[Archived source for the additional manuscript experiments](https://github.com/cu-devclub/gcri/tree/f8bb9b5d94618b8d221f97ba8ebca2ad6112c575)
 
 ## Data and predictions
 

@@ -2,7 +2,6 @@
 PAGTN/src/**/*.py -text
 PAGTN/src/**/*.ipynb -text
 PAGTN/src/evaluation/**/*.json -text
-PAGTN/src/evaluation/source_holdout_v1/PROTOCOL.md -text
 PAGTN/requirements.txt -text
 DeepGCN-RT/python.sh -text
 DeepGCN-RT/src/nested_review_v1/*.py -text
