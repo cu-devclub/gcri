@@ -87,7 +87,7 @@
   {
     "public_path": "reproduction/settings/classical_baselines_v1/PROTOCOL.md",
     "working_path": "PAGTN/src/classical_baselines_v1/PROTOCOL.md",
-    "sha256": "8954ccebb0ce5d68aa34b01ca60739aa1f92b0117893de9891fe980336515f2f"
+    "sha256": "fed664269e3d5ad274d07bc2f1d88c9b7aa272a00a16330a4631fabd718bf84d"
   },
   {
     "public_path": "PAGTN/src/evaluation/classical_baselines_v1/baseline_pipeline.py",
@@ -112,7 +112,7 @@
   {
     "public_path": "reproduction/settings/fixed_structural_v2/PROTOCOL.md",
     "working_path": "PAGTN/src/fixed_structural_v2/PROTOCOL.md",
-    "sha256": "19cd81387257c7470a17bf244080c111a3d50e7382db25a7b609be6d36674412"
+    "sha256": "f950fa17e648edebc6634fe577e0e176f170dfa29355de8b668e4dfd8aed499c"
   },
   {
     "public_path": "PAGTN/src/evaluation/fixed_structural_v2/build_endpoint_splits.py",
@@ -123,11 +123,6 @@
     "public_path": "PAGTN/src/evaluation/fixed_structural_v2/build_run_manifest.py",
     "working_path": "PAGTN/src/fixed_structural_v2/build_run_manifest.py",
     "sha256": "0ce380b45bc24027c93a52050b50a3e0c74c0ef0563f28d6fb4966c0648b2c4a"
-  },
-  {
-    "public_path": "reproduction/workflow_support/fixed_structural_v2/finalize.py",
-    "working_path": "PAGTN/src/fixed_structural_v2/finalize.py",
-    "sha256": "ed86683c97718ebf3885ed20ff48115eae19d3107bf68c91b8a16b488d2f3612"
   },
   {
     "public_path": "PAGTN/src/evaluation/fixed_structural_v2/fixed_config.json",
@@ -145,11 +140,6 @@
     "sha256": "45210133845ad041879b4ec43c3365b89733ffa5529093f7112cd9de7904a632"
   },
   {
-    "public_path": "reproduction/workflow_support/fixed_structural_v2/run_status.py",
-    "working_path": "PAGTN/src/fixed_structural_v2/run_status.py",
-    "sha256": "70dcbc1c13ce1830744d4ebfffc8b9a4ed28836ca811a5173797d062b5644a82"
-  },
-  {
     "public_path": "PAGTN/src/evaluation/fixed_structural_v2/train_deepgcn_fixed.py",
     "working_path": "PAGTN/src/fixed_structural_v2/train_deepgcn_fixed.py",
     "sha256": "4aa20d3b591f7d4ac478d349ebd646ccbe977f7decc63818975dd855cafc6e9d"
@@ -160,14 +150,9 @@
     "sha256": "a1622be99f6dfcacc05e7c4675cec6226925a8065cf40f9933087cc7d4cdaa68"
   },
   {
-    "public_path": "reproduction/workflow_support/fixed_structural_v2/validate_fixed_results.py",
-    "working_path": "PAGTN/src/fixed_structural_v2/validate_fixed_results.py",
-    "sha256": "63c089856dda42188593b4a8b1451c7edb8cb5a81bca20eab4b3427032c40617"
-  },
-  {
     "public_path": "reproduction/settings/matched_loto_v1/PROTOCOL.md",
     "working_path": "PAGTN/src/matched_loto_v1/PROTOCOL.md",
-    "sha256": "a6e8d608b9d67306edf84936d69db4ca44580a057d70821e2f9a7a0cf817459e"
+    "sha256": "85ac009919bdaca166681e83433b9002e0bbccf3e9f19990344928010c9cc773"
   },
   {
     "public_path": "reproduction/workflow_support/matched_loto_v1/preflight.py",
@@ -237,7 +222,7 @@
   {
     "public_path": "reproduction/settings/nested_final_v1/PROTOCOL.md",
     "working_path": "PAGTN/src/nested_final_v1/PROTOCOL.md",
-    "sha256": "89702a047134364a283e34e14ef29cb3aee1c7950eee9cd9d551f4507482ce53"
+    "sha256": "438640f174b8ddcd5ca4686280a25301fe11621656a0138165bb612dd678249e"
   },
   {
     "public_path": "PAGTN/src/evaluation/nested_final_v1/SOURCE_FREEZE.json",
@@ -292,7 +277,7 @@
   {
     "public_path": "reproduction/settings/nested_review_v1/PROTOCOL.md",
     "working_path": "PAGTN/src/nested_review_v1/PROTOCOL.md",
-    "sha256": "55a05b68833c4c43e336f1cbcf9e555ffdfdfcc525764d84921dadd203655b60"
+    "sha256": "e74d525fe1226a3a793ab73487c49e204c27ec081a717984afc5d474666053bb"
   },
   {
     "public_path": "PAGTN/src/evaluation/nested_review_v1/candidates.json",

@@ -55,9 +55,7 @@ exhaustive or converged hyperparameter optimization.
 - Select one configuration per fold using only inner-validation performance.
 - Retrain/evaluate with paired seeds 72, 172, and 272.
 - Evaluate the corresponding outer fold once per seed.
-- Retain molecule-level OOF predictions and report fold-, seed-, endpoint-,
-  macro-, and observation-weighted summaries.
-- A separate fixed-capacity STL--MTL analysis will address capacity confounding.
+- Save the molecule-level outer-test predictions from each fit.
 
 ## Isolated namespaces
 

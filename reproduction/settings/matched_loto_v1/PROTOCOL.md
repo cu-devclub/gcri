@@ -1,7 +1,6 @@
 # Matched PAGTN leave-one-task-out sensitivity analysis
 
-This experiment addresses Reviewer 1 Concern 4 and Reviewer 3 Concern 2. It
-reuses the dataset, primary molecular folds, graph cache, and five selected
+The matched analysis reuses the dataset, primary molecular folds, graph cache, and five selected
 PAGTN-MTL configurations from the nested graph evaluation. Each configuration
 was selected using inner-validation data before this analysis. The experiment
 starts both arms from fresh initialization and does not run another search.
@@ -22,9 +21,7 @@ The two arms use the same seven validation endpoints for both early stopping
 and checkpoint selection. The score is unweighted macro-MAE calculated from
 each endpoint's full validation predictions. The original fold assignments
 define all evaluation rows and labels. Both arms score the same seven retained
-endpoints and exclude the eighth from the reported task-pair effects. Training
-pools can differ between omissions, so interpret each row of Figure 4 against
-its own matched full reference.
+endpoints. Training pools can differ between omissions.
 
 ## Settings relative to the main nested PAGTN refits
 
@@ -46,13 +43,13 @@ kernels are run with the nested experiment's nondeterministic setting.
 
 ## Prepared inputs and CPU checks
 
-Run on the existing server with the PAGTN environment. These commands do not
-allocate a GPU.
+Run these commands from the restored source workspace with the training
+environment active.
 
-    p=/data/project/naruemon/nang/gcri/PAGTN
+    p="$PWD/PAGTN"
     code="$p/src/matched_loto_v1"
     root="$p/outputs/matched_loto_v1"
-    py="$p/venv/bin/python"
+    py=python
     cache="$p/data/featurized/multi_task_8RI_NIST_midpolar_full"
     manifest="$root/prepared/manifest.json"
 
@@ -68,31 +65,14 @@ pools, verifies all graph-cache IDs and selected sample identities, tests the
 frozen model forward/backward on cached graphs, and checks W&B authentication
 without creating a new tracking run.
 
-## GPU pilot and release
+## Training
 
-Use the initial case and seed recorded in the CPU receipt. The assigned case
-has the largest shared training pool. Schedule separately from existing GPU
-work so a new allocation does not interrupt current studies.
+Use the case index and seed printed by `status.py` for the smoke and canary
+runs. Replace `CASE` and `SEED` below with those values.
 
-    "$py" -c 'import json,sys; x=json.load(open(sys.argv[1])); print(x["pilot_case_index"],x["pilot_seed"])' \
-      "$root/CPU_PREFLIGHT_PASS.json"
+    "$py" "$code/run_pair.py" --manifest "$manifest" --output-root "$root" \
+      --graph-cache "$cache" --stage smoke --case-index CASE --seed SEED
 
-For the selected CASE and SEED, use the wrapper below for one disposable smoke
-pair. The smoke fits train one epoch per arm and evaluate only validation.
-After both pass, run exactly one real paired canary with the same CASE and
-SEED by using stage canary and passing --max-attempts 1. A successful canary
-is part of the 240 fits.
-
-    sbatch --chdir="$code" --output="$root/slurm-%j.out" "$code/run_gpu.sh" \
-      "$py" --manifest "$manifest" --output-root "$root" --graph-cache "$cache" \
-      --stage smoke --case-index CASE --seed SEED
-
-The runner checks split identity, online tracking, the identical initialized
-parameters within the pair, complete prediction files, epoch timing, allocated
-GPU memory and both checkpoints before recording a pilot pass. Confirm the
-pilot epoch timings are plausible for the other fold configurations. Then use
-stage production for remaining pairs, one allocation at a time. Exit 75
-indicates time rollover. Repeating the same pair command resumes the pending
-arm and skips a completed arm after validating its artifacts. Each pair has a
-bounded allocation budget and its own journal. The wrapper never submits
-another job. No production work is admitted before both pilot checks pass.
+Repeat with `--stage canary`. Once the canary passes, use
+`--stage production` for the remaining cases and seeds listed in the manifest.
+Exit code 75 signals a time pause. Repeat the same command to resume.

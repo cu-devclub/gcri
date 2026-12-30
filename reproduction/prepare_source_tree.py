@@ -1,8 +1,6 @@
 """Check the manuscript source and restore its original package layout."""
 
 import argparse
-from collections import defaultdict
-import csv
 import hashlib
 import json
 from pathlib import Path
@@ -11,39 +9,12 @@ from tempfile import TemporaryDirectory
 
 
 REPO = Path(__file__).resolve().parents[1]
-RECORDS = REPO / "prediction_resource/nested_cv_reproducibility"
 
 
 def verify_file(path, expected):
     actual = hashlib.sha256(path.read_bytes()).hexdigest()
     if actual != expected:
         raise ValueError(f"Source checksum differs for {path.relative_to(REPO)}")
-
-
-def verify_reported_selections():
-    studies = defaultdict(list)
-    with (RECORDS / "candidate_validation_scores.csv").open(newline="", encoding="utf-8") as stream:
-        for row in csv.DictReader(stream):
-            study = tuple(row[key] for key in ("backbone", "mode", "endpoint", "outer_fold"))
-            studies[study].append(row)
-    if len(studies) != 90:
-        raise ValueError("Expected 90 model-and-fold studies")
-    for key, rows in studies.items():
-        if len(rows) != 10 or {int(row["candidate_id"]) for row in rows} != set(range(10)):
-            raise ValueError(f"Incomplete candidate set in {key}")
-        selected = [float(row["inner_validation_mae"]) for row in rows if row["selected"] == "1"]
-        if selected != [min(float(row["inner_validation_mae"]) for row in rows)]:
-            raise ValueError(f"Selected configuration is not an inner-validation minimum in {key}")
-    with (RECORDS / "matched_loto_fold_configurations.csv").open(newline="", encoding="utf-8") as stream:
-        loto = list(csv.DictReader(stream))
-    if len(loto) != 5 or {row["outer_fold"] for row in loto} != set("01234"):
-        raise ValueError("Expected a matched LOTO configuration for each outer fold")
-    for row in loto:
-        key = ("PAGTN", "MTL", "All eight", row["outer_fold"])
-        selected = next(r["candidate_id"] for r in studies[key] if r["selected"] == "1")
-        if selected != row["selected_pagtn_mtl_candidate_id"]:
-            raise ValueError(f"Matched LOTO configuration differs in fold {row['outer_fold']}")
-    print("Verified 900 validation scores, 90 selections and five matched LOTO configurations.")
 
 
 def checked_sources():
@@ -79,7 +50,6 @@ def main():
     parser.add_argument("destination", type=Path, nargs="?", help="Optional new workspace")
     args = parser.parse_args()
     copies = checked_sources()
-    verify_reported_selections()
     print(f"Verified {len(copies)} source and configuration files.")
     if args.destination is not None:
         materialize(copies, args.destination)

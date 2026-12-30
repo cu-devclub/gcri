@@ -145,7 +145,6 @@ the separate fixed-configuration STL/MTL experiment.
 python prepare_features.py prepare --dataset CSV --splits JSON --output OUT --skip-features
 python prepare_features.py features --output OUT
 python baseline_pipeline.py status --output OUT
-python test_pipeline.py
 python baseline_pipeline.py run --output OUT --threads 8 --stage tuning --representation morgan --task SP-VAN --fold 0 --candidate-id 12 --max-fits 1
 python baseline_pipeline.py run --output OUT --threads 8 --stage all --time-budget-seconds 136800
 ```

@@ -1,8 +1,7 @@
 # Selected final fits for NESTED10_V1
 
-This is the previously planned final-evaluation stage of the authorized
-10-candidate nested comparison. It performs no new hyperparameter tuning.
-The prospective 30-candidate default does not alter the existing study.
+These fits train fresh models using the configurations selected in the
+10-candidate nested comparison.
 
 Only the completed global `finalized_inventory.json`, accompanied by
 `ALL_TUNING_FROZEN`, can initialize this stage. All 90 model/fold studies must
@@ -76,37 +75,14 @@ molecule × all eight endpoints. Unobserved truths are missing and are flagged
 by `observed=0`/`mask=0`. These outputs refresh the RI prediction resource;
 they are not additional experimentally observed labels or MAE observations.
 
-The CPU reporting stage averages the three predictions for each observed
-compound–endpoint pair before computing endpoint fold mean/sample SD,
-eight/six-endpoint macro-MAE and pooled micro-MAE. Five folds remain the fold
-replicates. Paired molecule-level bootstrap intervals are conditional on the
-fitted models. Seed-specific values are diagnostics, not 15 independent folds.
-
 Recorded runtime and allocated-memory peaks describe the final process.
 Epoch and optimizer-update counters continue across resumed allocations.
 W&B must initialize online before fitting; IDs/URLs and mode are retained.
 
-## Gated queue
+## Training
 
-Parent orchestration owns Slurm submissions. Required sequence:
-
-1. Existing global tuning finalizer completes successfully.
-2. `prepare_manifest.py`, `preflight.py`, both CPU test programs and environment
-   import/authentication checks pass.
-3. One disposable GPU smoke allocation runs both selected backbone models for
-   one epoch in `BASE/smoke`; inference is validation-only, output status is
-   `SMOKE_COMPLETE`, and no outer-test scores are generated.
-4. Exactly one real canary allocation runs a selected PAGTN/DeepGCN pair to
-   full completion, checking online logging, full epochs, memory/timing and
-   best/last checkpoints.
-5. Only a verified canary releases the serial production array. Previously
-   completed canary fits are skipped by checksummed completion, not existence.
-   Invalid completions fail; they are not silently overwritten.
-6. Missing timeout/preemption fits may resume with the same config/source
-   hashes. Hard training failures stop release until inspected.
-7. CPU validation, aggregation, bootstrap, figures, tables and resource exports
-   run only when all 270 completion artifacts pass validation.
-
-GPU concurrency remains the already verified two-backbone paired allocation:
-one allocation at a time, one visible GPU per model. This package submits no
-Slurm jobs on its own.
+Use `prepare_manifest.py` with the finalized tuning inventory to create the
+run manifest, then validate the inputs with `preflight.py`. From the restored
+source workspace, run `run_one.py` with the manifest, backbone project
+directories, and selected run index. Repeat the same command to resume the
+same fit after a time pause.

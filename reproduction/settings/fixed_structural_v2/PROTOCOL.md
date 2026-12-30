@@ -46,45 +46,11 @@ Every run writes its configuration, split/config hashes, validation history,
 best and resumable checkpoints, outer-test predictions, metrics, runtime, and
 peak GPU memory. W&B online initialization is mandatory.
 
-## Aggregation
+## Training
 
-1. Compute endpoint MAE separately in each outer fold and summarize the five
-   fold values as mean plus or minus sample SD.
-2. Compute the unweighted eight-endpoint macro-MAE within each fold, then its
-   mean and sample SD across folds.
-3. Repeat the macro summary after excluding both Midpolar endpoints.
-4. Compute micro-MAE by pooling all observed out-of-fold absolute errors.
-5. Compute paired STL-minus-MTL differences from matched OOF
-   predictions. Resampling and interval settings must be identical between the
-   primary and Morgan-cluster analyses.
-6. Treat the five outer folds, not individual molecules or training updates,
-   as the fold-level performance replicates. This secondary analysis does not
-   quantify initialization variability.
-
-## Execution gates
-
-1. Validate protocol/config hashes, datasets, split integrity, endpoint counts,
-   graph caches, imports, source compilation, and shell syntax.
-2. Build and validate endpoint-specific manifests in a new isolated namespace.
-3. Run a disposable CPU functional smoke test.
-4. When a GPU is available, run a separate disposable GPU smoke test followed
-   by exactly one real canary. Verify online W&B, parameters, at least one
-   completed epoch, GPU memory, and best/resumable checkpoints.
-5. Default to one GPU allocation at a time. Do not release production jobs
-   until the canary passes.
-
-The project filesystem is mounted `noexec` on compute nodes. Submit each stage
-through `bash jobs/fixed_structural_v2/submit_stage.sh <stage>`; the helper uses an explicit Bash
-wrapper, verifies the preceding gate, and limits the production array to one
-active GPU allocation. Inspect the smoke allocation before submitting the
-canary, and inspect the canary's W&B run, logs, checkpoints, timing, and GPU
-memory before submitting `production`.
-
-No GPU job is submitted during preparation.
-
-The disposable one-epoch GPU smoke, real canary, and production runs use one
-`3g.20gb` GPU slice. In the disposable smoke, the full PAGTN process used
-approximately 8.8 GB at peak and DeepGCN--RT used substantially less, while
-both backbones completed an epoch in approximately 43 seconds. This left an
-adequate memory and wall-time margin for the 200-epoch maximum. The allocation
-is held constant across backbones and STL/MTL arms.
+In the restored source workspace, use `build_endpoint_splits.py` to derive
+the STL splits for each scheme and `build_run_manifest.py` to list the fits.
+Run `preflight.py` to check the inputs. Start the fits with
+`train_pagtn_fixed.py` or `train_deepgcn_fixed.py` in the matching Python
+environment. Use `--help` to see the split, cache, output, and checkpoint
+arguments. The original GPU runs used one 20 GB A100 slice per fit.
