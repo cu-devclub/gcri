@@ -12,6 +12,6 @@ This directory contains the DeepGCN-RT source for the main nested comparison of 
 The final nested refits and the fixed-configuration comparison use the shared workflows under PAGTN. [Nested trainer](../PAGTN/src/evaluation/nested_final_v1/train_deepgcn_final.py) · [Fixed-configuration trainer](../PAGTN/src/evaluation/fixed_structural_v2/train_deepgcn_fixed.py)
 
 DeepGCN-RT used the same labeled data and molecule splits as PAGTN. Its
-environment also included OGB 1.3.6 and Loguru 0.7.3. [Package versions](../PAGTN/README.md) · [Shared candidate list](../PAGTN/src/evaluation/nested_review_v1/candidates.json) · [Splits and settings](../prediction_resource/nested_cv_reproducibility/) · [Python wrapper](python.sh)
+environment also included OGB 1.3.6 and Loguru 0.7.3. [Package versions](../PAGTN/README.md) · [Shared candidate list](../PAGTN/src/evaluation/nested_review_v1/candidates.json) · [Splits and settings](../prediction_resource/nested_cv_reproducibility/) · [Graph preparation wrapper](python.sh)
 
-[Upstream documentation](UPSTREAM_README.md) · [Historical upstream environment](configs/upstream_environment.yaml) · [License](LICENSE.md) · [Upstream revision](UPSTREAM_COMMIT)
+The upstream model and graph features come from [Kang et al.](https://doi.org/10.1016/j.chroma.2023.464439) ([source revision](https://github.com/kangqiyue/DeepGCN-RT/tree/1baadfafc0b76db42a66842d87e6704ae226b751)). The upstream code is distributed under the [Apache 2.0 license](LICENSE.md).
