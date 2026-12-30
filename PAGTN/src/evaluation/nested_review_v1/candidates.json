@@ -1,0 +1,29 @@
+{
+  "schema": "gcri_nested_10candidate_v1",
+  "candidate_count": 10,
+  "seed": 72,
+  "pagtn": [
+    {"candidate_id": 0, "num_layers": 3, "hidden_features": 1024, "dropout": 0.1, "learning_rate": 0.0003, "step_size": 70, "gamma": 0.3, "task_weight_scheme": "balanced"},
+    {"candidate_id": 1, "num_layers": 4, "hidden_features": 256, "dropout": 0.2, "learning_rate": 0.0001, "step_size": 30, "gamma": 0.1, "task_weight_scheme": "equal"},
+    {"candidate_id": 2, "num_layers": 3, "hidden_features": 512, "dropout": 0.3, "learning_rate": 0.0005, "step_size": 40, "gamma": 0.5, "task_weight_scheme": "balanced"},
+    {"candidate_id": 3, "num_layers": 4, "hidden_features": 768, "dropout": 0.1, "learning_rate": 0.001, "step_size": 80, "gamma": 0.3, "task_weight_scheme": "equal"},
+    {"candidate_id": 4, "num_layers": 3, "hidden_features": 256, "dropout": 0.2, "learning_rate": 0.0003, "step_size": 70, "gamma": 0.5, "task_weight_scheme": "equal"},
+    {"candidate_id": 5, "num_layers": 4, "hidden_features": 512, "dropout": 0.3, "learning_rate": 0.0001, "step_size": 80, "gamma": 0.1, "task_weight_scheme": "balanced"},
+    {"candidate_id": 6, "num_layers": 3, "hidden_features": 768, "dropout": 0.1, "learning_rate": 0.0005, "step_size": 30, "gamma": 0.3, "task_weight_scheme": "equal"},
+    {"candidate_id": 7, "num_layers": 4, "hidden_features": 1024, "dropout": 0.2, "learning_rate": 0.001, "step_size": 40, "gamma": 0.5, "task_weight_scheme": "balanced"},
+    {"candidate_id": 8, "num_layers": 3, "hidden_features": 512, "dropout": 0.3, "learning_rate": 0.001, "step_size": 70, "gamma": 0.1, "task_weight_scheme": "balanced"},
+    {"candidate_id": 9, "num_layers": 4, "hidden_features": 768, "dropout": 0.1, "learning_rate": 0.0005, "step_size": 80, "gamma": 0.3, "task_weight_scheme": "equal"}
+  ],
+  "deepgcn": [
+    {"candidate_id": 0, "num_layers": 8, "hidden_dim": 128, "dropout": 0.1, "learning_rate": 0.001, "weight_decay": 0.0, "batch_size": 32, "task_weight_scheme": "equal"},
+    {"candidate_id": 1, "num_layers": 16, "hidden_dim": 200, "dropout": 0.1, "learning_rate": 0.001, "weight_decay": 0.0, "batch_size": 32, "task_weight_scheme": "balanced"},
+    {"candidate_id": 2, "num_layers": 3, "hidden_dim": 64, "dropout": 0.2, "learning_rate": 0.0001, "weight_decay": 0.0, "batch_size": 32, "task_weight_scheme": "equal"},
+    {"candidate_id": 3, "num_layers": 5, "hidden_dim": 256, "dropout": 0.3, "learning_rate": 0.0005, "weight_decay": 0.0, "batch_size": 32, "task_weight_scheme": "balanced"},
+    {"candidate_id": 4, "num_layers": 8, "hidden_dim": 200, "dropout": 0.2, "learning_rate": 0.0003, "weight_decay": 0.0, "batch_size": 32, "task_weight_scheme": "equal"},
+    {"candidate_id": 5, "num_layers": 16, "hidden_dim": 64, "dropout": 0.3, "learning_rate": 0.0001, "weight_decay": 0.0, "batch_size": 32, "task_weight_scheme": "balanced"},
+    {"candidate_id": 6, "num_layers": 3, "hidden_dim": 128, "dropout": 0.1, "learning_rate": 0.0005, "weight_decay": 0.0, "batch_size": 32, "task_weight_scheme": "balanced"},
+    {"candidate_id": 7, "num_layers": 5, "hidden_dim": 200, "dropout": 0.2, "learning_rate": 0.001, "weight_decay": 0.0, "batch_size": 32, "task_weight_scheme": "equal"},
+    {"candidate_id": 8, "num_layers": 8, "hidden_dim": 256, "dropout": 0.3, "learning_rate": 0.0001, "weight_decay": 0.0, "batch_size": 32, "task_weight_scheme": "balanced"},
+    {"candidate_id": 9, "num_layers": 16, "hidden_dim": 128, "dropout": 0.1, "learning_rate": 0.0003, "weight_decay": 0.0, "batch_size": 32, "task_weight_scheme": "equal"}
+  ]
+}

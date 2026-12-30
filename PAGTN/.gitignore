@@ -1,43 +1,28 @@
-# =====================
-# Python
-# =====================
 __pycache__/
-*.pyc
-*.pyo
-
-# =====================
-# Virtual environment
-# =====================
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
 venv/
 .env
 
-# =====================
-# Model / data artifacts
-# =====================
+data/
+cache/
+checkpoints/
+outputs/
+logs/
+wandb/
+wandb_log/
+lightning_logs/
+
 *.pt
 *.pth
 *.ckpt
 *.npz
+*.npy
+*.h5
+*.db
+*.db-*
 
-# =====================
-# Logs & outputs
-# =====================
-lightning_logs/
-wandb/
-wandb_log/
-log/
-outputs/
-view/
-
-# =====================
-# Data (raw / large)
-# =====================
-data/*.csv
-data/*.parquet
-data/*.pt
-
-# =====================
-# OS / editor
-# =====================
 .DS_Store
+.idea/
 .vscode/
