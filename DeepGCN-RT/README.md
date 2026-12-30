@@ -1,10 +1,8 @@
 # DeepGCN-RT implementation for GCRI
 
-This directory contains the active DeepGCN-RT source used for the matched
-eight-task robustness analysis in the GCRI manuscript. The reported results
-use the isolated no-pruning V2 protocol for both multi-task learning (MTL) and
-eight independently tuned single-task learning (STL) models. They must not be
-mixed with the historical, median-pruned V1 studies.
+The revised manuscript uses fold-specific DeepGCN-RT tuning and three-seed refits. See the [revised nested CV records](../prediction_resource/nested_cv_reproducibility/README.md) for the candidate list, selections and inspection source.
+
+The workflows below document the earlier DeepGCN-RT no-pruning V2 comparison.
 
 ## Source layout
 
@@ -22,7 +20,7 @@ src/
 
 `UPSTREAM_COMMIT` records the preserved upstream revision. The README under
 `src/upstream/` is the original model documentation; the two GCRI workflow
-guides above are authoritative for the manuscript experiments.
+guides above describe the earlier no-pruning V2 experiments.
 
 ## Data and environment
 
@@ -38,7 +36,7 @@ points through `./python.sh` so that `src/gcri`, `src/gcri_mtl`, and
 `src/upstream` are placed on `PYTHONPATH`. Set `GCRI_PYTHON` when a Python
 executable other than `python` is required.
 
-## Reported protocol
+## Earlier no-pruning V2 protocol
 
 - TPE used seed 72, 20 startup trials, multivariate sampling, and 48 expected-
   improvement candidates.

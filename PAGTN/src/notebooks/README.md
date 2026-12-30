@@ -27,7 +27,7 @@ in the relevant notebook, including `GCRI_PROJECT_ROOT`,
 - `CorrelationPlot_TrainDataset_8tasks_SI.ipynb`: task overlap and correlation
   analysis used for supplementary material.
 
-## 03_pagtn_analysis
+## 03_pagtn_analysis (earlier outer-test comparison)
 
 - `PAGTN_8Task_OOF_Analysis.ipynb`: eight-task PAGTN outer-test summaries and
   plots.
@@ -44,13 +44,13 @@ in the relevant notebook, including `GCRI_PROJECT_ROOT`,
 These notebooks document external-panel preparation, leakage screening, and
 the paired 45-compound analysis.
 
-## 05_prediction_resource
+## 05_prediction_resource (earlier workbook)
 
 - `8_tasks_ExpandedDataset_NIST_Webbook_GCRI_MTL_OOF_predictions_fresh.ipynb`:
   wrapper for the molecule-excluded eight-endpoint prediction resource.
 
-## 06_loto
+## 06_loto (earlier task-removal analysis)
 
-- `task_transfer_heatmap_review.ipynb`: review notebook for the final
+- `task_transfer_heatmap_review.ipynb`: review notebook for the earlier
   leave-one-task-out transfer matrix. The audited protocol and aggregation
   source is in `../task_transfer_outer_cv_v2/`.

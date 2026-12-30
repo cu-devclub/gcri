@@ -1,5 +1,9 @@
 # Matched DeepGCN-STL workflow
 
+This page documents an earlier workflow. See the
+[revised fold-specific tuning and matched LOTO records](../../../prediction_resource/nested_cv_reproducibility/README.md)
+for the analyses in the revised manuscript.
+
 This directory contains the endpoint-specific DeepGCN-STL workflow used as
 the architecture-matched comparator for DeepGCN-RT MTL in the GCRI manuscript.
 One scalar-output model is tuned and trained independently for each of the

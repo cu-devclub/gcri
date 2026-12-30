@@ -1,5 +1,9 @@
 # Corrected PAGTN leave-one-task-out outer-test analysis
 
+This page documents an earlier workflow. See the
+[revised fold-specific tuning and matched LOTO records](../../../prediction_resource/nested_cv_reproducibility/README.md)
+for the analyses in the revised manuscript.
+
 For source endpoint `s` and retained target endpoint `t`, this pipeline defines
 
 `A(s -> t) = MAE_outer(-s, t) - MAE_outer(full, t)`.

@@ -1,5 +1,9 @@
 # DeepGCN-RT multi-task workflow
 
+This page documents an earlier workflow. See the
+[revised fold-specific tuning and matched LOTO records](../../../prediction_resource/nested_cv_reproducibility/README.md)
+for the analyses in the revised manuscript.
+
 This directory contains the matched eight-endpoint MTL workflow used for the
 DeepGCN-RT robustness analysis. The original molecular features, residual
 edge-aware GCN layers, AttentiveFP/GRU readout, optimizer, scheduler, and
