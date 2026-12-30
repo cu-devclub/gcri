@@ -13,7 +13,7 @@ the expected hashes of the input CSVs.
 - [PAGTN tuning](../../PAGTN/src/evaluation/nested_review_v1/tune_pagtn_nested.py) and [DeepGCN-RT tuning](../../DeepGCN-RT/src/nested_review_v1/tune_deepgcn_nested.py) take an outer-fold index and use its inner-training and inner-validation partitions. The [final-fit manifest builder](../../PAGTN/src/evaluation/nested_final_v1/prepare_manifest.py) records the selected configuration for each model and fold and lists the three fresh refits for each selection. The outer-test predictions are used for final scoring.
 - [Matched LOTO fold configurations](matched_loto_fold_configurations.csv) identifies the full PAGTN-MTL candidate reused in both arms of every omission in each fold. The [matched LOTO manifest builder](../../PAGTN/src/evaluation/matched_loto_v1/prepare.py) reuses the fold selection, and the [trainer](../../PAGTN/src/evaluation/matched_loto_v1/train_one.py) uses seven-endpoint inner-validation macro-MAE for checkpoint selection in both arms.
 
-The [retraining instructions](../../README.md#retraining) show how to set up the source and training inputs. The [previous release](https://github.com/cu-devclub/gcri/tree/fafb86b746b954310cce8a59cb92f40774c59dfb/PAGTN/src) retains the earlier fixed-split and LOTO scripts.
+The [retraining instructions](../../README.md#retraining) show how to set up the source and training inputs.
 
 ## Settings
 

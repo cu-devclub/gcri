@@ -125,9 +125,9 @@ macro score is computed from the single-endpoint test cohorts.
 
 On the preparation computer, run `prepare_manifest.py --dataset ORIGINAL8CSV
 --nist NIST_PROVENANCE.csv.gz --midpolar MP_PROVENANCE.csv --crosswalk
-VERIFIED_ALIASES.csv --output NEW_PREPARED_DIRECTORY`. The supplied
-`prepared/manifest.json` can be deployed with its relative artifacts; original
-Windows input paths are provenance descriptions and are not used by training.
+VERIFIED_ALIASES.csv --output prepared`. Keep the generated
+`prepared/manifest.json` and its accompanying files together when moving
+them to the training environment.
 
 With the training environment active:
 
@@ -140,6 +140,6 @@ python run_pair.py --manifest prepared/manifest.json --pair-index 1 --featurized
 ```
 
 Here CACHE is `PAGTN_ROOT/data/featurized/multi_task_8RI_NIST_midpolar_full`.
-The remaining pair indexes are 2 through 5, serialized by the outer queue.
-These commands describe worker invocations; all GPU invocations wait for
-the existing work and the ordered preflight/smoke/canary gates.
+After the first pair passes verification, run pairs 1 through 5. Then use
+`aggregate.py --manifest prepared/manifest.json --output-root "$RESULTS"
+--destination "$RESULTS/aggregate"` to compute the paired results.

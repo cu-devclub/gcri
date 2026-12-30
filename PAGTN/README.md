@@ -16,4 +16,10 @@ The nested workflow selects configurations on inner-validation data within each 
 
 Both backbones use the same candidate settings file. [Nested candidate list](src/evaluation/nested_review_v1/candidates.json)
 
-The training environment used Python 3.9.7, PyTorch 2.4.0, DGL 2.4.0 with CUDA 12.1, DGL-LifeSci 0.3.2, Lightning 2.5.0.post0, and Optuna 4.6.0. Use the labeled CSVs and split JSONs listed in the main README. [Environment record](requirements.txt) ? [Retraining](../README.md#retraining) · [Analysis](../README.md#analysis)
+The training environment used Python 3.9.7, PyTorch 2.4.0, DGL 2.4.0 with
+CUDA 12.1, DGL-LifeSci 0.3.2, Lightning 2.5.0.post0, Optuna 4.6.0, and RDKit
+2024.3.2. Install the matching CUDA builds of PyTorch and DGL for your
+platform. The [environment record](requirements.txt) lists the Python
+package versions.
+
+[Retraining](../README.md#retraining) · [Analysis](../README.md#analysis)

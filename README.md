@@ -25,16 +25,21 @@ match the workbook checksums to use the released split assignments. The
 document how the inputs were assembled. They require the archived NIST
 parsing checkpoints, curated midpolar measurements, and intermediate
 datasets. Obtain authorized copies of those inputs or of the final CSVs
-before running the workflow.
+before running the workflow. Set the input paths in the notebooks to your
+local files.
 
 In the new workspace, build graph caches using `featurize_data_8task.py` and
 `featurize_single_task_8task.py` for PAGTN, or `prepare_mtl_graphs.py` and
 `prepare_gcri_graphs.py` for DeepGCN-RT. Use the matching training environment
 and sign in with `wandb login` for workflows that require online tracking.
 
-Initialize studies with `study_inventory.py`, run `tune_pagtn_nested.py` and
-`tune_deepgcn_nested.py` for each model and fold, then finalize the studies.
-Use `prepare_manifest.py` to generate a fresh final-fit manifest. Run
+Initialize studies with `study_inventory.py initialize`. Run
+`tune_pagtn_nested.py` and `tune_deepgcn_nested.py` until all ten candidates
+finish in each study. Use `--trials-this-run 10` or smaller batches. Then run
+`study_inventory.py finalize` with `--output` pointing to a new
+`finalized_inventory.json`. The inventory command takes study directories.
+Pass the finalized inventory and the two model project directories to
+`prepare_manifest.py` to generate a fresh final-fit manifest. Run
 `train_pagtn_final.py` or `train_deepgcn_final.py` with the configuration, split,
 fold, and seed from a manifest entry. For STL, also pass the task. Use
 `--help` for cache and output paths. Run DeepGCN-RT commands through
@@ -55,11 +60,15 @@ with `--help`.
 | Endpoint-specific similarity, residuals, and interval coverage | [Prediction diagnostics](PAGTN/src/evaluation/prediction_diagnostics/) |
 
 `evaluate_cv.py` writes the seed-averaged predictions and verification receipt
-used by the prediction diagnostics. Source holdouts require the retained
-measurements and publication crosswalk. External scoring uses the two
-panel prediction files and the published reference-mixture measurements.
-The notebooks use BeautifulSoup, seaborn, and openpyxl. The midpolar audit
-uses PyMuPDF to check source PDFs.
+used by the prediction diagnostics. The reported Morgan similarity scores
+used RDKit 2025.03.5. The notebooks use BeautifulSoup, seaborn, and openpyxl.
+The midpolar audit uses PyMuPDF to check source PDFs.
+
+For source holdouts, supply the verified publication crosswalk alongside the
+retained measurements. External refits require the panel structures and
+the earlier frozen configuration records. For external scoring, supply each
+panel's measured RIs and model predictions alongside the published
+reference-mixture CSV.
 
 ## Data and predictions
 

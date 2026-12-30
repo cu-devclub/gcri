@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import json
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 import optuna
 
@@ -15,7 +16,7 @@ from manage_studies import (
     status_payload,
     storage_url,
 )
-from protocol import INTERNAL_TASK_ORDER, load_candidates, study_name
+from protocol import INTERNAL_TASK_ORDER, load_candidates, sha256, study_name
 
 
 def specifications():
@@ -63,6 +64,10 @@ def main() -> None:
     parser.add_argument("--candidates", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
+    output = args.output.resolve()
+    marker = output.with_name("ALL_TUNING_FROZEN")
+    if output == marker:
+        parser.error("--output must name the inventory JSON, not the completion marker")
     candidates = args.candidates.resolve()
     load_candidates(candidates)
     roots = {
@@ -155,9 +160,24 @@ def main() -> None:
         "incomplete": incomplete,
         "studies": rows,
     }
-    output = args.output.resolve()
     output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+    complete = args.action == "finalize" and not incomplete
+    with TemporaryDirectory(dir=output.parent) as staging:
+        staged_inventory = Path(staging) / output.name
+        staged_inventory.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+        if complete:
+            staged_marker = Path(staging) / marker.name
+            staged_marker.write_text(
+                json.dumps({
+                    "inventory": output.name,
+                    "inventory_sha256": sha256(staged_inventory),
+                    "complete_study_count": payload["complete_study_count"],
+                }, indent=2) + "\n",
+                encoding="utf-8",
+            )
+        staged_inventory.replace(output)
+        if complete:
+            staged_marker.replace(marker)
 
     if args.action == "initialize":
         for backbone in ("PAGTN", "DEEPGCN"):
