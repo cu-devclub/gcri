@@ -16,4 +16,4 @@ The nested workflow selects configurations on inner-validation data within each 
 
 The settings are stored beside the evaluation scripts and are shared with DeepGCN-RT where applicable. [Nested candidate list](src/evaluation/nested_review_v1/candidates.json) · [Fixed comparison settings](src/evaluation/fixed_structural_v2/fixed_config.json)
 
-To rerun training, use the original labeled development CSVs and split JSONs. The reproduction guide lists those inputs and the graph preparation commands. [Reproduction guide](../reproduction/README.md)
+The training environment used Python 3.9.7, PyTorch 2.4.0, DGL 2.4.0 with CUDA 12.1, DGL-LifeSci 0.3.2, Lightning 2.5.0.post0, and Optuna 4.6.0. Use the labeled CSVs and split JSONs listed in the main README. [Environment record](requirements.txt) ? [Retraining](../README.md#retraining)

@@ -17,6 +17,6 @@ Run the DeepGCN scripts from your own environment. The Bash wrapper sets the imp
 bash DeepGCN-RT/python.sh DeepGCN-RT/src/nested_review_v1/tune_deepgcn_nested.py --help
 ```
 
-Training uses PyTorch, DGL, DGL-LifeSci, OGB, and Loguru. DeepGCN-RT uses the same labeled data and molecule splits as PAGTN. Pass the cache, split JSON, and shared candidate list when running the tuner. [Shared candidate list](../PAGTN/src/evaluation/nested_review_v1/candidates.json) · [Training inputs](../reproduction/README.md#training-inputs) · [Python wrapper](python.sh)
+Training uses PyTorch, DGL, DGL-LifeSci, OGB 1.3.6, and Loguru 0.7.3. The shared package versions are listed in the PAGTN guide. DeepGCN-RT uses the same labeled data and molecule splits as PAGTN. Pass the cache, split JSON, and shared candidate list when running the tuner. [Shared candidate list](../PAGTN/src/evaluation/nested_review_v1/candidates.json) · [Training inputs](../README.md#retraining) · [Python wrapper](python.sh)
 
 The upstream environment and example paths are preserved for reference. The earlier no-pruning settings in `configs/deepgcn_noprune_v2_selected_configs.json` describe the previous analysis. [Upstream documentation](UPSTREAM_README.md) · [Environment specification](configs/upstream_environment.yaml) · [License](LICENSE.md) · [Upstream revision](UPSTREAM_COMMIT)
