@@ -105,21 +105,6 @@
     "sha256": "e4b8cec595d93a158e6a897b27832104d59877621e2d3182c81b3a2292622f95"
   },
   {
-    "public_path": "PAGTN/src/evaluation/prediction_diagnostics/build_labeled_neighbors.py",
-    "working_path": "PAGTN/src/evaluation/prediction_diagnostics/build_labeled_neighbors.py",
-    "sha256": "b0f71061796d17e1b031250229e68f4922e97ba3decf79852ead381ee8a4d5df"
-  },
-  {
-    "public_path": "PAGTN/src/evaluation/prediction_diagnostics/validate_conformal.py",
-    "working_path": "PAGTN/src/evaluation/prediction_diagnostics/validate_conformal.py",
-    "sha256": "866a73f5485648e624a29bd163bd53d9561d9df1bf01a7429ff3aa2d601fa596"
-  },
-  {
-    "public_path": "PAGTN/src/external_validation/external45_v1/analyze_external45.py",
-    "working_path": "PAGTN/src/external45_v1/analyze_external45.py",
-    "sha256": "db8df9a3d43eee837a773436a5f73e909716fe9d4acbcf4b090a1a7dc012caee"
-  },
-  {
     "public_path": "PAGTN/src/external_validation/polar_external_v1/prepare_development.py",
     "working_path": "PAGTN/src/external_validation/polar_external_v1/prepare_development.py",
     "sha256": "2e646b6134790ee672a4b82e566588bdf990f774f9202a6dbca1c978e536a4c3"
@@ -130,11 +115,6 @@
     "sha256": "19cd81387257c7470a17bf244080c111a3d50e7382db25a7b609be6d36674412"
   },
   {
-    "public_path": "PAGTN/src/evaluation/fixed_structural_v2/aggregate_fixed.py",
-    "working_path": "PAGTN/src/fixed_structural_v2/aggregate_fixed.py",
-    "sha256": "4dfa223212ead4ba9c13b8925b8c7ecf235ab4674478e663a8e1ddb35dfa0f5d"
-  },
-  {
     "public_path": "PAGTN/src/evaluation/fixed_structural_v2/build_endpoint_splits.py",
     "working_path": "PAGTN/src/fixed_structural_v2/build_endpoint_splits.py",
     "sha256": "315a01f82d6486ab86f4f0c7472d6dade396bcd201279a87b59ce60fd3bcf55d"
@@ -143,11 +123,6 @@
     "public_path": "PAGTN/src/evaluation/fixed_structural_v2/build_run_manifest.py",
     "working_path": "PAGTN/src/fixed_structural_v2/build_run_manifest.py",
     "sha256": "0ce380b45bc24027c93a52050b50a3e0c74c0ef0563f28d6fb4966c0648b2c4a"
-  },
-  {
-    "public_path": "PAGTN/src/evaluation/fixed_structural_v2/export_fixed_publication.py",
-    "working_path": "PAGTN/src/fixed_structural_v2/export_fixed_publication.py",
-    "sha256": "5c343ea62fc7a6acbf3becf7376f3ad04da8b16a35ec47472b893587ccf73769"
   },
   {
     "public_path": "reproduction/workflow_support/fixed_structural_v2/finalize.py",
@@ -192,12 +167,7 @@
   {
     "public_path": "reproduction/settings/matched_loto_v1/PROTOCOL.md",
     "working_path": "PAGTN/src/matched_loto_v1/PROTOCOL.md",
-    "sha256": "132a4362898bf91407a998b8f8c84f734d69a1ca20f0a8deca81ca2e062c9459"
-  },
-  {
-    "public_path": "PAGTN/src/evaluation/matched_loto_v1/aggregate.py",
-    "working_path": "PAGTN/src/matched_loto_v1/aggregate.py",
-    "sha256": "5862009571aeb746e36308f5f5ea48a8199e00af27c270fb9aa0329db9eab9ae"
+    "sha256": "a6e8d608b9d67306edf84936d69db4ca44580a057d70821e2f9a7a0cf817459e"
   },
   {
     "public_path": "reproduction/workflow_support/matched_loto_v1/preflight.py",
@@ -335,11 +305,6 @@
     "sha256": "8ed21dd3e3170bed8f189541148da1189ace4d7108ef3fc516a3eaa7ec993d4d"
   },
   {
-    "public_path": "PAGTN/src/evaluation/nested_review_v1/chemical_cluster_similarity.py",
-    "working_path": "PAGTN/src/nested_review_v1/chemical_cluster_similarity.py",
-    "sha256": "67ac4728c435c69950501c4e9cf82edae782ee31bb7be3b7f7e6802e3c995293"
-  },
-  {
     "public_path": "PAGTN/src/evaluation/nested_review_v1/manage_studies.py",
     "working_path": "PAGTN/src/nested_review_v1/manage_studies.py",
     "sha256": "1bb133633b75c12c834783660d09f87070b43407504f06f539ffcaa87b6b678d"
@@ -405,16 +370,6 @@
     "sha256": "2404a1a384ea928092f3e176cc96ba8de5adc72f506a0acad6e6c475de555ec5"
   },
   {
-    "public_path": "PAGTN/src/evaluation/resubmission_reports_v1/report.py",
-    "working_path": "PAGTN/src/resubmission_reports_v1/report.py",
-    "sha256": "8fb8fd50c94727c62de45bd2aab5b2a944880dacf4cfd0344c9b39a2fcc2d06d"
-  },
-  {
-    "public_path": "PAGTN/src/external_validation/score_panels.py",
-    "working_path": "PAGTN/src/score_panels.py",
-    "sha256": "18cc897bd0b58e5c8aa2355efc6fa26ca2a4e688e5d872fdc1820bfb456378cd"
-  },
-  {
     "public_path": "PAGTN/src/single_task/featurize_single_task_8task.py",
     "working_path": "PAGTN/src/single_task/featurize_single_task_8task.py",
     "sha256": "db213642660bb252696b999a8fcd0efc29e74b4b87c855ef2160357519cb7ae8"
@@ -442,7 +397,7 @@
   {
     "public_path": "PAGTN/src/evaluation/source_holdout_v1/PROTOCOL.md",
     "working_path": "PAGTN/src/source_holdout_v1/PROTOCOL.md",
-    "sha256": "fb39a37341c9de2874aa8e229d5d0381cab7c1a510d83275689d9ff01d6d1d8f"
+    "sha256": "b4c285db759c1622f5157ef6507ea627723a111deae7b156546fb5efdcc5b3f0"
   },
   {
     "public_path": "PAGTN/src/evaluation/source_holdout_v1/REFERENCE_CONFIG.json",
@@ -453,11 +408,6 @@
     "public_path": "PAGTN/src/evaluation/source_holdout_v1/VENDOR_SOURCES.json",
     "working_path": "PAGTN/src/source_holdout_v1/VENDOR_SOURCES.json",
     "sha256": "fd0c43543dda052807a786a1c2a51c8ef1bbbb52b337d0d1087dcb9bc153c625"
-  },
-  {
-    "public_path": "PAGTN/src/evaluation/source_holdout_v1/aggregate.py",
-    "working_path": "PAGTN/src/source_holdout_v1/aggregate.py",
-    "sha256": "682afd86bf4c652a0732f9b5a373602609f6c940fef5170922165eb11aaf0a5c"
   },
   {
     "public_path": "PAGTN/src/evaluation/source_holdout_v1/data_adapter.py",

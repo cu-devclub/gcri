@@ -129,18 +129,14 @@ VERIFIED_ALIASES.csv --output NEW_PREPARED_DIRECTORY`. The supplied
 `prepared/manifest.json` can be deployed with its relative artifacts; original
 Windows input paths are provenance descriptions and are not used by training.
 
-With the original PAGTN virtual environment on the GPU server:
+With the training environment active:
 
 ```bash
 python preflight.py --manifest prepared/manifest.json --featurized-dir "$CACHE" --runtime --online-check --report "$RESULTS/preflight.json"
-python -m unittest test_protocol -v
-python -m unittest test_rng_resume -v
-bash run_smoke.sh "$PYTHON" prepared/manifest.json "$CACHE" "$RESULTS"
 python run_pair.py --manifest prepared/manifest.json --pair-index 0 --featurized-dir "$CACHE" --output-root "$RESULTS" --rollover-seconds 25200 --max-allocations 4
 python verify_canary.py --manifest prepared/manifest.json --output-root "$RESULTS"
 python status.py --manifest prepared/manifest.json --output-root "$RESULTS" --verify-resume
 python run_pair.py --manifest prepared/manifest.json --pair-index 1 --featurized-dir "$CACHE" --output-root "$RESULTS" --rollover-seconds 25200 --max-allocations 4
-python aggregate.py --manifest prepared/manifest.json --output-root "$RESULTS" --destination "$RESULTS/aggregate"
 ```
 
 Here CACHE is `PAGTN_ROOT/data/featurized/multi_task_8RI_NIST_midpolar_full`.

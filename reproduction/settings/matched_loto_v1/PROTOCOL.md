@@ -96,17 +96,3 @@ indicates time rollover. Repeating the same pair command resumes the pending
 arm and skips a completed arm after validating its artifacts. Each pair has a
 bounded allocation budget and its own journal. The wrapper never submits
 another job. No production work is admitted before both pilot checks pass.
-
-## Reporting
-
-    "$py" "$code/aggregate.py" --manifest "$manifest" --output-root "$root"
-
-The report requires all 240 completed runs and checks exact observed held-out
-molecule–endpoint identities against the source data. It averages predictions
-over the three seeds before scoring and reports the 56 ordered task-pair
-differences, omission MAE minus matched-full MAE. It also reports the three
-seed-specific effects and ranges, with pooled paired molecule-bootstrap 95%
-intervals using 10,000 resamples. The intervals are unadjusted and descriptive,
-conditional on the fitted seed-averaged models. The three seed-specific
-effects describe refitting variation under the frozen configuration. Figure
-and manuscript updates use the validated numerical report.

@@ -2,9 +2,9 @@
 
 GCRI-MTL predicts gas chromatographic retention indices (RIs) from partially labeled molecular data. The eight endpoints combine Kováts and Van den Dool and Kratz indices with nonpolar, semi-nonpolar, midpolar, and polar stationary-phase categories.
 
-## Manuscript code and reproduction
+## Model retraining
 
-The revised manuscript compares single-task and multi-task learning for PAGTN and DeepGCN-RT using fivefold nested, molecule-disjoint cross-validation. The model guides identify the source for training and evaluation. [PAGTN](PAGTN/README.md) · [DeepGCN-RT](DeepGCN-RT/README.md)
+The revised manuscript compares single-task and multi-task learning for PAGTN and DeepGCN-RT using fivefold nested, molecule-disjoint cross-validation. The model guides identify the source and inputs for retraining. [PAGTN](PAGTN/README.md) · [DeepGCN-RT](DeepGCN-RT/README.md)
 
 Anyone can check the release locally with Python 3.10 or later. From the repository root, run:
 
