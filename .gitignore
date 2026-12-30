@@ -1,36 +1,21 @@
-# ==================================================
-# Monorepo: keep code only (PAGTN + Simple-GCN)
-# ==================================================
-
-# ---------------- PAGTN ----------------
-PAGTN/data/
-PAGTN/venv/
-PAGTN/log/
-PAGTN/lightning_logs/
-PAGTN/outputs/
-PAGTN/wandb/
-PAGTN/wandb_log/
-PAGTN/view/
-PAGTN/deprecated/
-PAGTN/analyze_pagtn/
-PAGTN/*.zip
-
-# ---------------- Simple-GCN ----------------
-Simple-GCN/data/
-Simple-GCN/venv/
-Simple-GCN/outputs/
-Simple-GCN/wandb/
-Simple-GCN/wandb_log/
-
-# Logs produced by jobs / training
-Simple-GCN/*.log
-
-# ---------------- Python / cache ----------------
+# Python caches and environments
 __pycache__/
 *.py[cod]
-.ipynb_checkpoints/
+.venv/
+venv/
+.env
 
-# ---------------- Large ML artifacts ----------------
+# Notebook and editor state
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
+
+# Data, graph caches, and model artifacts
+**/data/
+**/dataset/
+**/cache/
+**/checkpoints/
 *.pt
 *.pth
 *.ckpt
@@ -38,11 +23,15 @@ __pycache__/
 *.npy
 *.h5
 
-# ---------------- CSVs (ignore only raw/output data) ----------------
-**/data/*.csv
-**/outputs/*.csv
+# Experiment state and generated outputs
+**/outputs/
+**/output/
+**/logs/
+**/wandb/
+**/lightning_logs/
+*.db
+*.db-*
 
-# ---------------- OS / editor ----------------
-.DS_Store
-.idea/
-.vscode/
+# Server-only historical material
+**/archive/
+**/deprecated/

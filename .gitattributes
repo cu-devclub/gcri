@@ -1,0 +1,16 @@
+# Preserve byte-exact manuscript source checksums on all platforms.
+PAGTN/src/**/*.py -text
+PAGTN/src/**/*.ipynb -text
+PAGTN/src/evaluation/**/*.json -text
+PAGTN/requirements.txt -text
+DeepGCN-RT/python.sh -text
+DeepGCN-RT/src/nested_review_v1/*.py -text
+DeepGCN-RT/src/upstream/**/*.py -text
+DeepGCN-RT/src/gcri/gcri_data.py -text
+DeepGCN-RT/src/gcri/outer_test_cv_common.py -text
+DeepGCN-RT/src/gcri/prepare_gcri_graphs.py -text
+DeepGCN-RT/src/gcri_mtl/gcri_mtl.py -text
+DeepGCN-RT/src/gcri_mtl/prepare_mtl_graphs.py -text
+DeepGCN-RT/UPSTREAM_README.md -text
+DeepGCN-RT/configs/upstream_environment.yaml -text
+PAGTN/src/evaluation/source_holdout_v1/PROTOCOL.md -text
