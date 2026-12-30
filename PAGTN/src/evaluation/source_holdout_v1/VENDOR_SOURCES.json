@@ -1,0 +1,30 @@
+{
+  "sources": [
+    {
+      "original_path": "C:\\Users\\nang\\PredictRI\\PAGTN_server_update\\model.py",
+      "original_sha256": "cb0241276b0427d956f34b90bcf2cac0e998f463750e5b8f8891bf4466cd4431",
+      "vendored_path": "vendor/mtl_model.py",
+      "vendored_sha256": "cb0241276b0427d956f34b90bcf2cac0e998f463750e5b8f8891bf4466cd4431",
+      "byte_identical": true
+    },
+    {
+      "original_path": "C:\\Users\\nang\\PredictRI\\PAGTN_server_update\\single_task_model_8task.py",
+      "original_sha256": "7e30a0781d927da83f98c9676c8866b1774ee1d17afcdb9d6bf3f29c2d83fede",
+      "vendored_path": "vendor/stl_model.py",
+      "vendored_sha256": "7e30a0781d927da83f98c9676c8866b1774ee1d17afcdb9d6bf3f29c2d83fede",
+      "byte_identical": true
+    },
+    {
+      "original_path": "C:\\Users\\nang\\PredictRI\\PAGTN_server_update\\nested_final_v1\\lightning_state.py",
+      "original_sha256": "702d7bdbb1e1e29f26f43a413b3b2e327af0ed7aaa320e25f8cd63462105b32a",
+      "vendored_path": "vendor/lightning_state.py",
+      "vendored_sha256": "702d7bdbb1e1e29f26f43a413b3b2e327af0ed7aaa320e25f8cd63462105b32a",
+      "byte_identical": true
+    }
+  ],
+  "reference_training_adapter": {
+    "path": "C:\\Users\\nang\\PredictRI\\PAGTN_server_update\\nested_final_v1\\train_pagtn_final.py",
+    "sha256": "6d60fe1f4a2492bb216b54ac0e967e912d2b1a70431af4245c50b2a052100c85"
+  },
+  "original_sources_modified": false
+}

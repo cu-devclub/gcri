@@ -9,7 +9,7 @@ This directory contains the DeepGCN-RT source for the main nested comparison of 
 | [`src/nested_review_v1/`](src/nested_review_v1/) | Fold-specific candidate training and Optuna study management. |
 | [`src/upstream/`](src/upstream/) | DeepGCN-RT model, layers, and molecular graph features. |
 
-The final nested refits use the shared evaluation workflow under PAGTN. [Nested trainer](../PAGTN/src/evaluation/nested_final_v1/train_deepgcn_final.py)
+The final nested refits and the fixed-configuration comparison use the shared workflows under PAGTN. [Nested trainer](../PAGTN/src/evaluation/nested_final_v1/train_deepgcn_final.py) · [Fixed-configuration trainer](../PAGTN/src/evaluation/fixed_structural_v2/train_deepgcn_fixed.py)
 
 Run the DeepGCN scripts from your own environment. The Bash wrapper sets the import paths and uses the Python on your path. Set `GCRI_PYTHON` if you need a different interpreter. To see the tuning options, run this from the repository root:
 

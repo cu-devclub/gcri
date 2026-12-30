@@ -6,7 +6,9 @@ This directory contains the PAGTN multi-task and single-task models and the work
 | --- | --- |
 | [`src/multi_task/`](src/multi_task/) | Eight-output PAGTN model, masked loss, data loading, and graph preparation. |
 | [`src/single_task/`](src/single_task/) | Endpoint-specific PAGTN model, data loading, and graph preparation. |
-| [`src/evaluation/`](src/evaluation/) | Nested configuration selection and final training. |
+| [`src/evaluation/`](src/evaluation/) | Configuration selection, final training, and analysis. |
+| [`src/external_validation/`](src/external_validation/) | External-panel training, inference, scoring, and repeatability. |
+| [`src/notebooks/`](src/notebooks/) | Dataset preprocessing and characterization. |
 
 ## Retraining the models
 
@@ -14,4 +16,4 @@ The nested workflow selects configurations on inner-validation data within each 
 
 Both backbones use the same candidate settings file. [Nested candidate list](src/evaluation/nested_review_v1/candidates.json)
 
-The training environment used Python 3.9.7, PyTorch 2.4.0, DGL 2.4.0 with CUDA 12.1, DGL-LifeSci 0.3.2, Lightning 2.5.0.post0, and Optuna 4.6.0. Use the labeled CSVs and split JSONs listed in the main README. [Environment record](requirements.txt) ? [Retraining](../README.md#retraining)
+The training environment used Python 3.9.7, PyTorch 2.4.0, DGL 2.4.0 with CUDA 12.1, DGL-LifeSci 0.3.2, Lightning 2.5.0.post0, and Optuna 4.6.0. Use the labeled CSVs and split JSONs listed in the main README. [Environment record](requirements.txt) ? [Retraining](../README.md#retraining) · [Analysis](../README.md#analysis)

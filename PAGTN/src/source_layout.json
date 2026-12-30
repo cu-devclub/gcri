@@ -85,6 +85,141 @@
     "sha256": "3cbc90fffa5b027db6af99c9443d676b23bfbf18bf8b6fa10233fa7763148127"
   },
   {
+    "public_path": "PAGTN/src/evaluation/classical_baselines_v1/baseline_pipeline.py",
+    "working_path": "PAGTN/src/classical_baselines_v1/baseline_pipeline.py",
+    "sha256": "71c70e51e25b61a51fbc8d1139475fa362081a244a0fc529cbf6184202f20fec"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/classical_baselines_v1/prepare_features.py",
+    "working_path": "PAGTN/src/classical_baselines_v1/prepare_features.py",
+    "sha256": "ccf048a5eb8a205fe7c8297029c6671fcccb7a781cd70af559c1fa74d3088760"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/classical_baselines_v1/protocol.py",
+    "working_path": "PAGTN/src/classical_baselines_v1/protocol.py",
+    "sha256": "e4b8cec595d93a158e6a897b27832104d59877621e2d3182c81b3a2292622f95"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/evaluate_cv.py",
+    "working_path": "PAGTN/src/evaluate_cv.py",
+    "sha256": "7594d65ad7c0cc86a93b13d872d8a12112110ca5fd542d14dbacfdbeea8d59fc"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/dataset_diagnostics/audit_midpolar.py",
+    "working_path": "PAGTN/src/evaluation/dataset_diagnostics/audit_midpolar.py",
+    "sha256": "a312c01deae7c78c388c4efbb9b8a0a27b936c7f7ff10ef48662ccd3355ba997"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/dataset_diagnostics/audit_nist.py",
+    "working_path": "PAGTN/src/evaluation/dataset_diagnostics/audit_nist.py",
+    "sha256": "edd58c57dee22671cf87978d7c16e2d23a476d71cec4bfe1ab1cc5ae2104f283"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/dataset_diagnostics/measurement_variation.py",
+    "working_path": "PAGTN/src/evaluation/dataset_diagnostics/measurement_variation.py",
+    "sha256": "efee35205e7d1f1dc30ea958626ddf502215103fdf6b3002deda371d0f3fd43c"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/prediction_diagnostics/build_labeled_neighbors.py",
+    "working_path": "PAGTN/src/evaluation/prediction_diagnostics/build_labeled_neighbors.py",
+    "sha256": "b0f71061796d17e1b031250229e68f4922e97ba3decf79852ead381ee8a4d5df"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/prediction_diagnostics/validate_conformal.py",
+    "working_path": "PAGTN/src/evaluation/prediction_diagnostics/validate_conformal.py",
+    "sha256": "866a73f5485648e624a29bd163bd53d9561d9df1bf01a7429ff3aa2d601fa596"
+  },
+  {
+    "public_path": "PAGTN/src/external_validation/measurement_repeatability.py",
+    "working_path": "PAGTN/src/external_validation/measurement_repeatability.py",
+    "sha256": "175e54e0bf9c2f9e5159d543a2733ac9759e720cbe848ab5505a5c1876d812a4"
+  },
+  {
+    "public_path": "PAGTN/src/external_validation/polar_external_v1/prepare_development.py",
+    "working_path": "PAGTN/src/external_validation/polar_external_v1/prepare_development.py",
+    "sha256": "2e646b6134790ee672a4b82e566588bdf990f774f9202a6dbca1c978e536a4c3"
+  },
+  {
+    "public_path": "PAGTN/src/external_validation/score_panels.py",
+    "working_path": "PAGTN/src/external_validation/score_panels.py",
+    "sha256": "9e31bfd6875f28fcf7413c09950ceb7b4adfaa91127efc2af3f32ddc12cf3383"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/fixed_structural_v2/aggregate_fixed.py",
+    "working_path": "PAGTN/src/fixed_structural_v2/aggregate_fixed.py",
+    "sha256": "4dfa223212ead4ba9c13b8925b8c7ecf235ab4674478e663a8e1ddb35dfa0f5d"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/fixed_structural_v2/build_endpoint_splits.py",
+    "working_path": "PAGTN/src/fixed_structural_v2/build_endpoint_splits.py",
+    "sha256": "315a01f82d6486ab86f4f0c7472d6dade396bcd201279a87b59ce60fd3bcf55d"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/fixed_structural_v2/build_run_manifest.py",
+    "working_path": "PAGTN/src/fixed_structural_v2/build_run_manifest.py",
+    "sha256": "0ce380b45bc24027c93a52050b50a3e0c74c0ef0563f28d6fb4966c0648b2c4a"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/fixed_structural_v2/fixed_config.json",
+    "working_path": "PAGTN/src/fixed_structural_v2/fixed_config.json",
+    "sha256": "0c6312a59c7c49e6f31436281bad726c4e58d5f870510e442c708b5ef27cadd1"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/fixed_structural_v2/protocol.py",
+    "working_path": "PAGTN/src/fixed_structural_v2/protocol.py",
+    "sha256": "45210133845ad041879b4ec43c3365b89733ffa5529093f7112cd9de7904a632"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/fixed_structural_v2/train_deepgcn_fixed.py",
+    "working_path": "PAGTN/src/fixed_structural_v2/train_deepgcn_fixed.py",
+    "sha256": "4aa20d3b591f7d4ac478d349ebd646ccbe977f7decc63818975dd855cafc6e9d"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/fixed_structural_v2/train_pagtn_fixed.py",
+    "working_path": "PAGTN/src/fixed_structural_v2/train_pagtn_fixed.py",
+    "sha256": "a1622be99f6dfcacc05e7c4675cec6226925a8065cf40f9933087cc7d4cdaa68"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/matched_loto_v1/aggregate.py",
+    "working_path": "PAGTN/src/matched_loto_v1/aggregate.py",
+    "sha256": "5862009571aeb746e36308f5f5ea48a8199e00af27c270fb9aa0329db9eab9ae"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/matched_loto_v1/preflight.py",
+    "working_path": "PAGTN/src/matched_loto_v1/preflight.py",
+    "sha256": "ae7677616d2d6b0d13c1d9c1d6da08e466a4317c41bd11941a8520bc04b68174"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/matched_loto_v1/prepare.py",
+    "working_path": "PAGTN/src/matched_loto_v1/prepare.py",
+    "sha256": "c37de9eee6311dcd7b7023d54aff22c297fc475f60a86a2dca3032b655c5d921"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/matched_loto_v1/protocol.py",
+    "working_path": "PAGTN/src/matched_loto_v1/protocol.py",
+    "sha256": "e7236c435c11e507ab6e7be1fd9e71e56715ee86fecfbbbedd111b477a4f472f"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/matched_loto_v1/run_pair.py",
+    "working_path": "PAGTN/src/matched_loto_v1/run_pair.py",
+    "sha256": "8ce98b01449d0ca42babc85c5caa6f0cefc3ff6e7820fd3c2d259be56a659fe5"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/matched_loto_v1/status.py",
+    "working_path": "PAGTN/src/matched_loto_v1/status.py",
+    "sha256": "c056231df490f5610a97a8f8fb259220a1049023e09e161d86cbc921e8b1aa0b"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/matched_loto_v1/train_one.py",
+    "working_path": "PAGTN/src/matched_loto_v1/train_one.py",
+    "sha256": "317b944248276102df64d820cb8f7d34a7d36fffb296bed2da91d072c274e9f2"
+  },
+  {
+    "public_path": "PAGTN/src/external_validation/multi_task/create_final_90_10_split_8task.py",
+    "working_path": "PAGTN/src/multi_task/create_final_90_10_split_8task.py",
+    "sha256": "80fcdb5534bb326dfa10787072d48acaa90b98aa130bdfedcf5d6464307527ff"
+  },
+  {
     "public_path": "PAGTN/src/multi_task/datamodule.py",
     "working_path": "PAGTN/src/multi_task/datamodule.py",
     "sha256": "63a67743916e5c6aded93ec9a778ffb9a3a84e70da750104f1cf6973e6ab05ee"
@@ -95,9 +230,24 @@
     "sha256": "a207fecf42f042289a88f31ecf2313bd37695404c9fb840673ec1dd6eed997b1"
   },
   {
+    "public_path": "PAGTN/src/external_validation/multi_task/featurize_external_8task.py",
+    "working_path": "PAGTN/src/multi_task/featurize_external_8task.py",
+    "sha256": "c6e28e59bb852a211007558a81683469bc60d1bc86dd9be1f233434f82df0dbb"
+  },
+  {
+    "public_path": "PAGTN/src/external_validation/multi_task/final_train_90_10.py",
+    "working_path": "PAGTN/src/multi_task/final_train_90_10.py",
+    "sha256": "67ee64916d16f34806e2a39a732d2df82cde595a1df4c221ae3af268a1c840df"
+  },
+  {
     "public_path": "PAGTN/src/multi_task/model.py",
     "working_path": "PAGTN/src/multi_task/model.py",
     "sha256": "f0fbbf04fcf8d90a37349c1169c53103373d4b38dc5dfa12791e94478d6ab1df"
+  },
+  {
+    "public_path": "PAGTN/src/external_validation/multi_task/predict_external_mtl8.py",
+    "working_path": "PAGTN/src/multi_task/predict_external_mtl8.py",
+    "sha256": "aa3df7952ab0b15d426ea286f4c5140f063057ed339f8a3723f3b8474552500d"
   },
   {
     "public_path": "PAGTN/src/evaluation/nested_final_v1/lightning_state.py",
@@ -135,6 +285,16 @@
     "sha256": "b4fe2f29ec988a086bec42b5f6da7a9e226e4a4dd44355cddd346e3aad09cad6"
   },
   {
+    "public_path": "PAGTN/src/evaluation/nested_review_v1/chemical_cluster_feasibility.py",
+    "working_path": "PAGTN/src/nested_review_v1/chemical_cluster_feasibility.py",
+    "sha256": "8ed21dd3e3170bed8f189541148da1189ace4d7108ef3fc516a3eaa7ec993d4d"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/nested_review_v1/chemical_cluster_similarity.py",
+    "working_path": "PAGTN/src/nested_review_v1/chemical_cluster_similarity.py",
+    "sha256": "67ac4728c435c69950501c4e9cf82edae782ee31bb7be3b7f7e6802e3c995293"
+  },
+  {
     "public_path": "PAGTN/src/evaluation/nested_review_v1/manage_studies.py",
     "working_path": "PAGTN/src/nested_review_v1/manage_studies.py",
     "sha256": "1bb133633b75c12c834783660d09f87070b43407504f06f539ffcaa87b6b678d"
@@ -143,6 +303,11 @@
     "public_path": "PAGTN/src/evaluation/nested_review_v1/protocol.py",
     "working_path": "PAGTN/src/nested_review_v1/protocol.py",
     "sha256": "6e4aeebb780cad1e57d8566e545596e1f984f2db1a69c4d7df6aa30346112af8"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/nested_review_v1/scaffold_feasibility.py",
+    "working_path": "PAGTN/src/nested_review_v1/scaffold_feasibility.py",
+    "sha256": "87c1a4b2f8d23299e14034e2acd9c659956b6357029b626ffd6d9cb8dd512d78"
   },
   {
     "public_path": "PAGTN/src/evaluation/nested_review_v1/study_inventory.py",
@@ -155,9 +320,64 @@
     "sha256": "193af1ebd50de3e69bcac0998711b9500016843ee842e70c529c4fb206ba692e"
   },
   {
+    "public_path": "PAGTN/src/notebooks/01_preprocessing/combine_nist_midpolar_8task_with_legacy_no_external.ipynb",
+    "working_path": "PAGTN/src/notebooks/01_preprocessing/combine_nist_midpolar_8task_with_legacy_no_external.ipynb",
+    "sha256": "902f86ba6b6d59aec4b6c3ec319b048abb58085cd030a2f0c2bae3a252c05dc8"
+  },
+  {
+    "public_path": "PAGTN/src/notebooks/01_preprocessing/midpolar_ri_cleaning_paper_aligned.ipynb",
+    "working_path": "PAGTN/src/notebooks/01_preprocessing/midpolar_ri_cleaning_paper_aligned.ipynb",
+    "sha256": "f1ee59b69ab4054b775a7ff18e3aabbd50ca99c2758260163ac522dc0e86275a"
+  },
+  {
+    "public_path": "PAGTN/src/notebooks/01_preprocessing/nist_mulit_ri_preprocessing_notebook.ipynb",
+    "working_path": "PAGTN/src/notebooks/01_preprocessing/nist_mulit_ri_preprocessing_notebook.ipynb",
+    "sha256": "36712675ee69eb6fcc388df5cb42bad8a48c36090d4158681eddc6b7273a1a17"
+  },
+  {
+    "public_path": "PAGTN/src/notebooks/02_dataset_characterization/Dataset_characterization_8tasks.ipynb",
+    "working_path": "PAGTN/src/notebooks/02_dataset_characterization/Dataset_characterization_8tasks.ipynb",
+    "sha256": "07edae49c42ae852f1f8435e598b92b3142b9ddf323bbef8a772b8dfc47cc4fd"
+  },
+  {
+    "public_path": "PAGTN/src/notebooks/04_external_validation/01_prepare_new_external_compounds_smiles_and_merge.ipynb",
+    "working_path": "PAGTN/src/notebooks/04_external_validation/01_prepare_new_external_compounds_smiles_and_merge.ipynb",
+    "sha256": "6fe36781ab1bb9d90dbeaa8b86756c94f9e91be042e0aeb37f169d8d9e4eb939"
+  },
+  {
+    "public_path": "PAGTN/src/notebooks/04_external_validation/02_compare_external_compounds_with_nist_and_filter.ipynb",
+    "working_path": "PAGTN/src/notebooks/04_external_validation/02_compare_external_compounds_with_nist_and_filter.ipynb",
+    "sha256": "7b982290b59178bfb7111842561074063c4d0600d1e193eb52d944b0edc0bbc9"
+  },
+  {
+    "public_path": "PAGTN/src/external_validation/polar_external_v1/predict_frozen_polar.py",
+    "working_path": "PAGTN/src/polar_external_v1/predict_frozen_polar.py",
+    "sha256": "b21de8c6378158038f595cb1e464b36d6f197ce1b31cd1d2c019ec00fe0b4b07"
+  },
+  {
+    "public_path": "PAGTN/src/external_validation/polar_external_v1/train_frozen.py",
+    "working_path": "PAGTN/src/polar_external_v1/train_frozen.py",
+    "sha256": "be4ac1a30f2b81870d40c405b192e81e11bd2f4fb4dc630c1c7e77433c441f2c"
+  },
+  {
+    "public_path": "PAGTN/src/external_validation/polar_external_v1/train_pagtn.py",
+    "working_path": "PAGTN/src/polar_external_v1/train_pagtn.py",
+    "sha256": "2404a1a384ea928092f3e176cc96ba8de5adc72f506a0acad6e6c475de555ec5"
+  },
+  {
     "public_path": "PAGTN/src/single_task/featurize_single_task_8task.py",
     "working_path": "PAGTN/src/single_task/featurize_single_task_8task.py",
     "sha256": "db213642660bb252696b999a8fcd0efc29e74b4b87c855ef2160357519cb7ae8"
+  },
+  {
+    "public_path": "PAGTN/src/external_validation/single_task/final_train_stl_90_10.py",
+    "working_path": "PAGTN/src/single_task/final_train_stl_90_10.py",
+    "sha256": "ee3edd7baaf40be2d57ad722380c379ddc0710d69095cc1c68d0f1b539c447ec"
+  },
+  {
+    "public_path": "PAGTN/src/external_validation/single_task/predict_external_stl8.py",
+    "working_path": "PAGTN/src/single_task/predict_external_stl8.py",
+    "sha256": "0489fb9c488db3bd0b0fe91600738f6ebbb3a89048b7742ced8fcb494491aa79"
   },
   {
     "public_path": "PAGTN/src/single_task/single_task_datamodule_8task.py",
@@ -168,5 +388,90 @@
     "public_path": "PAGTN/src/single_task/single_task_model_8task.py",
     "working_path": "PAGTN/src/single_task/single_task_model_8task.py",
     "sha256": "7e30a0781d927da83f98c9676c8866b1774ee1d17afcdb9d6bf3f29c2d83fede"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/source_holdout_v1/PROTOCOL.md",
+    "working_path": "PAGTN/src/source_holdout_v1/PROTOCOL.md",
+    "sha256": "b4c285db759c1622f5157ef6507ea627723a111deae7b156546fb5efdcc5b3f0"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/source_holdout_v1/REFERENCE_CONFIG.json",
+    "working_path": "PAGTN/src/source_holdout_v1/REFERENCE_CONFIG.json",
+    "sha256": "955aae3172c41188257d7a5d7dcb34d3677eb6b6efb656d07bf504f51befeac1"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/source_holdout_v1/VENDOR_SOURCES.json",
+    "working_path": "PAGTN/src/source_holdout_v1/VENDOR_SOURCES.json",
+    "sha256": "fd0c43543dda052807a786a1c2a51c8ef1bbbb52b337d0d1087dcb9bc153c625"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/source_holdout_v1/aggregate.py",
+    "working_path": "PAGTN/src/source_holdout_v1/aggregate.py",
+    "sha256": "682afd86bf4c652a0732f9b5a373602609f6c940fef5170922165eb11aaf0a5c"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/source_holdout_v1/data_adapter.py",
+    "working_path": "PAGTN/src/source_holdout_v1/data_adapter.py",
+    "sha256": "424d21ed0cf621f8752d312a98c2b42c6130b7572deeae807f38313f3a638fec"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/source_holdout_v1/preflight.py",
+    "working_path": "PAGTN/src/source_holdout_v1/preflight.py",
+    "sha256": "810ebd143c553228dc4268f9e8284e6c4bf557c75ff5b245044f0fbd26884553"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/source_holdout_v1/prepare_manifest.py",
+    "working_path": "PAGTN/src/source_holdout_v1/prepare_manifest.py",
+    "sha256": "693885f62326432187e061a2ad9d051fd1495ac1b436e8e0abb8abdc509ad7e3"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/source_holdout_v1/protocol.py",
+    "working_path": "PAGTN/src/source_holdout_v1/protocol.py",
+    "sha256": "437db35c3096ebfc99f0d0d59d9ec9d12f3b064a551819980978d90aeeeb5e29"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/source_holdout_v1/run_one.py",
+    "working_path": "PAGTN/src/source_holdout_v1/run_one.py",
+    "sha256": "c1d7f531860abba7a7ec63422b0eb137e99ea285e181a943a5ecabb5cd47f999"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/source_holdout_v1/run_pair.py",
+    "working_path": "PAGTN/src/source_holdout_v1/run_pair.py",
+    "sha256": "080de591d6e900e89e7e8d0cd9b7196f2615141b757aab7d7837d1c928fa3be5"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/source_holdout_v1/status.py",
+    "working_path": "PAGTN/src/source_holdout_v1/status.py",
+    "sha256": "ca9f1f81bc2fb449f0d93ea78c944e4cd0dd79f2e9d354ca9b326d2d6065502f"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/source_holdout_v1/train_source_holdout.py",
+    "working_path": "PAGTN/src/source_holdout_v1/train_source_holdout.py",
+    "sha256": "fdf511e2d49f95a168864c267a60aa5aee685e7d93c9c1cb58713f273c2c3a08"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/source_holdout_v1/validate_resume.py",
+    "working_path": "PAGTN/src/source_holdout_v1/validate_resume.py",
+    "sha256": "cd410c0364ffdcdd8b1194ace15188c163fb1d24852b558b1140e2d49f1c1f79"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/source_holdout_v1/vendor/lightning_state.py",
+    "working_path": "PAGTN/src/source_holdout_v1/vendor/lightning_state.py",
+    "sha256": "702d7bdbb1e1e29f26f43a413b3b2e327af0ed7aaa320e25f8cd63462105b32a"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/source_holdout_v1/vendor/mtl_model.py",
+    "working_path": "PAGTN/src/source_holdout_v1/vendor/mtl_model.py",
+    "sha256": "cb0241276b0427d956f34b90bcf2cac0e998f463750e5b8f8891bf4466cd4431"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/source_holdout_v1/vendor/stl_model.py",
+    "working_path": "PAGTN/src/source_holdout_v1/vendor/stl_model.py",
+    "sha256": "7e30a0781d927da83f98c9676c8866b1774ee1d17afcdb9d6bf3f29c2d83fede"
+  },
+  {
+    "public_path": "PAGTN/src/evaluation/source_holdout_v1/verify_canary.py",
+    "working_path": "PAGTN/src/source_holdout_v1/verify_canary.py",
+    "sha256": "b0ffe3c715331511f4ccf85c25ccb7a5b89c0ac25e5931cc3eb437ad42b5106c"
   }
 ]

@@ -42,7 +42,7 @@ The workbook contains model-generated predictions rather than redistributed
 source measurements. Experimental RI records from the NIST Chemistry WebBook
 and cited literature remain subject to their respective source terms.
 
-The [earlier source layout](https://github.com/cu-devclub/gcri/tree/fafb86b746b954310cce8a59cb92f40774c59dfb/PAGTN/src) preserves the code for the archived workbook. The code used to build the published diagnostic resource is available in the [archived analysis revision](https://github.com/cu-devclub/gcri/tree/184cd7a4b69cd9623d4f6f9bcd96037c61abd80d/PAGTN/src/evaluation/prediction_diagnostics).
+The [earlier source layout](https://github.com/cu-devclub/gcri/tree/fafb86b746b954310cce8a59cb92f40774c59dfb/PAGTN/src) preserves the code for the archived workbook. The [diagnostic scripts](../PAGTN/src/evaluation/prediction_diagnostics/) compute endpoint-labeled neighbor similarity, residual summaries, and held-out interval coverage.
 
 ## Structural-partition records
 

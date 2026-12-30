@@ -20,8 +20,8 @@ into the prepared workspace.
 Supply the labeled development matrix at
 `PAGTN/data/multi_task_8RI_NIST_midpolar_full.csv` and the eight endpoint CSVs
 under `PAGTN/data/single-tasks-8task-full/` in this workspace. The CSVs must
-match the workbook checksums to use the released split assignments. The archived
-[preprocessing notebooks](https://github.com/cu-devclub/gcri/tree/f8bb9b5d94618b8d221f97ba8ebca2ad6112c575/PAGTN/src/notebooks/01_preprocessing)
+match the workbook checksums to use the released split assignments. The
+[preprocessing notebooks](PAGTN/src/notebooks/01_preprocessing/)
 document how the inputs were assembled. They require the archived NIST
 parsing checkpoints, curated midpolar measurements, and intermediate
 datasets. Obtain authorized copies of those inputs or of the final CSVs
@@ -40,7 +40,26 @@ fold, and seed from a manifest entry. For STL, also pass the task. Use
 `--help` for cache and output paths. Run DeepGCN-RT commands through
 `bash DeepGCN-RT/python.sh` in the prepared workspace.
 
-[Archived source for the additional manuscript experiments](https://github.com/cu-devclub/gcri/tree/f8bb9b5d94618b8d221f97ba8ebca2ad6112c575)
+## Analysis
+
+Use the scripts in the prepared workspace. Each CLI documents its inputs
+with `--help`.
+
+| Analysis | Source |
+| --- | --- |
+| Dataset characteristics and measurement variation | [Dataset notebook](PAGTN/src/notebooks/02_dataset_characterization/Dataset_characterization_8tasks.ipynb) and [curation checks](PAGTN/src/evaluation/dataset_diagnostics/) |
+| Nested CV metrics, paired intervals, and training costs | [CV evaluation](PAGTN/src/evaluation/evaluate_cv.py) and [random-forest baselines](PAGTN/src/evaluation/classical_baselines_v1/) |
+| Scaffold and Morgan-cluster splits | [Partition checks](PAGTN/src/evaluation/nested_review_v1/) and [fixed-configuration comparison](PAGTN/src/evaluation/fixed_structural_v2/) |
+| Task omission and source holdouts | [Matched LOTO](PAGTN/src/evaluation/matched_loto_v1/) and [source holdouts](PAGTN/src/evaluation/source_holdout_v1/) |
+| External panel preparation, scoring, and repeatability | [Preparation notebooks](PAGTN/src/notebooks/04_external_validation/) and [external validation scripts](PAGTN/src/external_validation/) |
+| Endpoint-specific similarity, residuals, and interval coverage | [Prediction diagnostics](PAGTN/src/evaluation/prediction_diagnostics/) |
+
+`evaluate_cv.py` writes the seed-averaged predictions and verification receipt
+used by the prediction diagnostics. Source holdouts require the retained
+measurements and publication crosswalk. External scoring uses the two
+panel prediction files and the published reference-mixture measurements.
+The notebooks use BeautifulSoup, seaborn, and openpyxl. The midpolar audit
+uses PyMuPDF to check source PDFs.
 
 ## Data and predictions
 
