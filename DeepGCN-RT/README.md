@@ -11,12 +11,7 @@ This directory contains the DeepGCN-RT source for the main nested comparison of 
 
 The final nested refits and the fixed-configuration comparison use the shared workflows under PAGTN. [Nested trainer](../PAGTN/src/evaluation/nested_final_v1/train_deepgcn_final.py) · [Fixed-configuration trainer](../PAGTN/src/evaluation/fixed_structural_v2/train_deepgcn_fixed.py)
 
-Run the DeepGCN scripts from your own environment. The Bash wrapper sets the import paths and uses the Python on your path. Set `GCRI_PYTHON` if you need a different interpreter. To see the tuning options, run this from the repository root:
-
-```sh
-bash DeepGCN-RT/python.sh DeepGCN-RT/src/nested_review_v1/tune_deepgcn_nested.py --help
-```
-
-Use the package versions in the [PAGTN guide](../PAGTN/README.md) and add OGB 1.3.6 and Loguru 0.7.3 for DeepGCN-RT. DeepGCN-RT uses the same labeled data and molecule splits as PAGTN. Pass the cache, split JSON, and shared candidate list when running the tuner. [Shared candidate list](../PAGTN/src/evaluation/nested_review_v1/candidates.json) · [Training inputs](../README.md#retraining) · [Python wrapper](python.sh)
+DeepGCN-RT used the same labeled data and molecule splits as PAGTN. Its
+environment also included OGB 1.3.6 and Loguru 0.7.3. [Package versions](../PAGTN/README.md) · [Shared candidate list](../PAGTN/src/evaluation/nested_review_v1/candidates.json) · [Splits and settings](../prediction_resource/nested_cv_reproducibility/) · [Python wrapper](python.sh)
 
 [Upstream documentation](UPSTREAM_README.md) · [Historical upstream environment](configs/upstream_environment.yaml) · [License](LICENSE.md) · [Upstream revision](UPSTREAM_COMMIT)
