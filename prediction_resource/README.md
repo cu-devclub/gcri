@@ -42,9 +42,7 @@ The workbook contains model-generated predictions rather than redistributed
 source measurements. Experimental RI records from the NIST Chemistry WebBook
 and cited literature remain subject to their respective source terms.
 
-The workbook-generation and diagnostic code is provided under
-`PAGTN/src/multi_task/`, and the prediction-resource notebook is under
-`PAGTN/src/notebooks/05_prediction_resource/`.
+The [earlier source layout](https://github.com/cu-devclub/gcri/tree/fafb86b746b954310cce8a59cb92f40774c59dfb/PAGTN/src) preserves the code for the archived workbook. The [current diagnostic code](../PAGTN/src/evaluation/prediction_diagnostics/) accompanies the nested-CV resource.
 
 ## Structural-partition records
 

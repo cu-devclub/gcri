@@ -127,7 +127,7 @@ class PagtnDataModuleMTL(pl.LightningDataModule):
                     if not all(k in data for k in required):
                         print(f"{file_path} missing keys {required}. Skipping.")
                         continue
-
+                    
                     row_id = data.get("row_id")
 
                     if row_id is None:
@@ -162,7 +162,7 @@ class PagtnDataModuleMTL(pl.LightningDataModule):
                         ),
                         "stratify_group": data["stratify_group"],
                     })
-
+                    
 
             if not records:
                 raise ValueError(f"No valid .pt files found in {self.featurized_dir}.")
@@ -177,7 +177,7 @@ class PagtnDataModuleMTL(pl.LightningDataModule):
                 folds = split_payload["folds"]
                 if not (0 <= self.fold_idx < len(folds)):
                     raise ValueError(f"fold_idx {self.fold_idx} out of range (0..{len(folds)-1})")
-
+                
                 fold = folds[self.fold_idx]
 
                 if all(
@@ -290,7 +290,7 @@ class PagtnDataModuleMTL(pl.LightningDataModule):
                         .reset_index(drop=True)
                     )
 
-
+                
             else:
                 df = self._records_df
                 train_df, val_df = train_test_split(
@@ -315,7 +315,7 @@ class PagtnDataModuleMTL(pl.LightningDataModule):
                     graphs.append(d["graph"])
                     labels.append(lbl.float())
                     masks.append(msk.float())
-
+                    
                     if self.include_metadata:
                         metas.append({
                             "row_id": int(row["row_id"]),

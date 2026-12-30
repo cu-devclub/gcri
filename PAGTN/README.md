@@ -1,43 +1,21 @@
-# PAGTN implementation of GCRI
+# PAGTN
 
-The revised PAGTN evaluation uses fold-specific configuration selection and matched leave-one-task-out analysis. See the [revised nested CV and matched LOTO records](../prediction_resource/nested_cv_reproducibility/README.md), which link to the code used for those analyses.
+This directory contains the PAGTN multi-task and single-task models and the evaluation code for the revised GCRI-MTL manuscript.
 
-This directory also preserves the earlier PAGTN source for eight-endpoint prediction and external-panel training.
+| Directory | Contents |
+| --- | --- |
+| [`src/multi_task/`](src/multi_task/) | Eight-output PAGTN model, masked loss, data loading, and graph preparation. |
+| [`src/single_task/`](src/single_task/) | Endpoint-specific PAGTN model, data loading, and graph preparation. |
+| [`src/notebooks/`](src/notebooks/) | Dataset preprocessing and characterization. |
+| [`src/evaluation/`](src/evaluation/) | Nested CV, fixed-configuration and structural comparisons, random-forest baselines, source holdouts, matched LOTO, and prediction diagnostics. |
+| [`src/external_validation/`](src/external_validation/) | External-panel training, prediction, and paired scoring. |
 
-## Source layout
+## Reproducing the results
 
-```text
-src/
-|-- multi_task/                 MTL preparation, tuning, outer-test CV,
-|                               external inference, and prediction resources
-|-- single_task/                matched endpoint-specific STL workflows
-|-- task_transfer_outer_cv_v2/  earlier leave-one-task-out analysis
-`-- notebooks/                  curated manuscript analysis notebooks
-```
+The nested workflow selects configurations on inner-validation data within each outer fold. The selected models are trained from three seeds, and their outer-test predictions are averaged before scoring. [Nested tuning](src/evaluation/nested_review_v1/) · [Final training](src/evaluation/nested_final_v1/)
 
-The public endpoint labels are NP-K, SNP-K, MP-K, P-K, NP-VDK, SNP-VDK,
-MP-VDK, and P-VDK. Presentation order is nonpolar, semi-nonpolar, midpolar,
-and polar, with Kovats endpoints followed by Van den Dool and Kratz endpoints.
-Internal task identifiers retain `SP-KV` and `SP-VAN` for compatibility with
-the frozen datasets and checkpoints.
+To recalculate Table 5, supply the semi-nonpolar and polar Van den Dool and Kratz scoring CSVs and the reference-mixture measurements. The scorer takes local paths and writes the results as CSV. [Table 5 scorer](src/external_validation/score_panels.py)
 
-## Earlier workflows and external-panel training
+The settings are stored beside the evaluation scripts and are shared with DeepGCN-RT where applicable. [Nested candidate list](src/evaluation/nested_review_v1/candidates.json) · [Fixed comparison settings](src/evaluation/fixed_structural_v2/fixed_config.json)
 
-- `src/multi_task/optuna_multi_task_8task.py`: earlier fixed-split PAGTN MTL tuning.
-- `src/multi_task/main_8task_outer_test_cv.py`: final MTL outer-test folds.
-- `src/single_task/optuna_single_task_8task.py`: earlier fixed-split endpoint-specific STL tuning.
-- `src/single_task/main_single_task_8task_outer_test_cv.py`: final STL folds.
-- `src/multi_task/final_train_90_10.py` and
-  `src/single_task/final_train_stl_90_10.py`: leakage-controlled external-panel
-  training.
-- `src/task_transfer_outer_cv_v2/`: earlier leave-one-task-out protocol,
-  training, verification, and aggregation.
-- `src/multi_task/add_prediction_diagnostics_to_workbook.py`: adds fold-specific
-  molecular-similarity and descriptive RI-range diagnostics to the released
-  prediction workbook.
-
-See `src/ACTIVE_MANUSCRIPT_SOURCE.md` and `src/notebooks/README.md` for the
-curated source inventory. Python dependencies are listed in `requirements.txt`.
-
-Datasets, graph caches, checkpoints, Optuna databases, logs, W&B files, and
-generated outputs are intentionally excluded from version control.
+To rerun training, use the original labeled development CSVs and split JSONs. The reproduction guide lists those inputs and the graph preparation commands. [Reproduction guide](../reproduction/README.md)

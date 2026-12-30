@@ -8,14 +8,12 @@ the source dataset hashes.
 
 ## Fold-specific model selection
 
-- [The ten candidates for each backbone](source_snapshot/nested_review_v1/candidates.json) were specified before the nested runs. Earlier tuning informed the shortlist.
+- [The ten candidates for each backbone](../../PAGTN/src/evaluation/nested_review_v1/candidates.json) were specified before the nested runs. Earlier tuning informed the shortlist.
 - [Candidate validation scores](candidate_validation_scores.csv) gives the ten completed candidate evaluations for each of the 90 model-and-fold studies. A value of `1` in the `selected` column marks the lowest inner-validation MAE in that study. STL used target-endpoint MAE and MTL used the equal-weight mean of the eight endpoint MAEs.
-- [PAGTN tuning](source_snapshot/nested_review_v1/tune_pagtn_nested.py) and [DeepGCN-RT tuning](source_snapshot/nested_review_v1/tune_deepgcn_nested.py) take an outer-fold index and use its inner-training and inner-validation partitions. The [final-fit manifest builder](source_snapshot/nested_final_v1/prepare_manifest.py) records the selected configuration for each model and fold and lists the three fresh refits for each selection. The outer-test predictions are used for final scoring.
-- [Matched LOTO fold configurations](matched_loto_fold_configurations.csv) identifies the full PAGTN-MTL candidate reused in both arms of every omission in each fold. The [matched LOTO manifest builder](source_snapshot/matched_loto_v1/prepare.py) reuses the fold selection, and the [trainer](source_snapshot/matched_loto_v1/train_one.py) uses seven-endpoint inner-validation macro-MAE for checkpoint selection in both arms.
+- [PAGTN tuning](../../PAGTN/src/evaluation/nested_review_v1/tune_pagtn_nested.py) and [DeepGCN-RT tuning](../../DeepGCN-RT/src/nested_review_v1/tune_deepgcn_nested.py) take an outer-fold index and use its inner-training and inner-validation partitions. The [final-fit manifest builder](../../PAGTN/src/evaluation/nested_final_v1/prepare_manifest.py) records the selected configuration for each model and fold and lists the three fresh refits for each selection. The outer-test predictions are used for final scoring.
+- [Matched LOTO fold configurations](matched_loto_fold_configurations.csv) identifies the full PAGTN-MTL candidate reused in both arms of every omission in each fold. The [matched LOTO manifest builder](../../PAGTN/src/evaluation/matched_loto_v1/prepare.py) reuses the fold selection, and the [trainer](../../PAGTN/src/evaluation/matched_loto_v1/train_one.py) uses seven-endpoint inner-validation macro-MAE for checkpoint selection in both arms.
 
-The selected source files above are copies from the compute deployment. They show how the reported procedure was implemented and retain its deployment-specific paths and imports. They are an inspection snapshot. Running the complete GPU workflows requires the original input files, environment and launch configuration.
-
-The older fixed-split tuning and earlier LOTO scripts under the model directories describe the original submission. The workbook and records on this page describe the revised analysis.
+The [reproduction guide](../../reproduction/README.md) shows how to check the source and fold selections and restore the original package layout. The [previous release](https://github.com/cu-devclub/gcri/tree/fafb86b746b954310cce8a59cb92f40774c59dfb/PAGTN/src) retains the earlier fixed-split and LOTO scripts.
 
 ## Settings
 
