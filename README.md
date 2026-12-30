@@ -9,8 +9,6 @@ directories contain the model implementations and training scripts used in
 the manuscript. The [preprocessing notebooks](PAGTN/src/notebooks/01_preprocessing/)
 document how the NIST and midpolar literature measurements were curated and merged.
 
-The earlier [Simple-GCN project](Simple-GCN/) is also available in this repository.
-
 ## Analysis
 
 | Analysis | Source |
