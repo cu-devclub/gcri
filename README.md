@@ -9,20 +9,6 @@ directories contain the model implementations and training scripts used in
 the manuscript. The [preprocessing notebooks](PAGTN/src/notebooks/01_preprocessing/)
 document how the NIST and midpolar literature measurements were curated and merged.
 
-### Original file locations
-
-Some scripts and saved run records refer to their original locations.
-The published folders group the code by purpose.
-
-| In this repository | Original location |
-| --- | --- |
-| `PAGTN/src/evaluation/` folders `classical_baselines_v1/`, `fixed_structural_v2/`, `matched_loto_v1/`, `nested_review_v1/`, `nested_final_v1/`, and `source_holdout_v1/` | The same workflow folders under `PAGTN/src/` |
-| `PAGTN/src/evaluation/evaluate_cv.py` | `PAGTN/src/evaluate_cv.py` |
-| `PAGTN/src/external_validation/multi_task/` and `single_task/` | `PAGTN/src/multi_task/` and `PAGTN/src/single_task/`, respectively |
-| `PAGTN/src/external_validation/polar_external_v1/` training and prediction scripts | `PAGTN/src/polar_external_v1/` |
-| Shared `candidates.json` in the PAGTN nested tuning folder | `PAGTN/src/nested_review_v1/candidates.json` and `DeepGCN-RT/src/nested_review_v1/candidates.json` |
-| `DeepGCN-RT/UPSTREAM_README.md` and `DeepGCN-RT/configs/upstream_environment.yaml` | `README.md` and `environment.yaml` under `DeepGCN-RT/src/upstream/`, respectively |
-
 ## Analysis
 
 | Analysis | Source |
