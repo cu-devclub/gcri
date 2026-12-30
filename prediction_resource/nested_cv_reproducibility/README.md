@@ -4,9 +4,7 @@ The [exact splits and settings workbook](nested_cv_splits_and_settings.xlsx)
 contains every molecule assignment, the endpoint-specific STL mappings, and
 the calibration and evaluation assignments. Download it to filter or look up
 an individual molecule. Row IDs are zero-based and the Settings sheet lists
-the source dataset hashes. The [split JSON archive](nested_cv_splits.zip)
-contains the assignments read by the training scripts and the expected
-checksums for their input CSVs.
+the expected hashes of the input CSVs.
 
 ## Fold-specific model selection
 

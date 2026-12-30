@@ -10,14 +10,17 @@ with Python 3.9 or later.
 
 ```sh
 python PAGTN/src/prepare_source_tree.py ../gcri-run
-python -m zipfile -e prediction_resource/nested_cv_reproducibility/nested_cv_splits.zip ../gcri-run
 ```
+
+The [splits and settings workbook](prediction_resource/nested_cv_reproducibility/nested_cv_splits_and_settings.xlsx)
+documents the exact assignments and input checksums. To run the training
+commands, extract the [original split JSONs](https://github.com/cu-devclub/gcri/blob/c8600048dbc67f2c1e97bda6028d25a6b010e65b/prediction_resource/nested_cv_reproducibility/nested_cv_splits.zip)
+into the prepared workspace.
 
 Supply the labeled development matrix at
 `PAGTN/data/multi_task_8RI_NIST_midpolar_full.csv` and the eight endpoint CSVs
-under `PAGTN/data/single-tasks-8task-full/` in this workspace. The split
-archive includes the expected CSV paths and checksums. The row order and
-file contents must match for the released split assignments. The archived
+under `PAGTN/data/single-tasks-8task-full/` in this workspace. The CSVs must
+match the workbook checksums to use the released split assignments. The archived
 [preprocessing notebooks](https://github.com/cu-devclub/gcri/tree/f8bb9b5d94618b8d221f97ba8ebca2ad6112c575/PAGTN/src/notebooks/01_preprocessing)
 document how the inputs were assembled. They require the archived NIST
 parsing checkpoints, curated midpolar measurements, and intermediate
